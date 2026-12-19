@@ -1,0 +1,6 @@
+Kernel 0: IDENTICAL (1280 instructions)
+Kernel 1: IDENTICAL (808 instructions)
+Kernel 2: IDENTICAL (584 instructions)
+Kernel 3: IDENTICAL (896 instructions)
+Kernel 4: IDENTICAL (2088 instructions)
+ALL FIVE HMMA KERNELS IDENTICAL

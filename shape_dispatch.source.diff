@@ -1,0 +1,144 @@
+--- gemm_epilogue_dispatch.cuh	2026-12-15 11:26:21.633552687 +0900
++++ gemm_shape_dispatch.cuh	2026-12-15 12:26:17.901434947 +0900
+@@ -148,6 +148,50 @@
+     arch::OpMultiplyAdd
+ >;
+ 
++using GemmSmall = gemm::device::Gemm<
++    half_t,
++    layout::RowMajor,
++    half_t,
++    layout::ColumnMajor,
++    float,
++    layout::RowMajor,
++    float,
++    arch::OpClassTensorOp,
++    arch::Sm70,
++    gemm::GemmShape<64,64,32>,
++    gemm::GemmShape<32,32,32>,
++    gemm::GemmShape<8,8,4>,
++    HostLinearCombination,
++    gemm::threadblock::GemmIdentityThreadblockSwizzle<1>,
++    2,
++    8,
++    8,
++    false,
++    arch::OpMultiplyAdd
++>;
++
++using GemmCopySmall = gemm::device::Gemm<
++    half_t,
++    layout::RowMajor,
++    half_t,
++    layout::ColumnMajor,
++    float,
++    layout::RowMajor,
++    float,
++    arch::OpClassTensorOp,
++    arch::Sm70,
++    gemm::GemmShape<64,64,32>,
++    gemm::GemmShape<32,32,32>,
++    gemm::GemmShape<8,8,4>,
++    CopyLinearCombination,
++    gemm::threadblock::GemmIdentityThreadblockSwizzle<1>,
++    2,
++    8,
++    8,
++    false,
++    arch::OpMultiplyAdd
++>;
++
+ // Correctness fallback for non-vector-aligned shapes.
+ // Independent of cuBLAS.
+ static __global__ void scalar_gemm(
+@@ -219,6 +263,47 @@
+     }
+ }
+ 
++
++inline bool prefer_short_tile(int m, int n, int k) {
++    long long tiles_large =
++        ((m + 127LL) / 128) *
++        ((n + 127LL) / 128);
++
++    return k <= 256 && tiles_large <= 40;
++}
++
++template<class G>
++inline typename G::Arguments short_arguments(
++    const half* a,
++    const half* b,
++    float* c,
++    int m, int n, int k,
++    int lda, int ldb, int ldc,
++    float alpha, float beta
++) {
++    return typename G::Arguments(
++        {m,n,k},
++        {reinterpret_cast<const half_t*>(a),lda},
++        {reinterpret_cast<const half_t*>(b),ldb},
++        {c,ldc},
++        {c,ldc},
++        {alpha,beta}
++    );
++}
++
++template<class G>
++inline cudaError_t run_short(
++    typename G::Arguments const& args,
++    cudaStream_t stream
++) {
++    G op;
++    auto status = op(args,nullptr,stream);
++
++    return status == Status::kSuccess
++        ? cudaSuccess
++        : cudaErrorLaunchFailure;
++}
++
+ inline cudaError_t launch(
+     const half* a,
+     const half* b,
+@@ -265,6 +350,42 @@
+         return cudaGetLastError();
+     }
+ 
++
++    if (prefer_short_tile(m,n,k)) {
++
++        if (alpha == 1.0f && beta == 0.0f) {
++
++            auto args = short_arguments<GemmCopySmall>(
++                a,b,c,m,n,k,lda,ldb,ldc,alpha,beta
++            );
++
++            if (GemmCopySmall::can_implement(args)
++                == Status::kSuccess) {
++
++                return run_short<GemmCopySmall>(
++                    args,stream
++                );
++            }
++
++        } else {
++
++            auto args = short_arguments<GemmSmall>(
++                a,b,c,m,n,k,lda,ldb,ldc,alpha,beta
++            );
++
++            if (GemmSmall::can_implement(args)
++                == Status::kSuccess) {
++
++                return run_short<GemmSmall>(
++                    args,stream
++                );
++            }
++        }
++
++        // Fall through to the existing large or
++        // scalar path if the small tile is unsuitable.
++    }
++
+     if (alpha == 1.0f && beta == 0.0f) {
+ 
+         GemmCopy::Arguments copy_args(

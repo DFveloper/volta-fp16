@@ -1,0 +1,47 @@
+--- overlay_combined/cutlass/gemm/threadblock/mma_pipelined.h	2026-12-15 10:42:56.948603965 +0900
++++ overlay_early_stage/cutlass/gemm/threadblock/mma_pipelined.h	2026-12-15 11:02:00.181501703 +0900
+@@ -384,11 +384,19 @@
+ }
+ 
+ 
+-          // Wait until we have at least one completed global fetch stage
+-          gmem_wait();
++          if constexpr (kLarge && kRefSchedule) {
+ 
+-          // Advance smem read and write stages
+-          advance_smem_stages();
++            advance_smem_write_stage();
++
++            // Shared memory loads remain after BAR.
++            gmem_wait();
++
++          } else {
++
++            gmem_wait();
++            advance_smem_stages();
++
++          }
+         }
+ 
+         this->warp_tile_iterator_A_.set_kgroup_index((warp_mma_k + 1) % Base::kWarpGemmIterations);
+@@ -422,6 +430,20 @@
+             if (warp_mma_k ==
+                 Base::kWarpGemmIterations - 2) {
+ 
++                if constexpr (kLarge && kRefSchedule) {
++                    if (smem_write_stage_idx == 0) {
++                        this->warp_tile_iterator_A_.add_tile_offset(
++                            {0, -Base::kStages *
++                                Policy::kPartitionsK *
++                                Base::kWarpGemmIterations});
++
++                        this->warp_tile_iterator_B_.add_tile_offset(
++                            {-Base::kStages *
++                                Policy::kPartitionsK *
++                                Base::kWarpGemmIterations, 0});
++                    }
++                }
++
+                 warp_mma.template mma_range<0, kStoreA>(
+                     accum,
+                     warp_frag_A[warp_mma_k % 2],

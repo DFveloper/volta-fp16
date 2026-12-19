@@ -1,0 +1,21 @@
+==WARNING== Note: Running with uncontrolled GPU caches. Profiling results may be inconsistent.
+==WARNING== Note: Running with unmodified GPU clocks. If not controlled otherwise, profiling results may be inconsistent.
+==PROF== Connected to process 129484 (/home/user/volta-fp16/bench_gap_chunk_imad)
+==PROF== Profiling "volta_s884gemm_fp16_128x64_ldg8_tn": 0%....50%....100% - 22 passes
+==PROF== Profiling "volta_s884gemm_fp16_128x64_ldg8_tn": 0%....50%....100% - 22 passes
+==PROF== Profiling "volta_s884gemm_fp16_128x64_ldg8_tn": 0%....50%....100% - 22 passes
+
+M=128 N=4096 K=6144
+lda=6144 ldb=6144 ldc=4096 offset=0
+GAP mode=a128 slices=2 workspace=256
+splitK=2 workspace=512
+path=a128
+order=cublas,custom
+cuBLAS  177160.596 us 0.036 TFLOPS
+FP16    176.435 us 36.515 TFLOPS
+ratio   100411.142%
+relative L2 0
+cosine 1.000000000000
+max error 0
+==PROF== Disconnected from process 129484
+==PROF== Report: /home/user/volta-fp16/remaining-profile/long_cublas.ncu-rep

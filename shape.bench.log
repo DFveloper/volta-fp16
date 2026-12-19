@@ -1,0 +1,704 @@
+===== 1 / 64 64 64 / bench_shape_base =====
+
+M=64 N=64 K=64
+path=HMMA-128
+order=cublas,custom
+cuBLAS  9.906 us 0.053 TFLOPS
+FP16    9.997 us 0.052 TFLOPS
+ratio   99.088%
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== 1 / 64 64 64 / bench_shape =====
+
+M=64 N=64 K=64
+path=HMMA-64-copy
+order=cublas,custom
+cuBLAS  9.732 us 0.054 TFLOPS
+FP16    5.569 us 0.094 TFLOPS
+ratio   174.770%
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== 1 / 128 128 128 / bench_shape_base =====
+
+M=128 N=128 K=128
+path=HMMA-128
+order=cublas,custom
+cuBLAS  7.547 us 0.556 TFLOPS
+FP16    13.743 us 0.305 TFLOPS
+ratio   54.914%
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== 1 / 128 128 128 / bench_shape =====
+
+M=128 N=128 K=128
+path=HMMA-64-copy
+order=cublas,custom
+cuBLAS  7.272 us 0.577 TFLOPS
+FP16    7.081 us 0.592 TFLOPS
+ratio   102.704%
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== 1 / 128 512 72 / bench_shape_base =====
+
+M=128 N=512 K=72
+path=HMMA-128
+order=cublas,custom
+cuBLAS  6.853 us 1.377 TFLOPS
+FP16    13.121 us 0.719 TFLOPS
+ratio   52.228%
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== 1 / 128 512 72 / bench_shape =====
+
+M=128 N=512 K=72
+path=HMMA-64-copy
+order=cublas,custom
+cuBLAS  6.815 us 1.385 TFLOPS
+FP16    6.442 us 1.465 TFLOPS
+ratio   105.786%
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== 1 / 259 388 72 / bench_shape_base =====
+
+M=259 N=388 K=72
+path=HMMA-128
+order=cublas,custom
+cuBLAS  8.257 us 1.753 TFLOPS
+FP16    13.895 us 1.041 TFLOPS
+ratio   59.422%
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== 1 / 259 388 72 / bench_shape =====
+
+M=259 N=388 K=72
+path=HMMA-64-copy
+order=cublas,custom
+cuBLAS  8.247 us 1.755 TFLOPS
+FP16    6.529 us 2.216 TFLOPS
+ratio   126.317%
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== 1 / 512 512 256 / bench_shape_base =====
+
+M=512 N=512 K=256
+path=HMMA-128
+order=cublas,custom
+cuBLAS  15.047 us 8.920 TFLOPS
+FP16    19.141 us 7.012 TFLOPS
+ratio   78.611%
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== 1 / 512 512 256 / bench_shape =====
+
+M=512 N=512 K=256
+path=HMMA-64-copy
+order=cublas,custom
+cuBLAS  15.052 us 8.917 TFLOPS
+FP16    10.201 us 13.157 TFLOPS
+ratio   147.551%
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== 1 / 512 4096 4096 / bench_shape_base =====
+
+M=512 N=4096 K=4096
+path=HMMA-128
+order=cublas,custom
+cuBLAS  380.546 us 45.145 TFLOPS
+FP16    400.065 us 42.943 TFLOPS
+ratio   95.121%
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== 1 / 512 4096 4096 / bench_shape =====
+
+M=512 N=4096 K=4096
+path=HMMA-128
+order=cublas,custom
+cuBLAS  379.203 us 45.305 TFLOPS
+FP16    400.119 us 42.937 TFLOPS
+ratio   94.772%
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== 1 / 1024 4096 4096 / bench_shape_base =====
+
+M=1024 N=4096 K=4096
+path=HMMA-128
+order=cublas,custom
+cuBLAS  760.333 us 45.190 TFLOPS
+FP16    776.446 us 44.253 TFLOPS
+ratio   97.925%
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== 1 / 1024 4096 4096 / bench_shape =====
+
+M=1024 N=4096 K=4096
+path=HMMA-128
+order=cublas,custom
+cuBLAS  760.653 us 45.171 TFLOPS
+FP16    786.049 us 43.712 TFLOPS
+ratio   96.769%
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== 1 / 2048 4096 4096 / bench_shape_base =====
+
+M=2048 N=4096 K=4096
+path=HMMA-128
+order=cublas,custom
+cuBLAS  1484.036 us 46.306 TFLOPS
+FP16    1527.356 us 44.992 TFLOPS
+ratio   97.164%
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== 1 / 2048 4096 4096 / bench_shape =====
+
+M=2048 N=4096 K=4096
+path=HMMA-128
+order=cublas,custom
+cuBLAS  1488.187 us 46.177 TFLOPS
+FP16    1531.854 us 44.860 TFLOPS
+ratio   97.149%
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== 2 / 64 64 64 / bench_shape =====
+
+M=64 N=64 K=64
+path=HMMA-64-copy
+order=custom,cublas
+cuBLAS  6.647 us 0.079 TFLOPS
+FP16    5.536 us 0.095 TFLOPS
+ratio   120.070%
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== 2 / 64 64 64 / bench_shape_base =====
+
+M=64 N=64 K=64
+path=HMMA-128
+order=custom,cublas
+cuBLAS  6.538 us 0.080 TFLOPS
+FP16    10.023 us 0.052 TFLOPS
+ratio   65.233%
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== 2 / 128 128 128 / bench_shape =====
+
+M=128 N=128 K=128
+path=HMMA-64-copy
+order=custom,cublas
+cuBLAS  6.626 us 0.633 TFLOPS
+FP16    7.080 us 0.592 TFLOPS
+ratio   93.593%
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== 2 / 128 128 128 / bench_shape_base =====
+
+M=128 N=128 K=128
+path=HMMA-128
+order=custom,cublas
+cuBLAS  6.723 us 0.624 TFLOPS
+FP16    13.737 us 0.305 TFLOPS
+ratio   48.938%
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== 2 / 128 512 72 / bench_shape =====
+
+M=128 N=512 K=72
+path=HMMA-64-copy
+order=custom,cublas
+cuBLAS  6.536 us 1.444 TFLOPS
+FP16    6.449 us 1.463 TFLOPS
+ratio   101.350%
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== 2 / 128 512 72 / bench_shape_base =====
+
+M=128 N=512 K=72
+path=HMMA-128
+order=custom,cublas
+cuBLAS  6.823 us 1.383 TFLOPS
+FP16    13.062 us 0.722 TFLOPS
+ratio   52.234%
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== 2 / 259 388 72 / bench_shape =====
+
+M=259 N=388 K=72
+path=HMMA-64-copy
+order=custom,cublas
+cuBLAS  8.277 us 1.748 TFLOPS
+FP16    6.537 us 2.214 TFLOPS
+ratio   126.613%
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== 2 / 259 388 72 / bench_shape_base =====
+
+M=259 N=388 K=72
+path=HMMA-128
+order=custom,cublas
+cuBLAS  8.277 us 1.748 TFLOPS
+FP16    13.906 us 1.041 TFLOPS
+ratio   59.521%
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== 2 / 512 512 256 / bench_shape =====
+
+M=512 N=512 K=256
+path=HMMA-64-copy
+order=custom,cublas
+cuBLAS  15.142 us 8.864 TFLOPS
+FP16    10.275 us 13.063 TFLOPS
+ratio   147.369%
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== 2 / 512 512 256 / bench_shape_base =====
+
+M=512 N=512 K=256
+path=HMMA-128
+order=custom,cublas
+cuBLAS  15.038 us 8.925 TFLOPS
+FP16    19.134 us 7.014 TFLOPS
+ratio   78.594%
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== 2 / 512 4096 4096 / bench_shape =====
+
+M=512 N=4096 K=4096
+path=HMMA-128
+order=custom,cublas
+cuBLAS  385.590 us 44.555 TFLOPS
+FP16    382.154 us 44.955 TFLOPS
+ratio   100.899%
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== 2 / 512 4096 4096 / bench_shape_base =====
+
+M=512 N=4096 K=4096
+path=HMMA-128
+order=custom,cublas
+cuBLAS  387.502 us 44.335 TFLOPS
+FP16    384.362 us 44.697 TFLOPS
+ratio   100.817%
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== 2 / 1024 4096 4096 / bench_shape =====
+
+M=1024 N=4096 K=4096
+path=HMMA-128
+order=custom,cublas
+cuBLAS  771.288 us 44.549 TFLOPS
+FP16    771.584 us 44.531 TFLOPS
+ratio   99.962%
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== 2 / 1024 4096 4096 / bench_shape_base =====
+
+M=1024 N=4096 K=4096
+path=HMMA-128
+order=custom,cublas
+cuBLAS  774.127 us 44.385 TFLOPS
+FP16    771.725 us 44.523 TFLOPS
+ratio   100.311%
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== 2 / 2048 4096 4096 / bench_shape =====
+
+M=2048 N=4096 K=4096
+path=HMMA-128
+order=custom,cublas
+cuBLAS  1508.433 us 45.557 TFLOPS
+FP16    1504.807 us 45.667 TFLOPS
+ratio   100.241%
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== 2 / 2048 4096 4096 / bench_shape_base =====
+
+M=2048 N=4096 K=4096
+path=HMMA-128
+order=custom,cublas
+cuBLAS  1502.698 us 45.731 TFLOPS
+FP16    1508.126 us 45.566 TFLOPS
+ratio   99.640%
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== 3 / 64 64 64 / bench_shape_base =====
+
+M=64 N=64 K=64
+path=HMMA-128
+order=cublas,custom
+cuBLAS  6.915 us 0.076 TFLOPS
+FP16    10.019 us 0.052 TFLOPS
+ratio   69.021%
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== 3 / 64 64 64 / bench_shape =====
+
+M=64 N=64 K=64
+path=HMMA-64-copy
+order=cublas,custom
+cuBLAS  7.183 us 0.073 TFLOPS
+FP16    5.553 us 0.094 TFLOPS
+ratio   129.356%
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== 3 / 128 128 128 / bench_shape_base =====
+
+M=128 N=128 K=128
+path=HMMA-128
+order=cublas,custom
+cuBLAS  6.669 us 0.629 TFLOPS
+FP16    13.827 us 0.303 TFLOPS
+ratio   48.234%
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== 3 / 128 128 128 / bench_shape =====
+
+M=128 N=128 K=128
+path=HMMA-64-copy
+order=cublas,custom
+cuBLAS  8.453 us 0.496 TFLOPS
+FP16    7.080 us 0.592 TFLOPS
+ratio   119.395%
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== 3 / 128 512 72 / bench_shape_base =====
+
+M=128 N=512 K=72
+path=HMMA-128
+order=cublas,custom
+cuBLAS  6.741 us 1.400 TFLOPS
+FP16    13.047 us 0.723 TFLOPS
+ratio   51.668%
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== 3 / 128 512 72 / bench_shape =====
+
+M=128 N=512 K=72
+path=HMMA-64-copy
+order=cublas,custom
+cuBLAS  7.182 us 1.314 TFLOPS
+FP16    6.451 us 1.463 TFLOPS
+ratio   111.333%
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== 3 / 259 388 72 / bench_shape_base =====
+
+M=259 N=388 K=72
+path=HMMA-128
+order=cublas,custom
+cuBLAS  8.296 us 1.744 TFLOPS
+FP16    13.900 us 1.041 TFLOPS
+ratio   59.687%
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== 3 / 259 388 72 / bench_shape =====
+
+M=259 N=388 K=72
+path=HMMA-64-copy
+order=cublas,custom
+cuBLAS  8.288 us 1.746 TFLOPS
+FP16    6.542 us 2.212 TFLOPS
+ratio   126.686%
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== 3 / 512 512 256 / bench_shape_base =====
+
+M=512 N=512 K=256
+path=HMMA-128
+order=cublas,custom
+cuBLAS  15.163 us 8.851 TFLOPS
+FP16    19.212 us 6.986 TFLOPS
+ratio   78.925%
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== 3 / 512 512 256 / bench_shape =====
+
+M=512 N=512 K=256
+path=HMMA-64-copy
+order=cublas,custom
+cuBLAS  15.157 us 8.855 TFLOPS
+FP16    10.274 us 13.064 TFLOPS
+ratio   147.533%
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== 3 / 512 4096 4096 / bench_shape_base =====
+
+M=512 N=4096 K=4096
+path=HMMA-128
+order=cublas,custom
+cuBLAS  385.098 us 44.612 TFLOPS
+FP16    411.049 us 41.795 TFLOPS
+ratio   93.687%
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== 3 / 512 4096 4096 / bench_shape =====
+
+M=512 N=4096 K=4096
+path=HMMA-128
+order=cublas,custom
+cuBLAS  384.017 us 44.737 TFLOPS
+FP16    404.423 us 42.480 TFLOPS
+ratio   94.954%
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== 3 / 1024 4096 4096 / bench_shape_base =====
+
+M=1024 N=4096 K=4096
+path=HMMA-128
+order=cublas,custom
+cuBLAS  770.589 us 44.589 TFLOPS
+FP16    799.462 us 42.979 TFLOPS
+ratio   96.388%
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== 3 / 1024 4096 4096 / bench_shape =====
+
+M=1024 N=4096 K=4096
+path=HMMA-128
+order=cublas,custom
+cuBLAS  785.913 us 43.720 TFLOPS
+FP16    806.580 us 42.599 TFLOPS
+ratio   97.438%
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== 3 / 2048 4096 4096 / bench_shape_base =====
+
+M=2048 N=4096 K=4096
+path=HMMA-128
+order=cublas,custom
+cuBLAS  1497.629 us 45.886 TFLOPS
+FP16    1539.962 us 44.624 TFLOPS
+ratio   97.251%
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== 3 / 2048 4096 4096 / bench_shape =====
+
+M=2048 N=4096 K=4096
+path=HMMA-128
+order=cublas,custom
+cuBLAS  1504.847 us 45.665 TFLOPS
+FP16    1543.420 us 44.524 TFLOPS
+ratio   97.501%
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== 4 / 64 64 64 / bench_shape =====
+
+M=64 N=64 K=64
+path=HMMA-64-copy
+order=custom,cublas
+cuBLAS  7.011 us 0.075 TFLOPS
+FP16    5.541 us 0.095 TFLOPS
+ratio   126.539%
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== 4 / 64 64 64 / bench_shape_base =====
+
+M=64 N=64 K=64
+path=HMMA-128
+order=custom,cublas
+cuBLAS  6.771 us 0.077 TFLOPS
+FP16    10.024 us 0.052 TFLOPS
+ratio   67.545%
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== 4 / 128 128 128 / bench_shape =====
+
+M=128 N=128 K=128
+path=HMMA-64-copy
+order=custom,cublas
+cuBLAS  7.600 us 0.552 TFLOPS
+FP16    7.084 us 0.592 TFLOPS
+ratio   107.285%
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== 4 / 128 128 128 / bench_shape_base =====
+
+M=128 N=128 K=128
+path=HMMA-128
+order=custom,cublas
+cuBLAS  6.832 us 0.614 TFLOPS
+FP16    13.701 us 0.306 TFLOPS
+ratio   49.865%
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== 4 / 128 512 72 / bench_shape =====
+
+M=128 N=512 K=72
+path=HMMA-64-copy
+order=custom,cublas
+cuBLAS  6.423 us 1.469 TFLOPS
+FP16    6.447 us 1.464 TFLOPS
+ratio   99.619%
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== 4 / 128 512 72 / bench_shape_base =====
+
+M=128 N=512 K=72
+path=HMMA-128
+order=custom,cublas
+cuBLAS  6.779 us 1.392 TFLOPS
+FP16    13.088 us 0.721 TFLOPS
+ratio   51.796%
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== 4 / 259 388 72 / bench_shape =====
+
+M=259 N=388 K=72
+path=HMMA-64-copy
+order=custom,cublas
+cuBLAS  8.286 us 1.746 TFLOPS
+FP16    6.541 us 2.212 TFLOPS
+ratio   126.675%
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== 4 / 259 388 72 / bench_shape_base =====
+
+M=259 N=388 K=72
+path=HMMA-128
+order=custom,cublas
+cuBLAS  8.279 us 1.748 TFLOPS
+FP16    13.896 us 1.041 TFLOPS
+ratio   59.580%
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== 4 / 512 512 256 / bench_shape =====
+
+M=512 N=512 K=256
+path=HMMA-64-copy
+order=custom,cublas
+cuBLAS  15.156 us 8.856 TFLOPS
+FP16    10.268 us 13.072 TFLOPS
+ratio   147.611%
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== 4 / 512 512 256 / bench_shape_base =====
+
+M=512 N=512 K=256
+path=HMMA-128
+order=custom,cublas
+cuBLAS  15.035 us 8.927 TFLOPS
+FP16    19.133 us 7.015 TFLOPS
+ratio   78.582%
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== 4 / 512 4096 4096 / bench_shape =====
+
+M=512 N=4096 K=4096
+path=HMMA-128
+order=custom,cublas
+cuBLAS  388.982 us 44.166 TFLOPS
+FP16    389.384 us 44.121 TFLOPS
+ratio   99.897%
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== 4 / 512 4096 4096 / bench_shape_base =====
+
+M=512 N=4096 K=4096
+path=HMMA-128
+order=custom,cublas
+cuBLAS  396.245 us 43.357 TFLOPS
+FP16    388.404 us 44.232 TFLOPS
+ratio   102.019%
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== 4 / 1024 4096 4096 / bench_shape =====
+
+M=1024 N=4096 K=4096
+path=HMMA-128
+order=custom,cublas
+cuBLAS  776.799 us 44.232 TFLOPS
+FP16    785.944 us 43.718 TFLOPS
+ratio   98.837%
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== 4 / 1024 4096 4096 / bench_shape_base =====
+
+M=1024 N=4096 K=4096
+path=HMMA-128
+order=custom,cublas
+cuBLAS  785.530 us 43.741 TFLOPS
+FP16    775.889 us 44.284 TFLOPS
+ratio   101.243%
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== 4 / 2048 4096 4096 / bench_shape =====
+
+M=2048 N=4096 K=4096
+path=HMMA-128
+order=custom,cublas
+cuBLAS  1522.326 us 45.141 TFLOPS
+FP16    1522.364 us 45.140 TFLOPS
+ratio   99.997%
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== 4 / 2048 4096 4096 / bench_shape_base =====
+
+M=2048 N=4096 K=4096
+path=HMMA-128
+order=custom,cublas
+cuBLAS  1488.959 us 46.153 TFLOPS
+FP16    1528.926 us 44.946 TFLOPS
+ratio   97.386%
+relative L2 0
+cosine 1.000000000000
+max error 0

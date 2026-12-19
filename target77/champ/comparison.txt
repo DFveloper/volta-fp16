@@ -1,0 +1,5 @@
+27 runs 111 paired rounds
+e2m1 14 61.7063565 27 61.718625 ratio_delta_pct 0.01988206838952067 median_paired_delta_pct -0.0035307229318715105 wins_27 4
+per-round relative change (%) 0.7052 -0.1564 -0.1251 -0.1641 0.1765 -0.6496 0.1235 0.1181
+uniform 14 48.190613 27 48.2893785 ratio_delta_pct 0.20494759010432073 median_paired_delta_pct 0.10580985845058954 wins_27 4
+per-round relative change (%) -0.4197 -0.0283 0.6642 0.4914 -0.1084 -0.0446 0.7245 0.2399

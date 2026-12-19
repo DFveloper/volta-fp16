@@ -1,0 +1,14 @@
+========= COMPUTE-SANITIZER
+
+M=129 N=2688 K=2048
+splitK=2 workspace=504
+path=HMMA-64-split-reuse
+order=cublas,custom
+cuBLAS  4446.208 us 0.319 TFLOPS
+FP16    3946.496 us 0.360 TFLOPS
+ratio   112.662%
+validation alpha=0.75 beta=0.25
+relative L2 0
+cosine 1.000000000000
+max error 0
+========= ERROR SUMMARY: 0 errors

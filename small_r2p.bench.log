@@ -1,0 +1,80 @@
+===== 1 / bench_small =====
+
+M=128 N=1536 K=6144
+path=HMMA tile=64x64x32 splitK=6 workspace=192
+cuBLAS  97.331 us 24.822 TFLOPS
+FP16    99.313 us 24.326 TFLOPS
+ratio   98.005%
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== 1 / bench_small_r2p =====
+
+M=128 N=1536 K=6144
+path=HMMA tile=64x64x32 splitK=6 workspace=192
+cuBLAS  97.148 us 24.868 TFLOPS
+FP16    99.960 us 24.169 TFLOPS
+ratio   97.187%
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== 2 / bench_small_r2p =====
+
+M=128 N=1536 K=6144
+path=HMMA tile=64x64x32 splitK=6 workspace=192
+cuBLAS  97.884 us 24.681 TFLOPS
+FP16    100.294 us 24.088 TFLOPS
+ratio   97.598%
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== 2 / bench_small =====
+
+M=128 N=1536 K=6144
+path=HMMA tile=64x64x32 splitK=6 workspace=192
+cuBLAS  98.109 us 24.625 TFLOPS
+FP16    100.030 us 24.152 TFLOPS
+ratio   98.080%
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== 3 / bench_small =====
+
+M=128 N=1536 K=6144
+path=HMMA tile=64x64x32 splitK=6 workspace=192
+cuBLAS  98.143 us 24.616 TFLOPS
+FP16    99.404 us 24.304 TFLOPS
+ratio   98.732%
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== 3 / bench_small_r2p =====
+
+M=128 N=1536 K=6144
+path=HMMA tile=64x64x32 splitK=6 workspace=192
+cuBLAS  98.114 us 24.624 TFLOPS
+FP16    99.826 us 24.201 TFLOPS
+ratio   98.285%
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== 4 / bench_small_r2p =====
+
+M=128 N=1536 K=6144
+path=HMMA tile=64x64x32 splitK=6 workspace=192
+cuBLAS  98.468 us 24.535 TFLOPS
+FP16    99.918 us 24.179 TFLOPS
+ratio   98.549%
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== 4 / bench_small =====
+
+M=128 N=1536 K=6144
+path=HMMA tile=64x64x32 splitK=6 workspace=192
+cuBLAS  97.780 us 24.708 TFLOPS
+FP16    99.063 us 24.388 TFLOPS
+ratio   98.705%
+relative L2 0
+cosine 1.000000000000
+max error 0

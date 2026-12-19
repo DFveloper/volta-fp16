@@ -1,0 +1,182 @@
+[
+  {
+    "run": "255_511_1023_32_p0_o0",
+    "kind": "custom",
+    "symbol": "_ZN10volta_fp1617wmma_unaligned_v2ILi32EEEvPK6__halfS3_Pfiiiiiiff",
+    "file": "255_511_1023_32_p0_o0/custom_00.sass",
+    "sha256": "d224a81b9f825c30ae28c5b76fe648bc4d42359e1bd485efbe54a653423c467e",
+    "cubin_sha256": null,
+    "executable_sha256": "d01395f243cb3fae3e6c963352881c515e18fd272d4717f4a7864f20717fec32"
+  },
+  {
+    "run": "255_511_1023_32_p0_o0",
+    "kind": "cublas",
+    "symbol": "_ZN7cutlass7Kernel2I48cutlass_70_tensorop_s884gemm_f16_64x64_tn_align1EEvNT_6ParamsE",
+    "file": "255_511_1023_32_p0_o0/cublas_00.sass",
+    "sha256": "68a0731133b9a4e22947dfc3b21a871d3c57a34e2a7c5355e3110824e00f5bc0",
+    "cubin_sha256": "be4bdd531e98770ec10c527a0464f2cc57b1553d7977b5516031df3d6e66fb60",
+    "executable_sha256": "d01395f243cb3fae3e6c963352881c515e18fd272d4717f4a7864f20717fec32"
+  },
+  {
+    "run": "255_511_1023_32_p0_o0",
+    "kind": "cublas",
+    "symbol": "_ZN8cublasLt19splitKreduce_kernelILi32ELi16EiffffLb1ELb0ELb0EEEvNS_18cublasSplitKParamsIT4_EEPKT2_PKT3_PS7_PKS2_SC_PKT5_S6_PSD_PvlPS2_Pi",
+    "file": "255_511_1023_32_p0_o0/cublas_01.sass",
+    "sha256": "aff3f5009a4c4abae194823e690b58c082c6a87b38a37977248940a95adfdade",
+    "cubin_sha256": "f17b2b52387a2c3861e4f8519e84945d4b28e11b90a45c20d7edc822f1c456e7",
+    "executable_sha256": "d01395f243cb3fae3e6c963352881c515e18fd272d4717f4a7864f20717fec32"
+  },
+  {
+    "run": "128_4096_4095_64_p0_o0",
+    "kind": "custom",
+    "symbol": "_ZN10volta_fp1617wmma_unaligned_v2ILi64EEEvPK6__halfS3_Pfiiiiiiff",
+    "file": "128_4096_4095_64_p0_o0/custom_00.sass",
+    "sha256": "98ee5a059c96d802fe1a49609e53b3dd1d5c739e60b4f330073223e66b275483",
+    "cubin_sha256": null,
+    "executable_sha256": "d01395f243cb3fae3e6c963352881c515e18fd272d4717f4a7864f20717fec32"
+  },
+  {
+    "run": "128_4096_4095_64_p0_o0",
+    "kind": "cublas",
+    "symbol": "_ZN7cutlass7Kernel2I49cutlass_70_tensorop_s884gemm_f16_128x64_tn_align1EEvNT_6ParamsE",
+    "file": "128_4096_4095_64_p0_o0/cublas_00.sass",
+    "sha256": "71af3fdd64961b420e811aa571f304ba486aa1bb74ec2b00d54e83a63e6350f9",
+    "cubin_sha256": "be4bdd531e98770ec10c527a0464f2cc57b1553d7977b5516031df3d6e66fb60",
+    "executable_sha256": "d01395f243cb3fae3e6c963352881c515e18fd272d4717f4a7864f20717fec32"
+  },
+  {
+    "run": "127_129_127_32_p0_o0",
+    "kind": "custom",
+    "symbol": "_ZN10volta_fp1617wmma_unaligned_v2ILi32EEEvPK6__halfS3_Pfiiiiiiff",
+    "file": "127_129_127_32_p0_o0/custom_00.sass",
+    "sha256": "d224a81b9f825c30ae28c5b76fe648bc4d42359e1bd485efbe54a653423c467e",
+    "cubin_sha256": null,
+    "executable_sha256": "d01395f243cb3fae3e6c963352881c515e18fd272d4717f4a7864f20717fec32"
+  },
+  {
+    "run": "127_129_127_32_p0_o0",
+    "kind": "cublas",
+    "symbol": "_ZN7cutlass7Kernel2I61cutlass_70_wmma_tensorop_s161616gemm_f16_32x32_64x2_tn_align1EEvNT_6ParamsE",
+    "file": "127_129_127_32_p0_o0/cublas_00.sass",
+    "sha256": "7bd76f714eabd0d3650709699b63f7d2b3c10a9812b1de8aa591243c677c3d41",
+    "cubin_sha256": "1d2f1350f0fc8ab9bb722ce2ef18f231053cdf522452e14594f75c20f439ed50",
+    "executable_sha256": "d01395f243cb3fae3e6c963352881c515e18fd272d4717f4a7864f20717fec32"
+  },
+  {
+    "run": "511_513_1025_64_p0_o0",
+    "kind": "custom",
+    "symbol": "_ZN10volta_fp1617wmma_unaligned_v2ILi64EEEvPK6__halfS3_Pfiiiiiiff",
+    "file": "511_513_1025_64_p0_o0/custom_00.sass",
+    "sha256": "98ee5a059c96d802fe1a49609e53b3dd1d5c739e60b4f330073223e66b275483",
+    "cubin_sha256": null,
+    "executable_sha256": "d01395f243cb3fae3e6c963352881c515e18fd272d4717f4a7864f20717fec32"
+  },
+  {
+    "run": "511_513_1025_64_p0_o0",
+    "kind": "cublas",
+    "symbol": "_ZN7cutlass7Kernel2I49cutlass_70_tensorop_s884gemm_f16_128x64_tn_align1EEvNT_6ParamsE",
+    "file": "511_513_1025_64_p0_o0/cublas_00.sass",
+    "sha256": "71af3fdd64961b420e811aa571f304ba486aa1bb74ec2b00d54e83a63e6350f9",
+    "cubin_sha256": "be4bdd531e98770ec10c527a0464f2cc57b1553d7977b5516031df3d6e66fb60",
+    "executable_sha256": "d01395f243cb3fae3e6c963352881c515e18fd272d4717f4a7864f20717fec32"
+  },
+  {
+    "run": "256_2048_4096_old_p0_o0",
+    "kind": "custom",
+    "symbol": "_ZN7cutlass6KernelINS_4gemm6kernel4GemmINS1_11threadblock12MmaPipelinedINS1_9GemmShapeILi64ELi64ELi32EEENS_9transform11threadblock22PredicatedTileIteratorINS_11MatrixShapeILi64ELi32EEENS_6half_tENS_6layout8RowMajorELi1ENS8_29PitchLinearWarpRakedThreadMapINS_16PitchLinearShapeILi32ELi64EEELi128ENSH_ILi4ELi8EEELi8EEELi8ELb0ENSE_9NoPermuteEEENS9_19RegularTileIteratorISC_SD_NSE_42RowMajorVoltaTensorOpMultiplicandCrosswiseILi16ELi32EEELi0ESK_Li16EEENSA_INSB_ILi32ELi64EEESD_NSE_11ColumnMajorELi0ESK_Li8ELb0ESL_EENSN_ISR_SD_NSE_45ColumnMajorVoltaTensorOpMultiplicandCrosswiseILi16ELi32EEELi1ESK_Li16EEEfSF_NS4_9MmaPolicyINS1_4warp16MmaVoltaTensorOpINS6_ILi32ELi32ELi32EEESD_SP_SD_SV_fSF_NSY_17MmaTensorOpPolicyINS_4arch3MmaINS6_ILi16ELi16ELi4EEELi32ESD_SF_SD_SS_fSF_NS12_13OpMultiplyAddEEENSB_ILi1ELi1EEEEEbEENSB_ILi0ELi0EEES1A_Li1EEENS_21NumericArrayConverterISD_SD_Li16ELNS_15FloatRoundStyleE2ENS8_6thread14UnaryTransform8IdentityEEES1H_bEENS_8epilogue11threadblock8EpilogueIS7_S19_Li1ENS1K_22PredicatedTileIteratorINS1K_26OutputTileOptimalThreadMapINS1K_15OutputTileShapeILi64ELi4ELi4ELi2ELi1EEENS1O_ILi1ELi2ELi1ELi1ELi2EEELi128ELi4ELi32EEEfLb0ESL_Lb0EEENS1J_4warp29FragmentIteratorVoltaTensorOpIS10_NS6_ILi32ELi32ELi4EEEfSF_EENS1T_25TileIteratorVoltaTensorOpIS10_S1V_fSF_EENS1K_18SharedLoadIteratorINS1R_18CompactedThreadMapEfLi8EEEN10volta_fp1621HostLinearCombinationENSB_ILi0ELi2EEELi1ELi1EEENS4_30GemmIdentityThreadblockSwizzleILi8EEELb1EEEEEvNT_6ParamsE",
+    "file": "256_2048_4096_old_p0_o0/custom_00.sass",
+    "sha256": "c99a9a1fed934b6958bb4379938390357263bb565ae15ca40e6053578d1751a7",
+    "cubin_sha256": null,
+    "executable_sha256": "d01395f243cb3fae3e6c963352881c515e18fd272d4717f4a7864f20717fec32"
+  },
+  {
+    "run": "256_2048_4096_old_p0_o0",
+    "kind": "cublas",
+    "symbol": "volta_s884gemm_fp16_256x128_ldg8_tn",
+    "file": "256_2048_4096_old_p0_o0/cublas_00.sass",
+    "sha256": "e733da384e505cc2f50f34e875ae257b1ce468904b137fda3fbec431e4ec0bc0",
+    "cubin_sha256": "b0751742e14e305ccbad127bbd9b82b509f896d92045e76c1b6da442d5ae642a",
+    "executable_sha256": "d01395f243cb3fae3e6c963352881c515e18fd272d4717f4a7864f20717fec32"
+  },
+  {
+    "run": "128_4096_6144_old_p0_o0",
+    "kind": "custom",
+    "symbol": "_ZN7cutlass6KernelINS_4gemm6kernel4GemmINS1_11threadblock12MmaPipelinedINS1_9GemmShapeILi64ELi64ELi32EEENS_9transform11threadblock22PredicatedTileIteratorINS_11MatrixShapeILi64ELi32EEENS_6half_tENS_6layout8RowMajorELi1ENS8_29PitchLinearWarpRakedThreadMapINS_16PitchLinearShapeILi32ELi64EEELi128ENSH_ILi4ELi8EEELi8EEELi8ELb0ENSE_9NoPermuteEEENS9_19RegularTileIteratorISC_SD_NSE_42RowMajorVoltaTensorOpMultiplicandCrosswiseILi16ELi32EEELi0ESK_Li16EEENSA_INSB_ILi32ELi64EEESD_NSE_11ColumnMajorELi0ESK_Li8ELb0ESL_EENSN_ISR_SD_NSE_45ColumnMajorVoltaTensorOpMultiplicandCrosswiseILi16ELi32EEELi1ESK_Li16EEEfSF_NS4_9MmaPolicyINS1_4warp16MmaVoltaTensorOpINS6_ILi32ELi32ELi32EEESD_SP_SD_SV_fSF_NSY_17MmaTensorOpPolicyINS_4arch3MmaINS6_ILi16ELi16ELi4EEELi32ESD_SF_SD_SS_fSF_NS12_13OpMultiplyAddEEENSB_ILi1ELi1EEEEEbEENSB_ILi0ELi0EEES1A_Li1EEENS_21NumericArrayConverterISD_SD_Li16ELNS_15FloatRoundStyleE2ENS8_6thread14UnaryTransform8IdentityEEES1H_bEENS_8epilogue11threadblock8EpilogueIS7_S19_Li1ENS1K_22PredicatedTileIteratorINS1K_26OutputTileOptimalThreadMapINS1K_15OutputTileShapeILi64ELi4ELi4ELi2ELi1EEENS1O_ILi1ELi2ELi1ELi1ELi2EEELi128ELi4ELi32EEEfLb0ESL_Lb0EEENS1J_4warp29FragmentIteratorVoltaTensorOpIS10_NS6_ILi32ELi32ELi4EEEfSF_EENS1T_25TileIteratorVoltaTensorOpIS10_S1V_fSF_EENS1K_18SharedLoadIteratorINS1R_18CompactedThreadMapEfLi8EEEN10volta_fp1621HostLinearCombinationENSB_ILi0ELi2EEELi1ELi1EEENS4_30GemmIdentityThreadblockSwizzleILi8EEELb1EEEEEvNT_6ParamsE",
+    "file": "128_4096_6144_old_p0_o0/custom_00.sass",
+    "sha256": "c99a9a1fed934b6958bb4379938390357263bb565ae15ca40e6053578d1751a7",
+    "cubin_sha256": null,
+    "executable_sha256": "d01395f243cb3fae3e6c963352881c515e18fd272d4717f4a7864f20717fec32"
+  },
+  {
+    "run": "128_4096_6144_old_p0_o0",
+    "kind": "cublas",
+    "symbol": "volta_s884gemm_fp16_128x64_ldg8_tn",
+    "file": "128_4096_6144_old_p0_o0/cublas_00.sass",
+    "sha256": "8cc1660688c4a25da6ac1c796719c8cd09b7400cce4ec938c2afb62eec63fe93",
+    "cubin_sha256": "b0751742e14e305ccbad127bbd9b82b509f896d92045e76c1b6da442d5ae642a",
+    "executable_sha256": "d01395f243cb3fae3e6c963352881c515e18fd272d4717f4a7864f20717fec32"
+  },
+  {
+    "run": "256_512_1024_32_p3_o1",
+    "kind": "custom",
+    "symbol": "_ZN10volta_fp1617wmma_unaligned_v2ILi32EEEvPK6__halfS3_Pfiiiiiiff",
+    "file": "256_512_1024_32_p3_o1/custom_00.sass",
+    "sha256": "d224a81b9f825c30ae28c5b76fe648bc4d42359e1bd485efbe54a653423c467e",
+    "cubin_sha256": null,
+    "executable_sha256": "d01395f243cb3fae3e6c963352881c515e18fd272d4717f4a7864f20717fec32"
+  },
+  {
+    "run": "256_512_1024_32_p3_o1",
+    "kind": "cublas",
+    "symbol": "_ZN7cutlass7Kernel2I48cutlass_70_tensorop_s884gemm_f16_64x64_tn_align1EEvNT_6ParamsE",
+    "file": "256_512_1024_32_p3_o1/cublas_00.sass",
+    "sha256": "68a0731133b9a4e22947dfc3b21a871d3c57a34e2a7c5355e3110824e00f5bc0",
+    "cubin_sha256": "be4bdd531e98770ec10c527a0464f2cc57b1553d7977b5516031df3d6e66fb60",
+    "executable_sha256": "d01395f243cb3fae3e6c963352881c515e18fd272d4717f4a7864f20717fec32"
+  },
+  {
+    "run": "256_512_1024_32_p3_o1",
+    "kind": "cublas",
+    "symbol": "_ZN8cublasLt19splitKreduce_kernelILi32ELi16EiffffLb1ELb0ELb0EEEvNS_18cublasSplitKParamsIT4_EEPKT2_PKT3_PS7_PKS2_SC_PKT5_S6_PSD_PvlPS2_Pi",
+    "file": "256_512_1024_32_p3_o1/cublas_01.sass",
+    "sha256": "aff3f5009a4c4abae194823e690b58c082c6a87b38a37977248940a95adfdade",
+    "cubin_sha256": "f17b2b52387a2c3861e4f8519e84945d4b28e11b90a45c20d7edc822f1c456e7",
+    "executable_sha256": "d01395f243cb3fae3e6c963352881c515e18fd272d4717f4a7864f20717fec32"
+  },
+  {
+    "run": "512_512_2048_64_p3_o1",
+    "kind": "custom",
+    "symbol": "_ZN10volta_fp1617wmma_unaligned_v2ILi64EEEvPK6__halfS3_Pfiiiiiiff",
+    "file": "512_512_2048_64_p3_o1/custom_00.sass",
+    "sha256": "98ee5a059c96d802fe1a49609e53b3dd1d5c739e60b4f330073223e66b275483",
+    "cubin_sha256": null,
+    "executable_sha256": "d01395f243cb3fae3e6c963352881c515e18fd272d4717f4a7864f20717fec32"
+  },
+  {
+    "run": "512_512_2048_64_p3_o1",
+    "kind": "cublas",
+    "symbol": "_ZN7cutlass7Kernel2I49cutlass_70_tensorop_s884gemm_f16_128x64_tn_align1EEvNT_6ParamsE",
+    "file": "512_512_2048_64_p3_o1/cublas_00.sass",
+    "sha256": "71af3fdd64961b420e811aa571f304ba486aa1bb74ec2b00d54e83a63e6350f9",
+    "cubin_sha256": "be4bdd531e98770ec10c527a0464f2cc57b1553d7977b5516031df3d6e66fb60",
+    "executable_sha256": "d01395f243cb3fae3e6c963352881c515e18fd272d4717f4a7864f20717fec32"
+  },
+  {
+    "run": "512_4096_4096_old_p0_o0",
+    "kind": "custom",
+    "symbol": "_ZN7cutlass6KernelINS_4gemm6kernel4GemmINS1_11threadblock12MmaPipelinedINS1_9GemmShapeILi128ELi128ELi32EEENS_9transform11threadblock22PredicatedTileIteratorINS_11MatrixShapeILi128ELi32EEENS_6half_tENS_6layout8RowMajorELi1ENS8_29PitchLinearWarpRakedThreadMapINS_16PitchLinearShapeILi32ELi128EEELi128ENSH_ILi4ELi8EEELi8EEELi8ELb0ENSE_9NoPermuteEEENS9_19RegularTileIteratorISC_SD_NSE_42RowMajorVoltaTensorOpMultiplicandCrosswiseILi16ELi32EEELi0ESK_Li16EEENSA_INSB_ILi32ELi128EEESD_NSE_11ColumnMajorELi0ESK_Li8ELb0ESL_EENSN_ISR_SD_NSE_45ColumnMajorVoltaTensorOpMultiplicandCrosswiseILi16ELi32EEELi1ESK_Li16EEEfSF_NS4_9MmaPolicyINS1_4warp16MmaVoltaTensorOpINS6_ILi64ELi64ELi32EEESD_SP_SD_SV_fSF_NSY_17MmaTensorOpPolicyINS_4arch3MmaINS6_ILi16ELi16ELi4EEELi32ESD_SF_SD_SS_fSF_NS12_13OpMultiplyAddEEENSB_ILi1ELi1EEEEEbEENSB_ILi0ELi0EEES1A_Li1EEENS_21NumericArrayConverterISD_SD_Li32ELNS_15FloatRoundStyleE2ENS8_6thread14UnaryTransform8IdentityEEES1H_bEENS_8epilogue11threadblock8EpilogueIS7_S19_Li1ENS1K_22PredicatedTileIteratorINS1K_26OutputTileOptimalThreadMapINS1K_15OutputTileShapeILi128ELi4ELi4ELi2ELi1EEENS1O_ILi1ELi2ELi2ELi1ELi4EEELi128ELi4ELi32EEEfLb0ESL_Lb0EEENS1J_4warp29FragmentIteratorVoltaTensorOpIS10_NS6_ILi32ELi32ELi4EEEfSF_EENS1T_25TileIteratorVoltaTensorOpIS10_S1V_fSF_EENS1K_18SharedLoadIteratorINS1R_18CompactedThreadMapEfLi8EEEN10volta_fp1621CopyLinearCombinationENSB_ILi0ELi2EEELi1ELi1EEENS4_30GemmIdentityThreadblockSwizzleILi8EEELb0EEEEEvNT_6ParamsE",
+    "file": "512_4096_4096_old_p0_o0/custom_00.sass",
+    "sha256": "18b84fc7eb97593b241c585765ea54383cf69f7b3841b609d505c25f2f4dd7d3",
+    "cubin_sha256": null,
+    "executable_sha256": "d01395f243cb3fae3e6c963352881c515e18fd272d4717f4a7864f20717fec32"
+  },
+  {
+    "run": "512_4096_4096_old_p0_o0",
+    "kind": "cublas",
+    "symbol": "_ZN7cutlass7Kernel2I50cutlass_70_tensorop_s884gemm_f16_128x128_tn_align8EEvNT_6ParamsE",
+    "file": "512_4096_4096_old_p0_o0/cublas_00.sass",
+    "sha256": "990cf30b4ae4e374dddc33825530064831dd66098ca967365e257b1c306f6645",
+    "cubin_sha256": "be4bdd531e98770ec10c527a0464f2cc57b1553d7977b5516031df3d6e66fb60",
+    "executable_sha256": "d01395f243cb3fae3e6c963352881c515e18fd272d4717f4a7864f20717fec32"
+  }
+]

@@ -1,0 +1,328 @@
+
+M=131 N=259 K=1
+lda=4 ldb=7 ldc=268 offset=1
+GAP mode=s128 slices=1 workspace=0
+path=s128
+order=cublas,custom
+cuBLAS  9.728 us 0.007 TFLOPS
+FP16    12.186 us 0.006 TFLOPS
+ratio   79.832%
+validation alpha=0.75 beta=0.25
+relative L2 0
+cosine 1.000000000000
+max error 0
+
+M=131 N=259 K=15
+lda=18 ldb=21 ldc=268 offset=1
+GAP mode=s128 slices=1 workspace=0
+path=s128
+order=cublas,custom
+cuBLAS  8.192 us 0.124 TFLOPS
+FP16    12.186 us 0.084 TFLOPS
+ratio   67.227%
+validation alpha=0.75 beta=0.25
+relative L2 1.05509599e-07
+cosine 1.000000000000
+max error 1.43051147e-06
+
+M=131 N=259 K=31
+lda=34 ldb=37 ldc=268 offset=1
+GAP mode=s128 slices=1 workspace=0
+path=s128
+order=cublas,custom
+cuBLAS  9.114 us 0.231 TFLOPS
+FP16    12.186 us 0.173 TFLOPS
+ratio   74.790%
+validation alpha=0.75 beta=0.25
+relative L2 1.62388212e-07
+cosine 1.000000000000
+max error 2.38418579e-06
+
+M=131 N=259 K=32
+lda=35 ldb=38 ldc=268 offset=1
+GAP mode=s128 slices=1 workspace=0
+path=s128
+order=cublas,custom
+cuBLAS  8.704 us 0.249 TFLOPS
+FP16    12.390 us 0.175 TFLOPS
+ratio   70.248%
+validation alpha=0.75 beta=0.25
+relative L2 1.60801731e-07
+cosine 1.000000000000
+max error 2.14576721e-06
+
+M=131 N=259 K=33
+lda=36 ldb=39 ldc=268 offset=1
+GAP mode=s128 slices=1 workspace=0
+path=s128
+order=cublas,custom
+cuBLAS  9.626 us 0.233 TFLOPS
+FP16    13.414 us 0.167 TFLOPS
+ratio   71.756%
+validation alpha=0.75 beta=0.25
+relative L2 1.68022212e-07
+cosine 1.000000000000
+max error 2.38418579e-06
+
+M=131 N=259 K=65
+lda=68 ldb=71 ldc=268 offset=1
+GAP mode=s128 slices=1 workspace=0
+path=s128
+order=cublas,custom
+cuBLAS  11.264 us 0.392 TFLOPS
+FP16    15.565 us 0.283 TFLOPS
+ratio   72.368%
+validation alpha=0.75 beta=0.25
+relative L2 2.12232225e-07
+cosine 1.000000000000
+max error 6.67572021e-06
+
+M=131 N=259 K=129
+lda=132 ldb=135 ldc=268 offset=1
+GAP mode=s128 slices=1 workspace=0
+path=s128
+order=cublas,custom
+cuBLAS  9.011 us 0.971 TFLOPS
+FP16    20.582 us 0.425 TFLOPS
+ratio   43.781%
+validation alpha=0.75 beta=0.25
+relative L2 0
+cosine 1.000000000000
+max error 0
+
+M=131 N=259 K=257
+lda=260 ldb=263 ldc=268 offset=1
+GAP mode=s128 slices=1 workspace=0
+path=s128
+order=cublas,custom
+cuBLAS  18.432 us 0.946 TFLOPS
+FP16    29.491 us 0.591 TFLOPS
+ratio   62.500%
+validation alpha=0.75 beta=0.25
+relative L2 4.61906467e-07
+cosine 1.000000000000
+max error 2.28881836e-05
+========= COMPUTE-SANITIZER
+
+M=131 N=259 K=257
+lda=260 ldb=263 ldc=268 offset=1
+GAP mode=s128 slices=3 workspace=36
+path=s128
+order=cublas,custom
+cuBLAS  1002.496 us 0.017 TFLOPS
+FP16    2506.752 us 0.007 TFLOPS
+ratio   39.992%
+validation alpha=0.75 beta=0.25
+relative L2 2.57622242e-07
+cosine 1.000000000000
+max error 7.62939453e-06
+========= ERROR SUMMARY: 0 errors
+========= COMPUTE-SANITIZER
+
+M=131 N=259 K=257
+lda=260 ldb=263 ldc=268 offset=1
+GAP mode=s128 slices=3 workspace=36
+path=s128
+order=cublas,custom
+cuBLAS  582.656 us 0.030 TFLOPS
+FP16    2082.816 us 0.008 TFLOPS
+ratio   27.974%
+validation alpha=0.75 beta=0.25
+relative L2 2.57622242e-07
+cosine 1.000000000000
+max error 7.62939453e-06
+========= ERROR SUMMARY: 0 errors
+========= COMPUTE-SANITIZER
+
+M=131 N=259 K=257
+lda=260 ldb=263 ldc=268 offset=1
+GAP mode=s128 slices=3 workspace=36
+path=s128
+order=cublas,custom
+cuBLAS  734.208 us 0.024 TFLOPS
+FP16    518.144 us 0.034 TFLOPS
+ratio   141.700%
+validation alpha=0.75 beta=0.25
+relative L2 2.57622242e-07
+cosine 1.000000000000
+max error 7.62939453e-06
+========= ERROR SUMMARY: 0 errors
+========= COMPUTE-SANITIZER
+
+M=131 N=259 K=257
+lda=260 ldb=263 ldc=268 offset=1
+GAP mode=s128 slices=3 workspace=36
+path=s128
+order=cublas,custom
+cuBLAS  148484.100 us 0.000 TFLOPS
+FP16    105854.973 us 0.000 TFLOPS
+ratio   140.271%
+validation alpha=0.75 beta=0.25
+relative L2 2.57622242e-07
+cosine 1.000000000000
+max error 7.62939453e-06
+========= RACECHECK SUMMARY: 0 hazards displayed (0 errors, 0 warnings)
+
+M=131 N=259 K=1
+lda=4 ldb=7 ldc=268 offset=1
+GAP mode=p128 slices=1 workspace=135716
+path=p128
+order=cublas,custom
+cuBLAS  8.192 us 0.008 TFLOPS
+FP16    14.029 us 0.005 TFLOPS
+ratio   58.394%
+validation alpha=0.75 beta=0.25
+relative L2 0
+cosine 1.000000000000
+max error 0
+
+M=131 N=259 K=15
+lda=18 ldb=21 ldc=268 offset=1
+GAP mode=p128 slices=1 workspace=135716
+path=p128
+order=cublas,custom
+cuBLAS  10.138 us 0.100 TFLOPS
+FP16    14.029 us 0.073 TFLOPS
+ratio   72.263%
+validation alpha=0.75 beta=0.25
+relative L2 1.05539251e-07
+cosine 1.000000000000
+max error 1.43051147e-06
+
+M=131 N=259 K=31
+lda=34 ldb=37 ldc=268 offset=1
+GAP mode=p128 slices=1 workspace=135716
+path=p128
+order=cublas,custom
+cuBLAS  9.011 us 0.233 TFLOPS
+FP16    14.438 us 0.146 TFLOPS
+ratio   62.411%
+validation alpha=0.75 beta=0.25
+relative L2 1.62352968e-07
+cosine 1.000000000000
+max error 2.38418579e-06
+
+M=131 N=259 K=32
+lda=35 ldb=38 ldc=268 offset=1
+GAP mode=p128 slices=1 workspace=135716
+path=p128
+order=cublas,custom
+cuBLAS  8.704 us 0.249 TFLOPS
+FP16    14.234 us 0.153 TFLOPS
+ratio   61.151%
+validation alpha=0.75 beta=0.25
+relative L2 1.60767927e-07
+cosine 1.000000000000
+max error 2.14576721e-06
+
+M=131 N=259 K=33
+lda=36 ldb=39 ldc=268 offset=1
+GAP mode=p128 slices=1 workspace=135716
+path=p128
+order=cublas,custom
+cuBLAS  9.523 us 0.235 TFLOPS
+FP16    15.053 us 0.149 TFLOPS
+ratio   63.265%
+validation alpha=0.75 beta=0.25
+relative L2 1.67974896e-07
+cosine 1.000000000000
+max error 2.38418579e-06
+
+M=131 N=259 K=65
+lda=68 ldb=71 ldc=268 offset=1
+GAP mode=p128 slices=1 workspace=135716
+path=p128
+order=cublas,custom
+cuBLAS  11.366 us 0.388 TFLOPS
+FP16    17.203 us 0.256 TFLOPS
+ratio   66.071%
+validation alpha=0.75 beta=0.25
+relative L2 2.12089629e-07
+cosine 1.000000000000
+max error 6.67572021e-06
+
+M=131 N=259 K=129
+lda=132 ldb=135 ldc=268 offset=1
+GAP mode=p128 slices=1 workspace=135716
+path=p128
+order=cublas,custom
+cuBLAS  9.114 us 0.961 TFLOPS
+FP16    22.016 us 0.398 TFLOPS
+ratio   41.395%
+validation alpha=0.75 beta=0.25
+relative L2 4.58972923e-09
+cosine 1.000000000000
+max error 4.76837158e-07
+
+M=131 N=259 K=257
+lda=260 ldb=263 ldc=268 offset=1
+GAP mode=p128 slices=1 workspace=135716
+path=p128
+order=cublas,custom
+cuBLAS  18.227 us 0.957 TFLOPS
+FP16    30.515 us 0.572 TFLOPS
+ratio   59.732%
+validation alpha=0.75 beta=0.25
+relative L2 4.61904594e-07
+cosine 1.000000000000
+max error 2.28881836e-05
+========= COMPUTE-SANITIZER
+
+M=131 N=259 K=257
+lda=260 ldb=263 ldc=268 offset=1
+GAP mode=p128 slices=3 workspace=407148
+path=p128
+order=cublas,custom
+cuBLAS  1026.048 us 0.017 TFLOPS
+FP16    1542.144 us 0.011 TFLOPS
+ratio   66.534%
+validation alpha=0.75 beta=0.25
+relative L2 2.71529345e-07
+cosine 1.000000000000
+max error 1.04904175e-05
+========= ERROR SUMMARY: 0 errors
+========= COMPUTE-SANITIZER
+
+M=131 N=259 K=257
+lda=260 ldb=263 ldc=268 offset=1
+GAP mode=p128 slices=3 workspace=407148
+path=p128
+order=cublas,custom
+cuBLAS  592.896 us 0.029 TFLOPS
+FP16    1233.920 us 0.014 TFLOPS
+ratio   48.050%
+validation alpha=0.75 beta=0.25
+relative L2 2.71529345e-07
+cosine 1.000000000000
+max error 1.04904175e-05
+========= ERROR SUMMARY: 0 errors
+========= COMPUTE-SANITIZER
+
+M=131 N=259 K=257
+lda=260 ldb=263 ldc=268 offset=1
+GAP mode=p128 slices=3 workspace=407148
+path=p128
+order=cublas,custom
+cuBLAS  730.112 us 0.024 TFLOPS
+FP16    250.880 us 0.070 TFLOPS
+ratio   291.020%
+validation alpha=0.75 beta=0.25
+relative L2 2.71529345e-07
+cosine 1.000000000000
+max error 1.04904175e-05
+========= ERROR SUMMARY: 0 errors
+========= COMPUTE-SANITIZER
+
+M=131 N=259 K=257
+lda=260 ldb=263 ldc=268 offset=1
+GAP mode=p128 slices=3 workspace=407148
+path=p128
+order=cublas,custom
+cuBLAS  160812.027 us 0.000 TFLOPS
+FP16    70348.801 us 0.000 TFLOPS
+ratio   228.592%
+validation alpha=0.75 beta=0.25
+relative L2 2.71529345e-07
+cosine 1.000000000000
+max error 1.04904175e-05
+========= RACECHECK SUMMARY: 0 hazards displayed (0 errors, 0 warnings)

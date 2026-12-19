@@ -1,0 +1,96 @@
+
+M=131 N=1540 K=6144
+splitK=4 workspace=300
+path=HMMA-64-split
+order=cublas,custom
+cuBLAS  183.603 us 13.502 TFLOPS
+FP16    114.893 us 21.576 TFLOPS
+ratio   159.804%
+validation alpha=1 beta=0
+relative L2 9.51976371e-07
+cosine 0.999999999999
+max error 0.000190734863
+
+M=131 N=1540 K=6144
+splitK=4 workspace=300
+path=HMMA-64-split-reuse
+order=cublas,custom
+cuBLAS  185.242 us 13.382 TFLOPS
+FP16    112.947 us 21.948 TFLOPS
+ratio   164.007%
+validation alpha=1 beta=0
+relative L2 9.51976371e-07
+cosine 0.999999999999
+max error 0.000190734863
+
+M=131 N=1540 K=6144
+splitK=4 workspace=300
+path=HMMA-64-split
+order=cublas,custom
+cuBLAS  185.651 us 13.353 TFLOPS
+FP16    114.893 us 21.576 TFLOPS
+ratio   161.586%
+validation alpha=0.75 beta=0.25
+relative L2 9.52295456e-07
+cosine 0.999999999999
+max error 0.000143051147
+
+M=131 N=1540 K=6144
+splitK=4 workspace=300
+path=HMMA-64-split-reuse
+order=cublas,custom
+cuBLAS  186.266 us 13.309 TFLOPS
+FP16    113.050 us 21.928 TFLOPS
+ratio   164.764%
+validation alpha=0.75 beta=0.25
+relative L2 9.52295456e-07
+cosine 0.999999999999
+max error 0.000143051147
+
+M=131 N=1540 K=6144
+splitK=4 workspace=300
+path=HMMA-64-split
+order=cublas,custom
+cuBLAS  185.754 us 13.346 TFLOPS
+FP16    114.074 us 21.731 TFLOPS
+ratio   162.837%
+validation alpha=1 beta=1
+relative L2 9.51796877e-07
+cosine 0.999999999999
+max error 0.000190734863
+
+M=131 N=1540 K=6144
+splitK=4 workspace=300
+path=HMMA-64-split-reuse
+order=cublas,custom
+cuBLAS  186.163 us 13.316 TFLOPS
+FP16    113.254 us 21.889 TFLOPS
+ratio   164.376%
+validation alpha=1 beta=1
+relative L2 9.51796877e-07
+cosine 0.999999999999
+max error 0.000190734863
+
+M=131 N=1540 K=6144
+splitK=4 workspace=300
+path=HMMA-64-split
+order=cublas,custom
+cuBLAS  185.344 us 13.375 TFLOPS
+FP16    114.688 us 21.615 TFLOPS
+ratio   161.607%
+validation alpha=-0.5 beta=-0.25
+relative L2 9.51921219e-07
+cosine 0.999999999999
+max error 9.53674316e-05
+
+M=131 N=1540 K=6144
+splitK=4 workspace=300
+path=HMMA-64-split-reuse
+order=cublas,custom
+cuBLAS  185.446 us 13.368 TFLOPS
+FP16    112.947 us 21.948 TFLOPS
+ratio   164.189%
+validation alpha=-0.5 beta=-0.25
+relative L2 9.51921219e-07
+cosine 0.999999999999
+max error 9.53674316e-05

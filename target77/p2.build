@@ -1,0 +1,9 @@
+ptxas info    : 2 bytes gmem, 16 bytes cmem[4]
+ptxas info    : Compiling entry function '_Z6nativeILi2EEvPK5uint4S2_Pfi' for 'sm_70'
+ptxas info    : Function properties for _Z6nativeILi2EEvPK5uint4S2_Pfi
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 168 registers, 16384 bytes smem, 380 bytes cmem[0]
+ptxas info    : Compiling entry function '_Z4packPK5uint4PS_ii' for 'sm_70'
+ptxas info    : Function properties for _Z4packPK5uint4PS_ii
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 14 registers, 376 bytes cmem[0]

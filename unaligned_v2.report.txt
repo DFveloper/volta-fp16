@@ -1,0 +1,73 @@
+Existing kernel: IDENTICAL _ZN10volta_fp1614wmma_unalignedEPK6__halfS2_Pfiiiiiiff
+Existing kernel: IDENTICAL _ZN7cutlass6KernelINS_4gemm6kernel4GemmINS1_11threadblock12M
+Existing kernel: IDENTICAL _ZN7cutlass6KernelINS_4gemm6kernel4GemmINS1_11threadblock12M
+Existing kernel: IDENTICAL _ZN7cutlass6KernelINS_4gemm6kernel4GemmINS1_11threadblock12M
+Existing kernel: IDENTICAL _ZN7cutlass6KernelINS_4gemm6kernel4GemmINS1_11threadblock12M
+Existing kernel: IDENTICAL _ZN7cutlass6KernelINS_4gemm6kernel4GemmINS1_11threadblock12M
+
+==== v2_64 ====
+Total instructions: 1840
+Mainloop instructions: 442
+Mainloop HMMA: 128
+HMMA         128
+IMAD         58
+IADD3        57
+LEA          46
+ISETP        36
+PRMT         32
+LDG          32
+STS          32
+LDS          16
+NOP          2
+BAR          2
+BRA          1
+Nested backward branches: 0
+Address arithmetic / HMMA: 0.8125
+
+==== v2_32 ====
+Total instructions: 712
+Mainloop instructions: 154
+Mainloop HMMA: 32
+HMMA         32
+ISETP        20
+IMAD         20
+IADD3        19
+PRMT         16
+LDG          16
+STS          16
+LDS          8
+LEA          2
+NOP          2
+BAR          2
+BRA          1
+Nested backward branches: 0
+Address arithmetic / HMMA: 0.6875
+
+==== old ====
+Total instructions: 720
+Mainloop instructions: 294
+Mainloop HMMA: 32
+IMAD         68
+LEA          47
+ISETP        36
+HMMA         32
+SHF          19
+IADD3        15
+PRMT         14
+LDG          14
+STS          14
+LOP3         8
+LDS          8
+BRA          7
+BMOV         2
+BSSY         2
+BSYNC        2
+NOP          2
+BAR          2
+SHFL         1
+S2R          1
+Nested backward branches: 1
+  08c0..11d0 instructions=146 HMMA=0
+Address arithmetic / HMMA: 3.59375
+
+WMMA V2 SASS VERIFIED

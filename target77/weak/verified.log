@@ -1,0 +1,19 @@
+runs 29 rounds 133
+33.memcheck relative_L2=0 max_abs=0 finite=1 cosine=1 exact=1 cpuL2=2.49600088e-06
+39.e2m1.check relative_L2=0 max_abs=0 finite=1 cosine=1 exact=1 cpuL2=0
+39.memcheck relative_L2=1.42663268e-06 max_abs=0.000427246094 finite=1 cosine=0.999999999999 exact=0 cpuL2=2.20659399e-06
+39.scaled.check relative_L2=1.42611266e-06 max_abs=2.56113708e-08 finite=1 cosine=0.999999999999 exact=0 cpuL2=2.17444093e-06
+39.seed.check relative_L2=1.42430969e-06 max_abs=0.000411987305 finite=1 cosine=0.999999999999 exact=0 cpuL2=1.89717986e-06
+39.synccheck relative_L2=1.42663268e-06 max_abs=0.000427246094 finite=1 cosine=0.999999999999 exact=0 cpuL2=2.20659399e-06
+39.uniform.check relative_L2=1.42663268e-06 max_abs=0.000427246094 finite=1 cosine=0.999999999999 exact=0 cpuL2=2.20659399e-06
+41.e2m1.check relative_L2=0 max_abs=0 finite=1 cosine=1 exact=1 cpuL2=0
+41.memcheck relative_L2=0 max_abs=0 finite=1 cosine=1 exact=1 cpuL2=2.49600088e-06
+41.scaled.check relative_L2=0 max_abs=0 finite=1 cosine=1 exact=1 cpuL2=2.45408367e-06
+41.seed.check relative_L2=0 max_abs=0 finite=1 cosine=1 exact=1 cpuL2=2.22153459e-06
+41.synccheck relative_L2=0 max_abs=0 finite=1 cosine=1 exact=1 cpuL2=2.49600088e-06
+41.uniform.check relative_L2=0 max_abs=0 finite=1 cosine=1 exact=1 cpuL2=2.49600088e-06
+43.memcheck relative_L2=0 max_abs=0 finite=1 cosine=1 exact=1 cpuL2=1.58853322e-06
+37 14_tail loop matched
+38 33_tail loop matched
+39 41_tail loop matched
+14_main 41_main loop matched

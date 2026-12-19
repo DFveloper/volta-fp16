@@ -1,0 +1,54 @@
+--- a/run.cu
++++ b/run.cu
+@@ -231,8 +231,8 @@
+     using Tail=cutlass::gemm::device::Gemm<
+         H,cutlass::layout::RowMajor,H,cutlass::layout::ColumnMajor,float,cutlass::layout::RowMajor,
+         float,cutlass::arch::OpClassTensorOp,cutlass::arch::Sm70,
+-        cutlass::gemm::GemmShape<128,128,32>,
+-        cutlass::gemm::GemmShape<(VAR==14?64:32),(VAR==13?64:32),32>,
++        cutlass::gemm::GemmShape<128,128,(VAR==27?64:32)>,
++        cutlass::gemm::GemmShape<(VAR==14 || VAR==27?64:32),(VAR==13?64:32),(VAR==27?64:32)>,
+         cutlass::gemm::GemmShape<8,8,4>,
+         cutlass::epilogue::thread::LinearCombination<float,4,float,float>,
+         cutlass::gemm::threadblock::GemmIdentityThreadblockSwizzle<8>,2,8,8,false>;
+@@ -245,6 +245,7 @@
+         CHECK(tail.initialize(t));
+         using TKern=Tail::GemmKernel;
+         int tb;
++        if(sizeof(TKern::SharedStorage)>49152) CHECK(cudaFuncSetAttribute(cutlass::Kernel<TKern>,cudaFuncAttributeMaxDynamicSharedMemorySize,sizeof(TKern::SharedStorage)));
+         CHECK(cudaOccupancyMaxActiveBlocksPerMultiprocessor(&tb,cutlass::Kernel<TKern>,TKern::kThreadCount,sizeof(TKern::SharedStorage)));
+         fprintf(stderr,"tail CTAs/SM %d threads %d shared %zu\n",tb,TKern::kThreadCount,sizeof(TKern::SharedStorage));
+     }
+--- a/overlay/cutlass/gemm/threadblock/full.h
++++ b/overlay/cutlass/gemm/threadblock/full.h
+@@ -10,7 +10,7 @@
+         ptr=x+((A?off.row():off.column())+t.strided())*4096+t.contiguous();
+     }
+     CUTLASS_DEVICE void clear_mask(bool z=true){ live &= !z; }
+-    CUTLASS_DEVICE void operator++(){ptr+=32;}
++    CUTLASS_DEVICE void operator++(){ptr+=Map::Shape::kContiguous;}
+     CUTLASS_DEVICE void load(typename I::Fragment &f){
+         static_assert(Map::kElementsPerAccess==8);
+         #pragma unroll
+--- a/overlay/cutlass/gemm/threadblock/mma_pipelined.h
++++ b/overlay/cutlass/gemm/threadblock/mma_pipelined.h
+@@ -334,16 +334,16 @@
+         // Load warp-level tiles from shared memory, wrapping to k offset if this is the last group
+         // as the case may be.
+ 
+-        if (warp_mma_k == (VAR==2?4:7)) {
++        if (warp_mma_k == (VAR==2?4:Base::kWarpGemmIterations-1)) {
+ 
+           // Write fragments to shared memory
+           this->smem_iterator_A_.store(transform_A_(tb_frag_A));
+ 
+         }
+-        if (warp_mma_k == (VAR==2?6:7)) {
++        if (warp_mma_k == (VAR==2?6:Base::kWarpGemmIterations-1)) {
+           this->smem_iterator_B_.store(transform_B_(tb_frag_B));
+         }
+-        if (warp_mma_k == 7) {
++        if (warp_mma_k == Base::kWarpGemmIterations-1) {
+ 
+           // Wait until we have at least one completed global fetch stage
+           gmem_wait();

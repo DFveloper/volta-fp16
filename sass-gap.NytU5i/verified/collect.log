@@ -1,0 +1,44 @@
++ cuobjdump --dump-sass /home/user/volta-fp16/bench_unaligned_v2
++ nsys profile --trace=cuda --sample=none --force-overwrite=true -o /home/user/volta-fp16/sass-gap.NytU5i/255_511_1023_32_p0_o0/profile /home/user/volta-fp16/bench_unaligned_v2 255 511 1023 10
++ nsys export --type=sqlite --force-overwrite=true -o /home/user/volta-fp16/sass-gap.NytU5i/255_511_1023_32_p0_o0/profile.sqlite /home/user/volta-fp16/sass-gap.NytU5i/255_511_1023_32_p0_o0/profile.nsys-rep
++ /home/user/volta-fp16/bench_unaligned_v2 255 511 1023 10
++ cuobjdump --dump-sass /home/user/volta-fp16/sass-gap.NytU5i/255_511_1023_32_p0_o0/loaded-23.cubin
++ cuobjdump --dump-sass /home/user/volta-fp16/sass-gap.NytU5i/255_511_1023_32_p0_o0/loaded-24.cubin
+VERIFIED: 255_511_1023_32_p0_o0 | custom=1 | cuBLAS=2 | cubins=2
++ nsys profile --trace=cuda --sample=none --force-overwrite=true -o /home/user/volta-fp16/sass-gap.NytU5i/128_4096_4095_64_p0_o0/profile /home/user/volta-fp16/bench_unaligned_v2 128 4096 4095 10
++ nsys export --type=sqlite --force-overwrite=true -o /home/user/volta-fp16/sass-gap.NytU5i/128_4096_4095_64_p0_o0/profile.sqlite /home/user/volta-fp16/sass-gap.NytU5i/128_4096_4095_64_p0_o0/profile.nsys-rep
++ /home/user/volta-fp16/bench_unaligned_v2 128 4096 4095 10
+VERIFIED: 128_4096_4095_64_p0_o0 | custom=1 | cuBLAS=1 | cubins=1
++ nsys profile --trace=cuda --sample=none --force-overwrite=true -o /home/user/volta-fp16/sass-gap.NytU5i/127_129_127_32_p0_o0/profile /home/user/volta-fp16/bench_unaligned_v2 127 129 127 10
++ nsys export --type=sqlite --force-overwrite=true -o /home/user/volta-fp16/sass-gap.NytU5i/127_129_127_32_p0_o0/profile.sqlite /home/user/volta-fp16/sass-gap.NytU5i/127_129_127_32_p0_o0/profile.nsys-rep
++ /home/user/volta-fp16/bench_unaligned_v2 127 129 127 10
++ cuobjdump --dump-sass /home/user/volta-fp16/sass-gap.NytU5i/127_129_127_32_p0_o0/loaded-23.cubin
+VERIFIED: 127_129_127_32_p0_o0 | custom=1 | cuBLAS=1 | cubins=1
++ nsys profile --trace=cuda --sample=none --force-overwrite=true -o /home/user/volta-fp16/sass-gap.NytU5i/511_513_1025_64_p0_o0/profile /home/user/volta-fp16/bench_unaligned_v2 511 513 1025 10
++ nsys export --type=sqlite --force-overwrite=true -o /home/user/volta-fp16/sass-gap.NytU5i/511_513_1025_64_p0_o0/profile.sqlite /home/user/volta-fp16/sass-gap.NytU5i/511_513_1025_64_p0_o0/profile.nsys-rep
++ /home/user/volta-fp16/bench_unaligned_v2 511 513 1025 10
+VERIFIED: 511_513_1025_64_p0_o0 | custom=1 | cuBLAS=1 | cubins=1
++ nsys profile --trace=cuda --sample=none --force-overwrite=true -o /home/user/volta-fp16/sass-gap.NytU5i/256_2048_4096_old_p0_o0/profile /home/user/volta-fp16/bench_unaligned_v2 256 2048 4096 10
++ nsys export --type=sqlite --force-overwrite=true -o /home/user/volta-fp16/sass-gap.NytU5i/256_2048_4096_old_p0_o0/profile.sqlite /home/user/volta-fp16/sass-gap.NytU5i/256_2048_4096_old_p0_o0/profile.nsys-rep
++ /home/user/volta-fp16/bench_unaligned_v2 256 2048 4096 10
++ cuobjdump --dump-sass /home/user/volta-fp16/sass-gap.NytU5i/256_2048_4096_old_p0_o0/loaded-22.cubin
+VERIFIED: 256_2048_4096_old_p0_o0 | custom=1 | cuBLAS=1 | cubins=1
++ nsys profile --trace=cuda --sample=none --force-overwrite=true -o /home/user/volta-fp16/sass-gap.NytU5i/128_4096_6144_old_p0_o0/profile /home/user/volta-fp16/bench_unaligned_v2 128 4096 6144 10
++ nsys export --type=sqlite --force-overwrite=true -o /home/user/volta-fp16/sass-gap.NytU5i/128_4096_6144_old_p0_o0/profile.sqlite /home/user/volta-fp16/sass-gap.NytU5i/128_4096_6144_old_p0_o0/profile.nsys-rep
++ /home/user/volta-fp16/bench_unaligned_v2 128 4096 6144 10
+VERIFIED: 128_4096_6144_old_p0_o0 | custom=1 | cuBLAS=1 | cubins=1
++ nsys profile --trace=cuda --sample=none --force-overwrite=true -o /home/user/volta-fp16/sass-gap.NytU5i/256_512_1024_32_p3_o1/profile /home/user/volta-fp16/bench_unaligned_v2 256 512 1024 10
++ nsys export --type=sqlite --force-overwrite=true -o /home/user/volta-fp16/sass-gap.NytU5i/256_512_1024_32_p3_o1/profile.sqlite /home/user/volta-fp16/sass-gap.NytU5i/256_512_1024_32_p3_o1/profile.nsys-rep
++ /home/user/volta-fp16/bench_unaligned_v2 256 512 1024 10
+VERIFIED: 256_512_1024_32_p3_o1 | custom=1 | cuBLAS=2 | cubins=2
++ nsys profile --trace=cuda --sample=none --force-overwrite=true -o /home/user/volta-fp16/sass-gap.NytU5i/512_512_2048_64_p3_o1/profile /home/user/volta-fp16/bench_unaligned_v2 512 512 2048 10
++ nsys export --type=sqlite --force-overwrite=true -o /home/user/volta-fp16/sass-gap.NytU5i/512_512_2048_64_p3_o1/profile.sqlite /home/user/volta-fp16/sass-gap.NytU5i/512_512_2048_64_p3_o1/profile.nsys-rep
++ /home/user/volta-fp16/bench_unaligned_v2 512 512 2048 10
+VERIFIED: 512_512_2048_64_p3_o1 | custom=1 | cuBLAS=1 | cubins=1
++ nsys profile --trace=cuda --sample=none --force-overwrite=true -o /home/user/volta-fp16/sass-gap.NytU5i/512_4096_4096_old_p0_o0/profile /home/user/volta-fp16/bench_unaligned_v2 512 4096 4096 10
++ nsys export --type=sqlite --force-overwrite=true -o /home/user/volta-fp16/sass-gap.NytU5i/512_4096_4096_old_p0_o0/profile.sqlite /home/user/volta-fp16/sass-gap.NytU5i/512_4096_4096_old_p0_o0/profile.nsys-rep
++ /home/user/volta-fp16/bench_unaligned_v2 512 4096 4096 10
+VERIFIED: 512_4096_4096_old_p0_o0 | custom=1 | cuBLAS=1 | cubins=1
+
+ALL EXTRACTIONS VERIFIED
+Manifest entries: 20

@@ -1,0 +1,7 @@
+CUSTOM | 8.529 us | grid=5x4x1 | block=128x1x1 | regs=80 | smem=8192 | calls=15
+void volta_fp16::wmma_unaligned_v2<(int)32>(const __half *, const __half *, float *, int, int, int, int, int, int, float, float)
+_ZN10volta_fp1617wmma_unaligned_v2ILi32EEEvPK6__halfS3_Pfiiiiiiff
+
+EXTERNAL | 6.724 us | grid=16x2x1 | block=128x1x1 | regs=94 | smem=17408 | calls=15
+void cutlass::Kernel2<cutlass_70_wmma_tensorop_s161616gemm_f16_32x32_64x2_tn_align1>(T1::Params)
+_ZN7cutlass7Kernel2I61cutlass_70_wmma_tensorop_s161616gemm_f16_32x32_64x2_tn_align1EEvNT_6ParamsE

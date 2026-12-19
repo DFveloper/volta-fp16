@@ -1,0 +1,54 @@
+
+==== P128 ====
+Mainloop: 613 -> 516
+HMMA        256 ->  256
+ISETP        48 ->    3
+LOP3         49 ->   37
+SHF          45 ->    9
+R2P           0 ->    3
+PRMT         72 ->   72
+LDG          48 ->   48
+STS          12 ->   12
+LDS          24 ->   24
+BAR           1 ->    1
+
+==== P64 ====
+Mainloop: 369 -> 309
+HMMA        128 ->  128
+ISETP        33 ->    3
+LOP3         35 ->   27
+SHF          30 ->    6
+R2P           0 ->    2
+PRMT         48 ->   48
+LDG          32 ->   32
+STS           8 ->    8
+LDS          16 ->   16
+BAR           1 ->    1
+
+==== S128 ====
+Mainloop: 620 -> 516
+HMMA        256 ->  256
+ISETP        48 ->    3
+LOP3         54 ->   37
+SHF          45 ->    9
+R2P           0 ->    3
+PRMT         72 ->   72
+LDG          48 ->   48
+STS          12 ->   12
+LDS          24 ->   24
+BAR           1 ->    1
+
+==== S64 ====
+Mainloop: 367 -> 309
+HMMA        128 ->  128
+ISETP        33 ->    4
+LOP3         35 ->   27
+SHF          30 ->    6
+R2P           0 ->    2
+PRMT         48 ->   48
+LDG          32 ->   32
+STS           8 ->    8
+LDS          16 ->   16
+BAR           1 ->    1
+
+SASS CHECK COMPLETE

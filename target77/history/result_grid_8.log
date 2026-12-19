@@ -1,0 +1,13 @@
+GPU: Tesla V100-SXM2-16GB, SM 7.0, 80 SMs
+Words: 5242880, FP4 values: 41943040
+Packed input: 20.00 MiB
+FP16 input: 80.00 MiB
+
+W4A16 subnormal HMMA: PASS
+W4A4 subnormal HMMA: PASS
+
+NIBBLE_SWAR          PASS | unpack   0.0320 ms |   655.36 GB/s |  1310.72 Gval/s | fused   0.2797 ms |  76.777 TFLOP/s
+BREV_SHF             PASS | unpack   0.0314 ms |   667.10 GB/s |  1334.20 Gval/s | fused   0.2761 ms |  77.773 TFLOP/s
+BREV_PRMT            PASS | unpack   0.0314 ms |   667.10 GB/s |  1334.20 Gval/s | fused   0.2760 ms |  77.802 TFLOP/s
+BREV_PRMT2           PASS | unpack   0.0311 ms |   673.68 GB/s |  1347.37 Gval/s | fused   0.2761 ms |  77.773 TFLOP/s
+FP16_PREEXPANDED     PASS | unpack   0.0964 ms |   870.10 GB/s |   435.05 Gval/s | fused   0.2749 ms |  78.121 TFLOP/s

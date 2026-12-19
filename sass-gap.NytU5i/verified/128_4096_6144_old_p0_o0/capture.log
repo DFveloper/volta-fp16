@@ -1,0 +1,15 @@
+CAPTURE_SUBSCRIBED
+CAPTURE_MATCH: volta_s884gemm_fp16_128x64_ldg8_tn
+CAPTURE_SAVED: loaded-22.cubin bytes=5609648
+
+M=128 N=4096 K=6144
+lda=6144 ldb=6144 ldc=4096 offset=0
+splitK=2 workspace=512
+path=HMMA-64-split-reuse
+order=cublas,custom
+cuBLAS  174.077 us 37.009 TFLOPS
+FP16    202.342 us 31.839 TFLOPS
+ratio   86.031%
+relative L2 0
+cosine 1.000000000000
+max error 0

@@ -1,0 +1,14 @@
+========= COMPUTE-SANITIZER
+
+M=67 N=71 K=39
+lda=42 ldb=45 ldc=80 offset=1
+path=WMMA-unaligned
+order=cublas,custom
+cuBLAS  222.176 us 0.002 TFLOPS
+FP16    187.392 us 0.002 TFLOPS
+ratio   118.562%
+validation alpha=0.75 beta=0.25
+relative L2 1.83582285e-07
+cosine 1.000000000000
+max error 1.90734863e-06
+========= ERROR SUMMARY: 0 errors

@@ -1,0 +1,13 @@
+========= COMPUTE-SANITIZER
+
+M=259 N=388 K=72
+path=scale-C
+order=cublas,custom
+cuBLAS  425.984 us 0.034 TFLOPS
+FP16    113.664 us 0.127 TFLOPS
+ratio   374.775%
+validation alpha=0 beta=0.5
+relative L2 0
+cosine 1.000000000000
+max error 0
+========= ERROR SUMMARY: 0 errors

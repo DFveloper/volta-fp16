@@ -1,0 +1,21 @@
+==WARNING== Note: Running with uncontrolled GPU caches. Profiling results may be inconsistent.
+==WARNING== Note: Running with unmodified GPU clocks. If not controlled otherwise, profiling results may be inconsistent.
+==PROF== Connected to process 165356 (/home/user/volta-fp16/bench_input_ablation)
+==PROF== Profiling "_ZN7cutlass7Kernel2I50cutlass_70_tensorop_s884gemm_f16_128x128_tn_align8EEvNT_6ParamsE": 0%....50%....100% - 24 passes
+==PROF== Profiling "_ZN7cutlass7Kernel2I50cutlass_70_tensorop_s884gemm_f16_128x128_tn_align8EEvNT_6ParamsE": 0%....50%....100% - 23 passes
+==PROF== Profiling "_ZN7cutlass7Kernel2I50cutlass_70_tensorop_s884gemm_f16_128x128_tn_align8EEvNT_6ParamsE": 0%....50%....100% - 24 passes
+
+M=4096 N=4096 K=4096
+lda=4096 ldb=4096 ldc=4096 offset=0
+input=uniform
+tensor_math=0
+path=HMMA-128
+order=custom,cublas
+cuBLAS  334503.516 us 0.411 TFLOPS
+FP16    2140.365 us 64.213 TFLOPS
+ratio   15628.341%
+relative L2 0
+cosine 1.000000000000
+max error 0
+==PROF== Disconnected from process 165356
+==PROF== Report: /home/user/volta-fp16/native-study.iHHYmL/cublas_uniform.ncu-rep

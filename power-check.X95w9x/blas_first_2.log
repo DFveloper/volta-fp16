@@ -1,0 +1,10 @@
+
+M=2048 N=4096 K=4096
+path=HMMA
+order=cublas,custom
+cuBLAS  1482.605 us 46.351 TFLOPS
+FP16    1525.411 us 45.050 TFLOPS
+ratio   97.194%
+relative L2 0
+cosine 1.000000000000
+max error 0

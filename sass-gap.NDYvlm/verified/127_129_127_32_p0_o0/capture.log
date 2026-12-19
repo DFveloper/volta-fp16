@@ -1,0 +1,14 @@
+CAPTURE_SUBSCRIBED
+CAPTURE_MATCH: _ZN7cutlass7Kernel2I61cutlass_70_wmma_tensorop_s161616gemm_f16_32x32_64x2_tn_align1EEvNT_6ParamsE
+CAPTURE_SAVED: loaded-23.cubin bytes=2628064
+
+M=127 N=129 K=127
+lda=127 ldb=127 ldc=129 offset=0
+path=WMMA-v2-32
+order=cublas,custom
+cuBLAS  8.147 us 0.511 TFLOPS
+FP16    9.488 us 0.439 TFLOPS
+ratio   85.868%
+relative L2 9.03978902e-08
+cosine 1.000000000000
+max error 2.86102295e-06

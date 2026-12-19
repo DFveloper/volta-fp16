@@ -1,0 +1,19 @@
+==WARNING== Note: Running with uncontrolled GPU caches. Profiling results may be inconsistent.
+==WARNING== Note: Running with unmodified GPU clocks. If not controlled otherwise, profiling results may be inconsistent.
+==PROF== Connected to process 129034 (/home/user/volta-fp16/bench_gap_chunk_imad)
+==PROF== Profiling "_ZN10volta_fp1617wmma_unaligned_v2ILi32EEEvPK6__halfS3_Pfiiiiiiff": 0%....50%....100% - 21 passes
+==PROF== Profiling "_ZN10volta_fp1617wmma_unaligned_v2ILi32EEEvPK6__halfS3_Pfiiiiiiff": 0%....50%....100% - 21 passes
+==PROF== Profiling "_ZN10volta_fp1617wmma_unaligned_v2ILi32EEEvPK6__halfS3_Pfiiiiiiff": 0%....50%....100% - 21 passes
+
+M=127 N=129 K=127
+lda=127 ldb=127 ldc=129 offset=0
+path=WMMA-v2-32
+order=cublas,custom
+cuBLAS  68.198 us 0.061 TFLOPS
+FP16    146885.840 us 0.000 TFLOPS
+ratio   0.046%
+relative L2 9.03978902e-08
+cosine 1.000000000000
+max error 2.86102295e-06
+==PROF== Disconnected from process 129034
+==PROF== Report: /home/user/volta-fp16/remaining-profile/small_custom.ncu-rep

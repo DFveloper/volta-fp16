@@ -1,0 +1,297 @@
+
+==== cuBLAS ====
+Prologue: 356
+Mainloop: 641
+Epilogue: 1531
+Total: 2528
+
+==== cuBLAS mainloop ====
+instructions: 641
+LDS [5, 9, 21, 25, 37, 58, 69, 77, 100, 121, 129, 133, 164, 185, 193, 197, 228, 249, 257, 261, 292, 313, 321, 325, 356, 377, 385, 389, 497, 501, 505, 509]
+R2P [19, 59]
+LDG [33, 41, 50, 54, 65, 73, 81, 85]
+STS [437, 441, 445, 448, 450, 453, 457, 461, 465, 469, 473, 477, 481, 485, 489, 493]
+BAR [497]
+
+EPILOGUE COUNTS
+FMUL             256
+FMNMX            256
+IADD3            130
+STS              128
+LDS              128
+FFMA             128
+ISETP            125
+IMAD             110
+STG              65
+LDG              38
+MOV              25
+BAR              20
+LOP3             16
+BRA              16
+SEL              16
+CS2R             16
+SHF              15
+LEA              12
+EXIT             3
+S2R              2
+LDC              2
+FSEL             2
+CCTL             2
+B2R              2
+SHFL             2
+WARPSYNC         2
+VOTE             2
+PRMT             2
+NOP              2
+BRX              1
+YIELD            1
+FSETP            1
+BMOV             1
+BSSY             1
+BSYNC            1
+MEMBAR           1
+ERRBAR           1
+
+FIRST 40 POST-LOOP INSTRUCTIONS
+3e50: ISETP.NE.U32.AND P2, PT, RZ, c[0x0][0x268], PT
+3e60: ISETP.NE.U32.AND P1, PT, RZ, c[0x0][0x270], PT
+3e70: ISETP.NE.AND.EX P2, PT, RZ, c[0x0][0x26c], PT, P2
+3e80: ISETP.NE.AND.EX P1, PT, RZ, c[0x0][0x274], PT, P1
+3e90: @P2 IMAD.MOV.U32 R164, RZ, RZ, c[0x0][0x268]
+3ea0: @P2 IMAD.MOV.U32 R165, RZ, RZ, c[0x0][0x26c]
+3eb0: @P1 MOV R3, c[0x0][0x274]
+3ec0: @P1 IMAD.MOV.U32 R2, RZ, RZ, c[0x0][0x270]
+3ed0: @P2 LDG.E.SYS R164, [R164]
+3ee0: @P1 LDG.E.SYS R171, [R2]
+3ef0: IMAD.MOV.U32 R134, RZ, RZ, -0x1
+3f00: ISETP.NE.AND P0, PT, RZ, c[0x0][0x17c], PT
+3f10: IMAD.MOV.U32 R135, RZ, RZ, -0x1
+3f20: S2R R0, SR_CTAID.Y
+3f30: MOV R166, 0x4
+3f40: IMAD.MOV.U32 R133, RZ, RZ, c[0x0][0x28c]
+3f50: SHF.L.U32 R137, R134, c[0x0][0x178], RZ
+3f60: S2R R170, SR_CTAID.X
+3f70: MOV R132, c[0x0][0x288]
+3f80: IMAD.MOV.U32 R2, RZ, RZ, c[0x0][0x290]
+3f90: MOV R3, c[0x0][0x294]
+3fa0: SHF.L.U32 R0, R0, c[0x0][0x178], RZ
+3fb0: LOP3.LUT R137, R170, R137, RZ, 0x30, !PT
+3fc0: SHF.R.S32.HI R170, RZ, c[0x0][0x178], R170
+3fd0: IMAD.IADD R137, R0, 0x1, R137
+3fe0: IMAD.MOV.U32 R0, RZ, RZ, c[0x0][0x260]
+3ff0: IMAD R167, R137, c[0x0][0x16c], R170
+4000: IMAD.WIDE R166, R167, R166, c[0x0][0x190]
+4010: @!P2 IMAD.MOV.U32 R164, RZ, RZ, c[0x0][0x258]
+4020: @!P1 MOV R171, c[0x0][0x25c]
+4030: @!P0 BRA 0x42a0
+4040: IMAD.MOV.U32 R136, RZ, RZ, c[0x0][0x17c]
+4050: IADD3 R134, R136, -0x1, RZ
+4060: ISETP.LT.U32.AND P0, PT, R134, 0x2, PT
+4070: SEL R134, R134, 0x2, P0
+4080: IMAD.SHL.U32 R134, R134, 0x4, RZ
+4090: LDC R138, c[0x2][R134]
+40a0: SHF.R.S32.HI R139, RZ, 0x1f, R138
+40b0: BRX R138 -0x40c0
+40c0: ISETP.NE.AND P0, PT, R136, 0x3, PT
+
+==== baseline ====
+Prologue: 305
+Mainloop: 635
+Epilogue: 1180
+Total: 2120
+
+==== baseline mainloop ====
+instructions: 635
+LDS [5, 9, 21, 25, 35, 57, 67, 75, 100, 121, 129, 133, 164, 185, 193, 197, 228, 249, 257, 261, 292, 313, 321, 325, 356, 377, 385, 389, 498, 502, 506, 510]
+R2P [19, 51]
+LDG [31, 41, 45, 49, 63, 71, 79, 83]
+STS [437, 441, 445, 448, 451, 454, 458, 462, 466, 470, 474, 478, 482, 486, 490, 494]
+BAR [498]
+
+EPILOGUE COUNTS
+FMUL             256
+IADD3            141
+STS              128
+LDS              128
+FFMA             128
+ISETP            116
+STG              64
+MOV              52
+LDG              36
+IMAD             30
+CS2R             16
+BAR              16
+FADD             16
+LOP3             14
+BRA              12
+SHF              11
+LEA              6
+EXIT             4
+S2R              3
+LD               2
+FSETP            1
+
+FIRST 40 POST-LOOP INSTRUCTIONS
+3ac0: ISETP.NE.U32.AND P0, PT, RZ, c[0x0][0x2b8], PT
+3ad0: ISETP.NE.AND.EX P0, PT, RZ, c[0x0][0x2bc], PT, P0
+3ae0: @!P0 BRA 0x3b70
+3af0: IMAD.MOV.U32 R2, RZ, RZ, c[0x0][0x2b8]
+3b00: IMAD.MOV.U32 R3, RZ, RZ, c[0x0][0x2bc]
+3b10: LDG.E.64.SYS R2, [R2]
+3b20: ISETP.NE.U32.AND P0, PT, R2, RZ, PT
+3b30: ISETP.NE.AND.EX P0, PT, R3, RZ, PT, P0
+3b40: @!P0 BRA 0x3b70
+3b50: LD.E.SYS R0, [R2]
+3b60: BRA 0x3bf0
+3b70: ISETP.NE.U32.AND P0, PT, RZ, c[0x0][0x2a8], PT
+3b80: ISETP.NE.AND.EX P0, PT, RZ, c[0x0][0x2ac], PT, P0
+3b90: @!P0 BRA 0x3be0
+3ba0: MOV R2, c[0x0][0x2a8]
+3bb0: MOV R3, c[0x0][0x2ac]
+3bc0: LDG.E.SYS R0, [R2]
+3bd0: BRA 0x3bf0
+3be0: MOV R0, c[0x0][0x2a0]
+3bf0: ISETP.NE.U32.AND P0, PT, RZ, c[0x0][0x2c0], PT
+3c00: ISETP.NE.AND.EX P0, PT, RZ, c[0x0][0x2c4], PT, P0
+3c10: @!P0 BRA 0x3ca0
+3c20: IMAD.MOV.U32 R168, RZ, RZ, c[0x0][0x2c0]
+3c30: IMAD.MOV.U32 R169, RZ, RZ, c[0x0][0x2c4]
+3c40: LDG.E.64.SYS R168, [R168]
+3c50: ISETP.NE.U32.AND P0, PT, R168, RZ, PT
+3c60: ISETP.NE.AND.EX P0, PT, R169, RZ, PT, P0
+3c70: @!P0 BRA 0x3ca0
+3c80: LD.E.SYS R168, [R168]
+3c90: BRA 0x3d20
+3ca0: ISETP.NE.U32.AND P0, PT, RZ, c[0x0][0x2b0], PT
+3cb0: ISETP.NE.AND.EX P0, PT, RZ, c[0x0][0x2b4], PT, P0
+3cc0: @!P0 BRA 0x3d10
+3cd0: MOV R168, c[0x0][0x2b0]
+3ce0: MOV R169, c[0x0][0x2b4]
+3cf0: LDG.E.SYS R168, [R168]
+3d00: BRA 0x3d20
+3d10: MOV R168, c[0x0][0x2a4]
+3d20: S2R R3, SR_TID.X
+3d30: IMAD.MOV.U32 R135, RZ, RZ, -0x1
+
+==== patched ====
+Prologue: 305
+Mainloop: 635
+Epilogue: 1148
+Total: 2088
+
+==== patched mainloop ====
+instructions: 635
+LDS [5, 9, 21, 25, 35, 57, 67, 75, 100, 121, 129, 133, 164, 185, 193, 197, 228, 249, 257, 261, 292, 313, 321, 325, 356, 377, 385, 389, 498, 502, 506, 510]
+R2P [19, 51]
+LDG [31, 41, 45, 49, 63, 71, 79, 83]
+STS [437, 441, 445, 448, 451, 454, 458, 462, 466, 470, 474, 478, 482, 486, 490, 494]
+BAR [498]
+
+EPILOGUE COUNTS
+FMUL             256
+IADD3            141
+STS              128
+LDS              128
+FFMA             128
+ISETP            104
+STG              64
+MOV              48
+LDG              32
+IMAD             26
+CS2R             16
+BAR              16
+FADD             16
+LOP3             14
+SHF              11
+LEA              6
+EXIT             4
+NOP              4
+S2R              3
+BRA              2
+FSETP            1
+
+FIRST 40 POST-LOOP INSTRUCTIONS
+3ac0: S2R R2, SR_TID.X
+3ad0: IMAD.MOV.U32 R3, RZ, RZ, -0x1
+3ae0: ISETP.NE.U32.AND P4, PT, RZ, c[0x0][0x240], PT
+3af0: IMAD R167, R210, 0x2, R167
+3b00: S2R R132, SR_CTAID.Y
+3b10: ISETP.NE.U32.AND P6, PT, RZ, c[0x0][0x290], PT
+3b20: SHF.L.U32 R3, R3, c[0x0][0x178], RZ
+3b30: S2R R0, SR_CTAID.X
+3b40: ISETP.NE.AND.EX P4, PT, RZ, c[0x0][0x244], PT, P4
+3b50: ISETP.NE.AND.EX P6, PT, RZ, c[0x0][0x294], PT, P6
+3b60: FSETP.NEU.AND P2, PT, RZ, c[0x0][0x2a4], PT
+3b70: SHF.R.S32.HI R137, RZ, 0x1f, R2
+3b80: LOP3.LUT R138, R2, 0x1f, RZ, 0xc0, !PT
+3b90: LEA.HI R135, R137, R2, RZ, 0x5
+3ba0: SHF.R.U32.HI R133, RZ, 0x3, R138.reuse
+3bb0: LOP3.LUT R141, R135, 0xffffffe0, RZ, 0xc0, !PT
+3bc0: SHF.R.U32.HI R134, RZ, 0x2, R138
+3bd0: LOP3.LUT R133, R133, 0x2, RZ, 0xc0, !PT
+3be0: IMAD.IADD R141, R2, 0x1, -R141
+3bf0: SHF.L.U32 R132, R132, c[0x0][0x178], RZ
+3c00: LOP3.LUT R3, R0, R3, RZ, 0x30, !PT
+3c10: LOP3.LUT R133, R133, 0x1, R134, 0xf8, !PT
+3c20: LOP3.LUT R136, R2, 0x2, RZ, 0xc0, !PT
+3c30: IMAD.IADD R3, R132, 0x1, R3
+3c40: SHF.R.S32.HI R132, RZ, 0x1f, R141
+3c50: IMAD.SHL.U32 R133, R133, 0x4, RZ
+3c60: LEA.HI R137, R137, R2, RZ, 0x6
+3c70: SHF.R.U32.HI R138, RZ, 0x1, R138
+3c80: LOP3.LUT R2, R2, 0x1, RZ, 0xc0, !PT
+3c90: SHF.R.S32.HI R135, RZ, 0x5, R135
+3ca0: LEA.HI R132, R132, R141, RZ, 0x4
+3cb0: LOP3.LUT R139, R138, 0x4, RZ, 0xc0, !PT
+3cc0: LOP3.LUT R2, R133, 0xfffffffc, R2, 0xe2, !PT
+3cd0: LEA.HI R133, R135, R135, RZ, 0x1
+3ce0: LOP3.LUT R134, R132, 0xfffffff0, RZ, 0xc0, !PT
+3cf0: IMAD R2, R167, 0x10, R2
+3d00: LOP3.LUT R143, R137, 0xffffffc0, RZ, 0xc0, !PT
+3d10: LEA.HI R139, R136, R139, RZ, 0x1f
+3d20: IMAD.IADD R134, R141, 0x1, -R134
+3d30: LOP3.LUT R136, R133, 0xfffffffe, RZ, 0xc0, !PT
+
+EPILOGUE OPCODE DIFF
+OP             BLAS   BASE    NEW
+B2R                 2      0      0
+BAR                20     16     16
+BMOV                1      0      0
+BRA                16     12      2
+BRX                 1      0      0
+BSSY                1      0      0
+BSYNC               1      0      0
+CCTL                2      0      0
+CS2R               16     16     16
+ERRBAR              1      0      0
+EXIT                3      4      4
+FADD                0     16     16
+FFMA              128    128    128
+FMNMX             256      0      0
+FMUL              256    256    256
+FSEL                2      0      0
+FSETP               1      1      1
+IADD3             130    141    141
+IMAD              110     30     26
+ISETP             125    116    104
+LD                  0      2      0
+LDC                 2      0      0
+LDG                38     36     32
+LDS               128    128    128
+LEA                12      6      6
+LOP3               16     14     14
+MEMBAR              1      0      0
+MOV                25     52     48
+NOP                 2      0      4
+PRMT                2      0      0
+S2R                 2      3      3
+SEL                16      0      0
+SHF                15     11     11
+SHFL                2      0      0
+STG                65     64     64
+STS               128    128    128
+VOTE                2      0      0
+WARPSYNC            2      0      0
+YIELD               1      0      0
+
+SASS ANALYSIS VERIFIED

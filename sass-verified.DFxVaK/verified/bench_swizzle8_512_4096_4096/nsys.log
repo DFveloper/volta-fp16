@@ -1,0 +1,17 @@
+WARNING: CPU context switch tracing not supported, disabling.
+Try the 'nsys status --environment' command to learn more.
+
+
+M=512 N=4096 K=4096
+path=HMMA
+cuBLAS  306.934 us 55.972 TFLOPS
+FP16    306.083 us 56.128 TFLOPS
+ratio   100.278%
+relative L2 0
+cosine 1.000000000000
+max error 0
+Generating '/tmp/nsys-report-14fd.qdstrm'
+[1/1] [0%                          ] profile.nsys-rep[1/1] [0%                          ] profile.nsys-rep[1/1] [=======39%                  ] profile.nsys-rep[1/1] [================68%         ] profile.nsys-rep[1/1] [========================97% ] profile.nsys-rep[1/1] [========================100%] profile.nsys-rep[1/1] [========================100%] profile.nsys-rep
+Generated:
+    /tmp/nsys-report-14fd.qdstrm
+    /home/user/volta-fp16/sass-verified.DFxVaK/bench_swizzle8_512_4096_4096/profile.nsys-rep

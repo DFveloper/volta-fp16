@@ -1,0 +1,52 @@
+--- gemm_swizzle8.cuh	2026-12-15 10:16:26.857019640 +0900
++++ gemm_epilogue.cuh	2026-12-15 11:19:42.933578336 +0900
+@@ -47,6 +47,38 @@
+     }
+ };
+ 
++
++struct HostLinearCombination :
++    epilogue::thread::LinearCombination<
++        float, 4, float, float
++    > {
++
++    using Base =
++        epilogue::thread::LinearCombination<
++            float, 4, float, float
++        >;
++
++    struct Params {
++        float alpha;
++        float beta;
++
++        CUTLASS_HOST_DEVICE
++        Params(float a = 1.0f, float b = 0.0f)
++            : alpha(a), beta(b) {}
++    };
++
++    CUTLASS_HOST_DEVICE
++    HostLinearCombination(
++        Params const& p,
++        int group_idx = 0
++    ) : Base(Base::Params(p.alpha, p.beta),
++             group_idx) {}
++};
++
++static_assert(
++    sizeof(HostLinearCombination::Params) == 8
++);
++
+ using Gemm = gemm::device::Gemm<
+     half_t,
+     layout::RowMajor,
+@@ -60,9 +92,7 @@
+     gemm::GemmShape<128,128,32>,
+     gemm::GemmShape<64,64,32>,
+     gemm::GemmShape<8,8,4>,
+-    epilogue::thread::LinearCombination<
+-        float,4,float,float
+-    >,
++    HostLinearCombination,
+     gemm::threadblock::GemmIdentityThreadblockSwizzle<8>,
+     2,
+     8,

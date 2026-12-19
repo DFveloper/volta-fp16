@@ -1,0 +1,20 @@
+==WARNING== Note: Running with uncontrolled GPU caches. Profiling results may be inconsistent.
+==WARNING== Note: Running with unmodified GPU clocks. If not controlled otherwise, profiling results may be inconsistent.
+==PROF== Connected to process 129815 (/home/user/volta-fp16/bench_gap_chunk_imad)
+==PROF== Profiling "_ZN7cutlass7Kernel2I50cutlass_70_tensorop_s884gemm_f16_128x128_tn_align8EEvNT_6ParamsE": 0%....50%....100% - 23 passes
+==PROF== Profiling "_ZN7cutlass7Kernel2I50cutlass_70_tensorop_s884gemm_f16_128x128_tn_align8EEvNT_6ParamsE": 0%....50%....100% - 22 passes
+==PROF== Profiling "_ZN7cutlass7Kernel2I50cutlass_70_tensorop_s884gemm_f16_128x128_tn_align8EEvNT_6ParamsE": 0%....50%....100% - 22 passes
+
+M=512 N=4096 K=4096
+lda=4096 ldb=4096 ldc=4096 offset=0
+GAP mode=a256 slices=1 workspace=0
+path=a256
+order=cublas,custom
+cuBLAS  228063.647 us 0.075 TFLOPS
+FP16    303.616 us 56.584 TFLOPS
+ratio   75115.820%
+relative L2 0
+cosine 1.000000000000
+max error 0
+==PROF== Disconnected from process 129815
+==PROF== Report: /home/user/volta-fp16/remaining-profile/medium_cublas.ncu-rep

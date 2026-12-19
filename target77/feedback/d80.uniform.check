@@ -1,0 +1,3 @@
+blocks=2 threads=128 dynamic=0
+relative_L2=0 max_abs=0
+finite=1 cosine=1 exact=1 cpuL2=1.88715168e-06

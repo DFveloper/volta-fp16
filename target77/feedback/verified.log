@@ -1,0 +1,8 @@
+Validated 45 experiments and 165 paired rounds.
+Maximum CPU FP64 sampled relative L2 1.887152e-06
+p0 d90 32.17%
+p1 d81 50.09%
+p2 d82 24.50%
+p2 d92 25.61%
+3 c3 1.42%
+6 11 16.99%

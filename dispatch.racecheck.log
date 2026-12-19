@@ -1,0 +1,12 @@
+========= COMPUTE-SANITIZER
+
+M=259 N=388 K=72
+path=HMMA
+order=cublas,custom
+cuBLAS  69645.309 us 0.000 TFLOPS
+FP16    73789.436 us 0.000 TFLOPS
+ratio   94.384%
+relative L2 0
+cosine 1.000000000000
+max error 0
+========= RACECHECK SUMMARY: 0 hazards displayed (0 errors, 0 warnings)

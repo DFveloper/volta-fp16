@@ -1,0 +1,13 @@
+========= COMPUTE-SANITIZER
+
+M=259 N=388 K=72
+path=HMMA-64-general
+order=cublas,custom
+cuBLAS  455.680 us 0.032 TFLOPS
+FP16    271.360 us 0.053 TFLOPS
+ratio   167.925%
+validation alpha=-0.5 beta=-0.25
+relative L2 0
+cosine 1.000000000000
+max error 0
+========= ERROR SUMMARY: 0 errors

@@ -1,0 +1,272 @@
+
+M=67 N=71 K=15
+lda=15 ldb=15 ldc=71 offset=0
+path=WMMA-v2-32
+order=cublas,custom
+cuBLAS  7.066 us 0.020 TFLOPS
+FP16    5.120 us 0.028 TFLOPS
+ratio   138.000%
+relative L2 1.00294105e-07
+cosine 1.000000000000
+max error 9.53674316e-07
+
+M=67 N=71 K=16
+lda=16 ldb=16 ldc=71 offset=0
+path=WMMA-v2-32
+order=cublas,custom
+cuBLAS  10.854 us 0.014 TFLOPS
+FP16    5.120 us 0.030 TFLOPS
+ratio   212.000%
+relative L2 1.09154008e-07
+cosine 1.000000000000
+max error 9.53674316e-07
+
+M=67 N=71 K=17
+lda=17 ldb=17 ldc=71 offset=0
+path=WMMA-v2-32
+order=cublas,custom
+cuBLAS  7.680 us 0.021 TFLOPS
+FP16    5.120 us 0.032 TFLOPS
+ratio   150.000%
+relative L2 1.15184015e-07
+cosine 1.000000000000
+max error 1.43051147e-06
+
+M=67 N=71 K=31
+lda=31 ldb=31 ldc=71 offset=0
+path=WMMA-v2-32
+order=cublas,custom
+cuBLAS  8.294 us 0.036 TFLOPS
+FP16    5.018 us 0.059 TFLOPS
+ratio   165.306%
+relative L2 1.63466544e-07
+cosine 1.000000000000
+max error 2.86102295e-06
+
+M=67 N=71 K=32
+lda=32 ldb=32 ldc=71 offset=0
+path=WMMA-v2-32
+order=cublas,custom
+cuBLAS  13.210 us 0.023 TFLOPS
+FP16    5.120 us 0.059 TFLOPS
+ratio   258.000%
+relative L2 1.6175369e-07
+cosine 1.000000000000
+max error 2.38418579e-06
+
+M=67 N=71 K=33
+lda=33 ldb=33 ldc=71 offset=0
+path=WMMA-v2-32
+order=cublas,custom
+cuBLAS  8.806 us 0.036 TFLOPS
+FP16    6.042 us 0.052 TFLOPS
+ratio   145.763%
+relative L2 1.65189742e-07
+cosine 1.000000000000
+max error 3.81469727e-06
+
+M=67 N=71 K=65
+lda=65 ldb=65 ldc=71 offset=0
+path=WMMA-v2-32
+order=cublas,custom
+cuBLAS  7.475 us 0.083 TFLOPS
+FP16    7.373 us 0.084 TFLOPS
+ratio   101.389%
+relative L2 8.90615764e-08
+cosine 1.000000000000
+max error 1.43051147e-06
+
+M=67 N=71 K=129
+lda=129 ldb=129 ldc=71 offset=0
+path=WMMA-v2-32
+order=cublas,custom
+cuBLAS  9.216 us 0.133 TFLOPS
+FP16    10.240 us 0.120 TFLOPS
+ratio   90.000%
+relative L2 1.10657628e-07
+cosine 1.000000000000
+max error 2.86102295e-06
+
+M=127 N=129 K=127
+lda=127 ldb=127 ldc=129 offset=1
+path=WMMA-v2-32
+order=cublas,custom
+cuBLAS  8.397 us 0.496 TFLOPS
+FP16    10.854 us 0.383 TFLOPS
+ratio   77.358%
+validation alpha=0.75 beta=0.25
+relative L2 9.54252119e-08
+cosine 1.000000000000
+max error 2.38418579e-06
+
+M=127 N=129 K=127
+lda=128 ldb=129 ldc=132 offset=1
+path=WMMA-v2-32
+order=cublas,custom
+cuBLAS  7.885 us 0.528 TFLOPS
+FP16    10.957 us 0.380 TFLOPS
+ratio   71.963%
+validation alpha=0.75 beta=0.25
+relative L2 9.63644476e-08
+cosine 1.000000000000
+max error 1.90734863e-06
+
+M=127 N=129 K=127
+lda=130 ldb=133 ldc=138 offset=1
+path=WMMA-v2-32
+order=cublas,custom
+cuBLAS  8.192 us 0.508 TFLOPS
+FP16    10.854 us 0.383 TFLOPS
+ratio   75.472%
+validation alpha=0.75 beta=0.25
+relative L2 9.30138868e-08
+cosine 1.000000000000
+max error 2.86102295e-06
+
+M=127 N=129 K=127
+lda=134 ldb=141 ldc=150 offset=1
+path=WMMA-v2-32
+order=cublas,custom
+cuBLAS  8.294 us 0.502 TFLOPS
+FP16    10.854 us 0.383 TFLOPS
+ratio   76.415%
+validation alpha=0.75 beta=0.25
+relative L2 9.55874032e-08
+cosine 1.000000000000
+max error 2.38418579e-06
+
+M=67 N=71 K=15
+lda=15 ldb=15 ldc=71 offset=0
+path=WMMA-v2-64
+order=cublas,custom
+cuBLAS  7.373 us 0.019 TFLOPS
+FP16    7.987 us 0.018 TFLOPS
+ratio   92.308%
+relative L2 1.00294105e-07
+cosine 1.000000000000
+max error 9.53674316e-07
+
+M=67 N=71 K=16
+lda=16 ldb=16 ldc=71 offset=0
+path=WMMA-v2-64
+order=cublas,custom
+cuBLAS  10.445 us 0.015 TFLOPS
+FP16    7.987 us 0.019 TFLOPS
+ratio   130.769%
+relative L2 1.09154008e-07
+cosine 1.000000000000
+max error 9.53674316e-07
+
+M=67 N=71 K=17
+lda=17 ldb=17 ldc=71 offset=0
+path=WMMA-v2-64
+order=cublas,custom
+cuBLAS  7.680 us 0.021 TFLOPS
+FP16    7.987 us 0.020 TFLOPS
+ratio   96.154%
+relative L2 1.15184015e-07
+cosine 1.000000000000
+max error 1.43051147e-06
+
+M=67 N=71 K=31
+lda=31 ldb=31 ldc=71 offset=0
+path=WMMA-v2-64
+order=cublas,custom
+cuBLAS  8.294 us 0.036 TFLOPS
+FP16    7.885 us 0.037 TFLOPS
+ratio   105.195%
+relative L2 1.63466544e-07
+cosine 1.000000000000
+max error 2.86102295e-06
+
+M=67 N=71 K=32
+lda=32 ldb=32 ldc=71 offset=0
+path=WMMA-v2-64
+order=cublas,custom
+cuBLAS  7.885 us 0.039 TFLOPS
+FP16    7.987 us 0.038 TFLOPS
+ratio   98.718%
+relative L2 1.6175369e-07
+cosine 1.000000000000
+max error 2.38418579e-06
+
+M=67 N=71 K=33
+lda=33 ldb=33 ldc=71 offset=0
+path=WMMA-v2-64
+order=cublas,custom
+cuBLAS  8.909 us 0.035 TFLOPS
+FP16    9.933 us 0.032 TFLOPS
+ratio   89.691%
+relative L2 1.65189742e-07
+cosine 1.000000000000
+max error 3.81469727e-06
+
+M=67 N=71 K=65
+lda=65 ldb=65 ldc=71 offset=0
+path=WMMA-v2-64
+order=cublas,custom
+cuBLAS  7.574 us 0.082 TFLOPS
+FP16    11.878 us 0.052 TFLOPS
+ratio   63.766%
+relative L2 8.90615764e-08
+cosine 1.000000000000
+max error 1.43051147e-06
+
+M=67 N=71 K=129
+lda=129 ldb=129 ldc=71 offset=0
+path=WMMA-v2-64
+order=cublas,custom
+cuBLAS  8.602 us 0.143 TFLOPS
+FP16    16.077 us 0.076 TFLOPS
+ratio   53.503%
+relative L2 1.10657628e-07
+cosine 1.000000000000
+max error 2.86102295e-06
+
+M=127 N=129 K=127
+lda=127 ldb=127 ldc=129 offset=1
+path=WMMA-v2-64
+order=cublas,custom
+cuBLAS  8.090 us 0.514 TFLOPS
+FP16    20.890 us 0.199 TFLOPS
+ratio   38.725%
+validation alpha=0.75 beta=0.25
+relative L2 9.54252119e-08
+cosine 1.000000000000
+max error 2.38418579e-06
+
+M=127 N=129 K=127
+lda=128 ldb=129 ldc=132 offset=1
+path=WMMA-v2-64
+order=cublas,custom
+cuBLAS  7.885 us 0.528 TFLOPS
+FP16    20.890 us 0.199 TFLOPS
+ratio   37.745%
+validation alpha=0.75 beta=0.25
+relative L2 9.63644476e-08
+cosine 1.000000000000
+max error 1.90734863e-06
+
+M=127 N=129 K=127
+lda=130 ldb=133 ldc=138 offset=1
+path=WMMA-v2-64
+order=cublas,custom
+cuBLAS  7.987 us 0.521 TFLOPS
+FP16    20.992 us 0.198 TFLOPS
+ratio   38.049%
+validation alpha=0.75 beta=0.25
+relative L2 9.30138868e-08
+cosine 1.000000000000
+max error 2.86102295e-06
+
+M=127 N=129 K=127
+lda=134 ldb=141 ldc=150 offset=1
+path=WMMA-v2-64
+order=cublas,custom
+cuBLAS  8.090 us 0.514 TFLOPS
+FP16    20.890 us 0.199 TFLOPS
+ratio   38.725%
+validation alpha=0.75 beta=0.25
+relative L2 9.55874032e-08
+cosine 1.000000000000
+max error 2.38418579e-06

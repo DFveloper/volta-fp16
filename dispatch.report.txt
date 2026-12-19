@@ -1,0 +1,69 @@
+
+==== baseline ====
+Prologue: 305
+Mainloop: 635
+Epilogue: 1148
+Total: 2088
+FMUL         256
+FFMA         128
+FADD         16
+LDG          32
+STG          64
+ISETP        104
+BRA          2
+BAR          16
+
+==== copy ====
+Prologue: 305
+Mainloop: 635
+Epilogue: 340
+Total: 1280
+FMUL         0
+FFMA         0
+FADD         8
+LDG          0
+STG          32
+ISETP        36
+BRA          1
+BAR          8
+
+==== general ====
+Prologue: 305
+Mainloop: 635
+Epilogue: 1148
+Total: 2088
+FMUL         256
+FFMA         128
+FADD         16
+LDG          32
+STG          64
+ISETP        104
+BRA          2
+BAR          16
+
+EPILOGUE DIFF
+OP            BASE    GENERAL     COPY
+BAR                  16       16        8
+BRA                   2        2        1
+CS2R                 16       16        0
+EXIT                  4        4        2
+FADD                 16       16        8
+FFMA                128      128        0
+FMUL                256      256        0
+FSETP                 1        1        0
+IADD3               141      141       56
+IMAD                 26       26       33
+ISETP               104      104       36
+LDG                  32       32        0
+LDS                 128      128       64
+LEA                   6        6        6
+LOP3                 14       14       14
+MOV                  48       48        0
+NOP                   4        4        2
+S2R                   3        3        3
+SHF                  11       11       11
+STG                  64       64       32
+STS                 128      128       64
+
+COPY EPILOGUE VERIFIED
+SASS ANALYSIS VERIFIED

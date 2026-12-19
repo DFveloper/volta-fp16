@@ -1,0 +1,251 @@
+--- gemm_split_v2.cuh	2026-12-15 12:54:22.567627948 +0900
++++ gemm_unaligned.cuh	2026-12-15 13:30:41.624905071 +0900
+@@ -2,6 +2,8 @@
+ 
+ #include <cuda_runtime.h>
+ #include <cuda_fp16.h>
++#include <mma.h>
++#include <cstdint>
+ #include <cutlass/gemm/device/gemm.h>
+ 
+ namespace volta_fp16 {
+@@ -246,6 +248,189 @@
+         : fmaf(alpha, acc, beta * *dst);
+ }
+ 
++
++// ==========================================
++// Arbitrarily strided FP16 tensor-core GEMM.
++// ==========================================
++
++static __global__ __launch_bounds__(128)
++void wmma_unaligned(
++    const half* __restrict__ a,
++    const half* __restrict__ b,
++    float* __restrict__ c,
++    int m, int n, int k,
++    int lda, int ldb, int ldc,
++    float alpha, float beta
++) {
++    namespace w = nvcuda::wmma;
++
++    constexpr int BM = 32;
++    constexpr int BN = 32;
++    constexpr int BK = 32;
++
++    __shared__ __align__(32) half sa[BM][BK];
++    __shared__ __align__(32) half sb[BN][BK];
++    __shared__ __align__(32) float sc[4][256];
++
++    const int tid = threadIdx.x;
++    const int warp = tid >> 5;
++    const int lane = tid & 31;
++
++    const int wm = (warp >> 1) * 16;
++    const int wn = (warp & 1) * 16;
++
++    const int bm = blockIdx.y * BM;
++    const int bn = blockIdx.x * BN;
++
++    w::fragment<
++        w::matrix_a,16,16,16,
++        half,w::row_major
++    > fa;
++
++    w::fragment<
++        w::matrix_b,16,16,16,
++        half,w::col_major
++    > fb;
++
++    w::fragment<
++        w::accumulator,16,16,16,float
++    > acc;
++
++    w::fill_fragment(acc,0.0f);
++
++    for (int64_t kb = 0; kb < k; kb += BK) {
++
++        #pragma unroll
++        for (int i = tid; i < BM*BK; i += 128) {
++
++            int r = i / BK;
++            int q = i % BK;
++
++            int row = bm + r;
++            int col = bn + r;
++            int64_t kk = kb + q;
++
++            half va = __float2half_rn(0.0f);
++            half vb = __float2half_rn(0.0f);
++
++            if (row < m && kk < k)
++                va = a[size_t(row)*lda + kk];
++
++            if (col < n && kk < k)
++                vb = b[size_t(col)*ldb + kk];
++
++            sa[r][q] = va;
++            sb[r][q] = vb;
++        }
++
++        __syncthreads();
++
++        #pragma unroll
++        for (int kk = 0; kk < BK; kk += 16) {
++
++            w::load_matrix_sync(
++                fa,&sa[wm][kk],BK
++            );
++
++            w::load_matrix_sync(
++                fb,&sb[wn][kk],BK
++            );
++
++            w::mma_sync(acc,fa,fb,acc);
++        }
++
++        __syncthreads();
++    }
++
++    w::store_matrix_sync(
++        &sc[warp][0],
++        acc,16,w::mem_row_major
++    );
++
++    __syncwarp();
++
++    #pragma unroll
++    for (int i = lane; i < 256; i += 32) {
++
++        int row = bm + wm + i / 16;
++        int col = bn + wn + i % 16;
++
++        if (row < m && col < n) {
++
++            float* dst = c + size_t(row)*ldc + col;
++            float v = sc[warp][i];
++
++            *dst = beta == 0.0f
++                ? alpha * v
++                : fmaf(alpha,v,beta * *dst);
++        }
++    }
++}
++
++inline bool aligned_vector_io(
++    const half* a,
++    const half* b,
++    const float* c,
++    int n, int k,
++    int lda, int ldb, int ldc
++) {
++    auto addr =
++        reinterpret_cast<std::uintptr_t>(a) |
++        reinterpret_cast<std::uintptr_t>(b) |
++        reinterpret_cast<std::uintptr_t>(c);
++
++    return (addr & 15u) == 0 &&
++           k % 8 == 0 &&
++           n % 4 == 0 &&
++           lda % 8 == 0 &&
++           ldb % 8 == 0 &&
++           ldc % 4 == 0;
++}
++
++inline bool prefer_wmma_unaligned(
++    int m, int n, int k
++) {
++    return k >= 16 && int64_t(m)*n >= 256;
++}
++
++inline cudaError_t launch_unaligned(
++    const half* a,
++    const half* b,
++    float* c,
++    int m, int n, int k,
++    int lda, int ldb, int ldc,
++    float alpha, float beta,
++    cudaStream_t stream
++) {
++    if (prefer_wmma_unaligned(m,n,k)) {
++
++        dim3 grid(
++            (n+31LL)/32,
++            (m+31LL)/32
++        );
++
++        wmma_unaligned<<<grid,128,0,stream>>>(
++            a,b,c,m,n,k,lda,ldb,ldc,
++            alpha,beta
++        );
++
++    } else {
++
++        dim3 block(16,16);
++        dim3 grid(
++            (n+15LL)/16,
++            (m+15LL)/16
++        );
++
++        scalar_gemm<<<grid,block,0,stream>>>(
++            a,b,c,m,n,k,lda,ldb,ldc,
++            alpha,beta
++        );
++    }
++
++    return cudaGetLastError();
++}
++
+ inline Gemm::Arguments arguments(
+     const half* a,
+     const half* b,
+@@ -387,6 +572,11 @@
+     if (alpha == 0.0f || slices <= 1)
+         return 0;
+ 
++    if (!aligned_vector_io(
++            a,b,c,n,k,lda,ldb,ldc))
++        return 0;
++
++
+     auto args = split_arguments(
+         a,b,c,m,n,k,lda,ldb,ldc,
+         alpha,beta,slices
+@@ -449,6 +639,16 @@
+ 
+ 
+ 
++
++    if (!aligned_vector_io(
++            a,b,c,n,k,lda,ldb,ldc)) {
++
++        return launch_unaligned(
++            a,b,c,m,n,k,lda,ldb,ldc,
++            alpha,beta,stream
++        );
++    }
++
+     if (workspace && workspace_bytes) {
+ 
+         int slices = split_slices(m,n,k);
+@@ -553,17 +753,11 @@
+             : cudaErrorLaunchFailure;
+     }
+ 
+-    dim3 block(16,16);
+-    dim3 grid(
+-        (n+15)/16,
+-        (m+15)/16
+-    );
+ 
+-    scalar_gemm<<<grid,block,0,stream>>>(
+-        a,b,c,m,n,k,lda,ldb,ldc,alpha,beta
++    return launch_unaligned(
++        a,b,c,m,n,k,lda,ldb,ldc,
++        alpha,beta,stream
+     );
+-
+-    return cudaGetLastError();
+ }
+ 
+ }

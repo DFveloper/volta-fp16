@@ -1,0 +1,14 @@
+========= COMPUTE-SANITIZER
+
+M=67 N=71 K=65
+lda=68 ldb=71 ldc=80 offset=1
+path=WMMA-v2-64
+order=cublas,custom
+cuBLAS  24744.961 us 0.000 TFLOPS
+FP16    47588.352 us 0.000 TFLOPS
+ratio   51.998%
+validation alpha=0.75 beta=0.25
+relative L2 9.10344756e-08
+cosine 1.000000000000
+max error 1.1920929e-06
+========= RACECHECK SUMMARY: 0 hazards displayed (0 errors, 0 warnings)

@@ -1,0 +1,13 @@
+/home/user/volta-fp16/target77/champ/vendor/include/cutlass/epilogue/threadblock/predicated_tile_iterator.h(79): error: class template "cutlass::epilogue::threadblock::PredicatedTileIterator" has already been defined
+  class PredicatedTileIterator {
+        ^
+
+/home/user/volta-fp16/target77/champ/vendor/include/cutlass/epilogue/threadblock/predicated_tile_iterator.h(807): error: class template "cutlass::epilogue::threadblock::InterleavedPredicatedTileIterator" has already been defined
+  class InterleavedPredicatedTileIterator {
+        ^
+
+/home/user/volta-fp16/target77/champ/vendor/include/cutlass/epilogue/threadblock/predicated_tile_iterator.h(1081): error: class template "cutlass::epilogue::threadblock::InterleavedConvPredicatedTileIterator" has already been defined
+  class InterleavedConvPredicatedTileIterator {
+        ^
+
+3 errors detected in the compilation of "run.cu".

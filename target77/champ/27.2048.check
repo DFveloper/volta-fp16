@@ -1,0 +1,4 @@
+tail CTAs/SM 1 threads 256 shared 65536
+blocks=1 threads=256 dynamic=49152
+relative_L2=0 max_abs=0
+finite=1 cosine=1 exact=1 cpuL2=2.49600088e-06

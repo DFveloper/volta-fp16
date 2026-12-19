@@ -1,0 +1,36 @@
+Existing kernel 0: IDENTICAL
+Existing kernel 1: IDENTICAL
+Existing kernel 2: IDENTICAL
+Existing kernel 3: IDENTICAL
+Existing kernel 4: IDENTICAL
+
+==== Unaligned WMMA ====
+Static instructions: 720
+IMAD           192
+LEA            99
+ISETP          69
+SHF            67
+LOP3           51
+HMMA           32
+LDS            24
+LDG            22
+IADD3          21
+STS            18
+BRA            17
+FMUL           16
+STG            16
+PRMT           14
+BMOV           9
+BSSY           9
+BSYNC          9
+NOP            8
+FFMA           8
+S2R            5
+CS2R           4
+EXIT           4
+SHFL           2
+BAR            2
+SEL            1
+FSETP          1
+
+WMMA TENSOR CORE VERIFIED

@@ -1,0 +1,289 @@
+
+#ifdef HOST_SCALAR_EPILOGUE
+
+#ifdef FAST_EPILOGUE_DISPATCH
+
+#ifdef SHORT_TILE_DISPATCH
+#include "gemm_shape_dispatch.cuh"
+#else
+#include "gemm_epilogue_dispatch.cuh"
+#endif
+
+#else
+#include "gemm_epilogue.cuh"
+#endif
+
+#else
+#include "gemm_swizzle8.cuh"
+#endif
+
+#include <cublas_v2.h>
+#include <vector>
+#include <random>
+#include <cstdio>
+#include <cstdlib>
+#include <cmath>
+#include <algorithm>
+
+#define CHECK(x) do { \
+    auto e = (x); \
+    if (int(e) != 0) { \
+        fprintf(stderr, "%s failed: %d, line %d\n", \
+                #x, int(e), __LINE__); \
+        exit(1); \
+    } \
+} while(0)
+
+template<class T>
+T* alloc(size_t count) {
+    T* p;
+    CHECK(cudaMalloc(&p,count*sizeof(T)));
+    return p;
+}
+
+template<class F>
+double measure(F fn, int repeats) {
+    cudaEvent_t a,b;
+    CHECK(cudaEventCreate(&a));
+    CHECK(cudaEventCreate(&b));
+
+    for(int i=0;i<5;++i) fn();
+
+    CHECK(cudaEventRecord(a));
+    for(int i=0;i<repeats;++i) fn();
+    CHECK(cudaEventRecord(b));
+    CHECK(cudaEventSynchronize(b));
+
+    float ms;
+    CHECK(cudaEventElapsedTime(&ms,a,b));
+
+    CHECK(cudaEventDestroy(a));
+    CHECK(cudaEventDestroy(b));
+
+    return double(ms)*1000/repeats;
+}
+
+void test(int m,int n,int k,int repeats) {
+    printf("\nM=%d N=%d K=%d\n",m,n,k);
+
+    size_t na=size_t(m)*k;
+    size_t nb=size_t(n)*k;
+    size_t nc=size_t(m)*n;
+
+    std::mt19937 rng(19);
+    std::uniform_real_distribution<float> dist(-1,1);
+
+    std::vector<half> ha(na),hb(nb);
+
+    for(auto& v:ha) v=__float2half_rn(dist(rng));
+    for(auto& v:hb) v=__float2half_rn(dist(rng));
+
+    half* a=alloc<half>(na);
+    half* b=alloc<half>(nb);
+
+    float* c=alloc<float>(nc);
+    float* ref=alloc<float>(nc);
+
+    CHECK(cudaMemcpy(a,ha.data(),na*2,
+                     cudaMemcpyHostToDevice));
+    CHECK(cudaMemcpy(b,hb.data(),nb*2,
+                     cudaMemcpyHostToDevice));
+
+    CHECK(cudaMemset(c,0,nc*4));
+    CHECK(cudaMemset(ref,0,nc*4));
+
+    cublasHandle_t h;
+    CHECK(cublasCreate(&h));
+
+
+    const char* ea = std::getenv("TEST_ALPHA");
+    const char* eb = std::getenv("TEST_BETA");
+
+    float alpha = ea ? std::strtof(ea, nullptr) : 1.0f;
+    float beta  = eb ? std::strtof(eb, nullptr) : 0.0f;
+
+
+    auto blas=[&] {
+        CHECK(cublasGemmEx(
+            h,CUBLAS_OP_T,CUBLAS_OP_N,
+            n,m,k,
+            &alpha,
+            b,CUDA_R_16F,k,
+            a,CUDA_R_16F,k,
+            &beta,
+            ref,CUDA_R_32F,n,
+            CUBLAS_COMPUTE_32F,
+            CUBLAS_GEMM_DEFAULT_TENSOR_OP
+        ));
+    };
+
+    auto args=volta_fp16::arguments(
+        a,b,c,m,n,k,k,k,n,alpha,beta
+    );
+
+    bool tc=volta_fp16::tensor_path(args);
+
+    auto ours=[&] {
+        CHECK(volta_fp16::launch(
+            a,b,c,m,n,k,k,k,n,alpha,beta
+        ));
+    };
+
+
+    const char* path = tc ? "HMMA-128" : "scalar";
+
+    if (alpha == 0.0f) {
+        path = beta == 1.0f ? "no-op" :
+               beta == 0.0f ? "zero-C" : "scale-C";
+    }
+
+#ifdef SHORT_TILE_DISPATCH
+    else if (volta_fp16::prefer_short_tile(m,n,k)) {
+
+        using namespace volta_fp16;
+
+        if (alpha == 1.0f && beta == 0.0f) {
+
+            auto sa = short_arguments<GemmCopySmall>(
+                a,b,c,m,n,k,k,k,n,alpha,beta
+            );
+
+            if (GemmCopySmall::can_implement(sa)
+                == Status::kSuccess)
+                path = "HMMA-64-copy";
+
+        } else {
+
+            auto sa = short_arguments<GemmSmall>(
+                a,b,c,m,n,k,k,k,n,alpha,beta
+            );
+
+            if (GemmSmall::can_implement(sa)
+                == Status::kSuccess)
+                path = "HMMA-64-general";
+        }
+    }
+#endif
+
+    printf("path=%s\n",path);
+
+
+    double t1, t2;
+
+    if (std::getenv("CUSTOM_FIRST")) {
+        printf("order=custom,cublas\n");
+        t2=measure(ours,repeats);
+        t1=measure(blas,repeats);
+    } else {
+        printf("order=cublas,custom\n");
+        t1=measure(blas,repeats);
+        t2=measure(ours,repeats);
+    }
+
+    double flops=2.0*m*n*k;
+
+    printf("cuBLAS  %.3f us %.3f TFLOPS\n",
+           t1,flops/t1/1e6);
+
+    printf("FP16    %.3f us %.3f TFLOPS\n",
+           t2,flops/t2/1e6);
+
+    printf("ratio   %.3f%%\n",100*t1/t2);
+
+
+    if (ea || eb) {
+        std::vector<float> initial(nc);
+
+        for (size_t i = 0; i < nc; ++i) {
+            initial[i] =
+                float(int(i % 31) - 15) / 16.0f;
+        }
+
+        CHECK(cudaMemcpy(
+            c, initial.data(), nc * sizeof(float),
+            cudaMemcpyHostToDevice
+        ));
+
+        CHECK(cudaMemcpy(
+            ref, initial.data(), nc * sizeof(float),
+            cudaMemcpyHostToDevice
+        ));
+
+        blas();
+        ours();
+
+        CHECK(cudaDeviceSynchronize());
+
+        printf("validation alpha=%g beta=%g\n",
+               alpha, beta);
+    }
+
+    std::vector<float> x(nc),y(nc);
+
+    CHECK(cudaMemcpy(x.data(),ref,nc*4,
+                     cudaMemcpyDeviceToHost));
+    CHECK(cudaMemcpy(y.data(),c,nc*4,
+                     cudaMemcpyDeviceToHost));
+
+    double err=0,norm=0,dot=0,ny=0,maxerr=0;
+
+    for(size_t i=0;i<nc;++i) {
+        double u=x[i],v=y[i];
+
+        err+=(u-v)*(u-v);
+        norm+=u*u;
+        ny+=v*v;
+        dot+=u*v;
+
+        maxerr=std::max(maxerr,std::abs(u-v));
+    }
+
+    
+double l2 = norm > 0
+    ? std::sqrt(err/norm)
+    : std::sqrt(err);
+
+double cosine = (norm > 0 && ny > 0)
+    ? dot/std::sqrt(norm*ny)
+    : ((norm == 0 && ny == 0) ? 1.0 : 0.0);
+
+
+    printf("relative L2 %.9g\n",l2);
+    printf("cosine %.12f\n",cosine);
+    printf("max error %.9g\n",maxerr);
+
+    if(!(l2<=1e-4)) {
+        fprintf(stderr,"VALIDATION FAILED\n");
+        exit(2);
+    }
+
+    CHECK(cublasDestroy(h));
+
+    CHECK(cudaFree(a));
+    CHECK(cudaFree(b));
+    CHECK(cudaFree(c));
+    CHECK(cudaFree(ref));
+}
+
+int main(int argc,char** argv) {
+    if(argc==4 || argc==5) {
+        test(
+            atoi(argv[1]),
+            atoi(argv[2]),
+            atoi(argv[3]),
+            argc==5?atoi(argv[4]):40
+        );
+        return 0;
+    }
+
+    test(2048,4096,4096,40);
+    test(1024,4096,4096,40);
+    test(512,4096,4096,40);
+    test(128,1536,6144,40);
+
+    // M/N boundary and K residue.
+    test(259,388,72,10);
+
+    // Non-aligned fallback.
+    test(67,71,39,10);
+}

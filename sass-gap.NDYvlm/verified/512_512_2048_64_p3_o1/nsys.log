@@ -1,0 +1,19 @@
+WARNING: CPU context switch tracing not supported, disabling.
+Try the 'nsys status --environment' command to learn more.
+
+
+M=512 N=512 K=2048
+lda=2051 ldb=2054 ldc=521 offset=1
+path=WMMA-v2-64
+order=cublas,custom
+cuBLAS  88.845 us 12.086 TFLOPS
+FP16    140.845 us 7.624 TFLOPS
+ratio   63.080%
+relative L2 1.22933861e-06
+cosine 0.999999999999
+max error 0.000202178955
+Generating '/tmp/nsys-report-74be.qdstrm'
+[1/1] [0%                          ] profile.nsys-rep[1/1] [0%                          ] profile.nsys-rep[1/1] [========42%                 ] profile.nsys-rep[1/1] [================69%         ] profile.nsys-rep[1/1] [=======================96%  ] profile.nsys-rep[1/1] [========================97% ] profile.nsys-rep[1/1] [========================100%] profile.nsys-rep[1/1] [========================100%] profile.nsys-rep
+Generated:
+    /tmp/nsys-report-74be.qdstrm
+    /home/user/volta-fp16/sass-gap.NDYvlm/512_512_2048_64_p3_o1/profile.nsys-rep

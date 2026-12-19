@@ -1,0 +1,192 @@
+===== alpha=1.0 beta=0.0 / 259 388 72 =====
+
+M=259 N=388 K=72
+path=HMMA
+order=cublas,custom
+cuBLAS  8.499 us 1.703 TFLOPS
+FP16    14.848 us 0.975 TFLOPS
+ratio   57.241%
+validation alpha=1 beta=0
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== alpha=1.0 beta=0.0 / 67 71 39 =====
+
+M=67 N=71 K=39
+path=scalar
+order=cublas,custom
+cuBLAS  9.011 us 0.041 TFLOPS
+FP16    5.837 us 0.064 TFLOPS
+ratio   154.386%
+validation alpha=1 beta=0
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== alpha=0.5 beta=0.0 / 259 388 72 =====
+
+M=259 N=388 K=72
+path=HMMA
+order=cublas,custom
+cuBLAS  8.602 us 1.682 TFLOPS
+FP16    14.438 us 1.002 TFLOPS
+ratio   59.574%
+validation alpha=0.5 beta=0
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== alpha=0.5 beta=0.0 / 67 71 39 =====
+
+M=67 N=71 K=39
+path=scalar
+order=cublas,custom
+cuBLAS  9.318 us 0.040 TFLOPS
+FP16    5.734 us 0.065 TFLOPS
+ratio   162.500%
+validation alpha=0.5 beta=0
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== alpha=1.0 beta=1.0 / 259 388 72 =====
+
+M=259 N=388 K=72
+path=HMMA
+order=cublas,custom
+cuBLAS  8.909 us 1.624 TFLOPS
+FP16    16.077 us 0.900 TFLOPS
+ratio   55.414%
+validation alpha=1 beta=1
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== alpha=1.0 beta=1.0 / 67 71 39 =====
+
+M=67 N=71 K=39
+path=scalar
+order=cublas,custom
+cuBLAS  9.318 us 0.040 TFLOPS
+FP16    5.939 us 0.062 TFLOPS
+ratio   156.897%
+validation alpha=1 beta=1
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== alpha=0.75 beta=0.25 / 259 388 72 =====
+
+M=259 N=388 K=72
+path=HMMA
+order=cublas,custom
+cuBLAS  8.806 us 1.643 TFLOPS
+FP16    15.974 us 0.906 TFLOPS
+ratio   55.128%
+validation alpha=0.75 beta=0.25
+relative L2 5.47065043e-09
+cosine 1.000000000000
+max error 2.38418579e-07
+===== alpha=0.75 beta=0.25 / 67 71 39 =====
+
+M=67 N=71 K=39
+path=scalar
+order=cublas,custom
+cuBLAS  9.318 us 0.040 TFLOPS
+FP16    6.042 us 0.061 TFLOPS
+ratio   154.237%
+validation alpha=0.75 beta=0.25
+relative L2 6.67971412e-09
+cosine 1.000000000000
+max error 2.38418579e-07
+===== alpha=-0.5 beta=-0.25 / 259 388 72 =====
+
+M=259 N=388 K=72
+path=HMMA
+order=cublas,custom
+cuBLAS  8.909 us 1.624 TFLOPS
+FP16    15.872 us 0.912 TFLOPS
+ratio   56.129%
+validation alpha=-0.5 beta=-0.25
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== alpha=-0.5 beta=-0.25 / 67 71 39 =====
+
+M=67 N=71 K=39
+path=scalar
+order=cublas,custom
+cuBLAS  9.318 us 0.040 TFLOPS
+FP16    6.349 us 0.058 TFLOPS
+ratio   146.774%
+validation alpha=-0.5 beta=-0.25
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== alpha=0.0 beta=1.0 / 259 388 72 =====
+
+M=259 N=388 K=72
+path=HMMA
+order=cublas,custom
+cuBLAS  0.410 us 35.329 TFLOPS
+FP16    0.205 us 70.658 TFLOPS
+ratio   200.000%
+validation alpha=0 beta=1
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== alpha=0.0 beta=1.0 / 67 71 39 =====
+
+M=67 N=71 K=39
+path=scalar
+order=cublas,custom
+cuBLAS  0.307 us 1.208 TFLOPS
+FP16    0.307 us 1.208 TFLOPS
+ratio   100.000%
+validation alpha=0 beta=1
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== alpha=0.0 beta=0.0 / 259 388 72 =====
+
+M=259 N=388 K=72
+path=HMMA
+order=cublas,custom
+cuBLAS  3.277 us 4.416 TFLOPS
+FP16    3.174 us 4.559 TFLOPS
+ratio   103.226%
+validation alpha=0 beta=0
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== alpha=0.0 beta=0.0 / 67 71 39 =====
+
+M=67 N=71 K=39
+path=scalar
+order=cublas,custom
+cuBLAS  3.072 us 0.121 TFLOPS
+FP16    2.970 us 0.125 TFLOPS
+ratio   103.448%
+validation alpha=0 beta=0
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== alpha=0.0 beta=0.5 / 259 388 72 =====
+
+M=259 N=388 K=72
+path=HMMA
+order=cublas,custom
+cuBLAS  7.373 us 1.963 TFLOPS
+FP16    3.994 us 3.624 TFLOPS
+ratio   184.615%
+validation alpha=0 beta=0.5
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== alpha=0.0 beta=0.5 / 67 71 39 =====
+
+M=67 N=71 K=39
+path=scalar
+order=cublas,custom
+cuBLAS  7.373 us 0.050 TFLOPS
+FP16    2.970 us 0.125 TFLOPS
+ratio   248.276%
+validation alpha=0 beta=0.5
+relative L2 0
+cosine 1.000000000000
+max error 0

@@ -1,0 +1,16 @@
+CAPTURE_SUBSCRIBED
+CAPTURE_MATCH: _ZN7cutlass7Kernel2I48cutlass_70_tensorop_s884gemm_f16_64x64_tn_align1EEvNT_6ParamsE
+CAPTURE_SAVED: loaded-23.cubin bytes=3166688
+CAPTURE_MATCH: _ZN8cublasLt19splitKreduce_kernelILi32ELi16EiffffLb1ELb0ELb0EEEvNS_18cublasSplitKParamsIT4_EEPKT2_PKT3_PS7_PKS2_SC_PKT5_S6_PSD_PvlPS2_Pi
+CAPTURE_SAVED: loaded-24.cubin bytes=1913696
+
+M=255 N=511 K=1023
+lda=1023 ldb=1023 ldc=511 offset=0
+path=WMMA-v2-32
+order=cublas,custom
+cuBLAS  33.670 us 7.918 TFLOPS
+FP16    60.832 us 4.383 TFLOPS
+ratio   55.350%
+relative L2 8.55082728e-07
+cosine 1.000000000000
+max error 0.000122070312

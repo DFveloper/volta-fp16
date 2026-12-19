@@ -1,0 +1,744 @@
+===== 1 / uniform / default / base / 2026-12-15T17:59:27,342997883+09:00 =====
+
+M=4096 N=4096 K=4096
+lda=4096 ldb=4096 ldc=4096 offset=0
+input=uniform
+tensor_math=0
+path=HMMA-128
+order=cublas,custom
+cuBLAS  2860.052 us 48.055 TFLOPS
+FP16    3001.451 us 45.791 TFLOPS
+ratio   95.289%
+relative L2 0
+cosine 1.000000000000
+max error 0
+END 2026-12-15T17:59:29,616106283+09:00
+===== 1 / uniform / default / a256 / 2026-12-15T17:59:29,621189968+09:00 =====
+
+M=4096 N=4096 K=4096
+lda=4096 ldb=4096 ldc=4096 offset=0
+input=uniform
+tensor_math=0
+GAP mode=a256 slices=1 workspace=0
+path=a256
+order=cublas,custom
+cuBLAS  2853.141 us 48.171 TFLOPS
+FP16    2850.667 us 48.213 TFLOPS
+ratio   100.087%
+relative L2 0
+cosine 1.000000000000
+max error 0
+END 2026-12-15T17:59:31,864676065+09:00
+===== 1 / uniform / tensor / base / 2026-12-15T17:59:31,869735321+09:00 =====
+
+M=4096 N=4096 K=4096
+lda=4096 ldb=4096 ldc=4096 offset=0
+input=uniform
+tensor_math=1
+path=HMMA-128
+order=cublas,custom
+cuBLAS  2867.569 us 47.929 TFLOPS
+FP16    3011.922 us 45.632 TFLOPS
+ratio   95.207%
+relative L2 0
+cosine 1.000000000000
+max error 0
+END 2026-12-15T17:59:34,145244079+09:00
+===== 1 / uniform / tensor / a256 / 2026-12-15T17:59:34,150521052+09:00 =====
+
+M=4096 N=4096 K=4096
+lda=4096 ldb=4096 ldc=4096 offset=0
+input=uniform
+tensor_math=1
+GAP mode=a256 slices=1 workspace=0
+path=a256
+order=cublas,custom
+cuBLAS  2845.947 us 48.293 TFLOPS
+FP16    2834.437 us 48.489 TFLOPS
+ratio   100.406%
+relative L2 0
+cosine 1.000000000000
+max error 0
+END 2026-12-15T17:59:36,360682535+09:00
+===== 1 / scaled / default / base / 2026-12-15T17:59:36,365455300+09:00 =====
+
+M=4096 N=4096 K=4096
+lda=4096 ldb=4096 ldc=4096 offset=0
+input=scaled
+tensor_math=0
+path=HMMA-128
+order=cublas,custom
+cuBLAS  2835.154 us 48.477 TFLOPS
+FP16    2986.701 us 46.017 TFLOPS
+ratio   94.926%
+relative L2 0
+cosine 1.000000000000
+max error 0
+END 2026-12-15T17:59:38,638118078+09:00
+===== 1 / scaled / default / a256 / 2026-12-15T17:59:38,643413985+09:00 =====
+
+M=4096 N=4096 K=4096
+lda=4096 ldb=4096 ldc=4096 offset=0
+input=scaled
+tensor_math=0
+GAP mode=a256 slices=1 workspace=0
+path=a256
+order=cublas,custom
+cuBLAS  2842.942 us 48.344 TFLOPS
+FP16    2818.222 us 48.768 TFLOPS
+ratio   100.877%
+relative L2 0
+cosine 1.000000000000
+max error 0
+END 2026-12-15T17:59:40,889907546+09:00
+===== 1 / scaled / tensor / base / 2026-12-15T17:59:40,896063730+09:00 =====
+
+M=4096 N=4096 K=4096
+lda=4096 ldb=4096 ldc=4096 offset=0
+input=scaled
+tensor_math=1
+path=HMMA-128
+order=cublas,custom
+cuBLAS  2832.497 us 48.522 TFLOPS
+FP16    2982.057 us 46.089 TFLOPS
+ratio   94.985%
+relative L2 0
+cosine 1.000000000000
+max error 0
+END 2026-12-15T17:59:43,166704155+09:00
+===== 1 / scaled / tensor / a256 / 2026-12-15T17:59:43,171398722+09:00 =====
+
+M=4096 N=4096 K=4096
+lda=4096 ldb=4096 ldc=4096 offset=0
+input=scaled
+tensor_math=1
+GAP mode=a256 slices=1 workspace=0
+path=a256
+order=cublas,custom
+cuBLAS  2842.732 us 48.347 TFLOPS
+FP16    2815.048 us 48.823 TFLOPS
+ratio   100.983%
+relative L2 0
+cosine 1.000000000000
+max error 0
+END 2026-12-15T17:59:45,399813769+09:00
+===== 1 / e2m1 / default / base / 2026-12-15T17:59:45,405676078+09:00 =====
+
+M=4096 N=4096 K=4096
+lda=4096 ldb=4096 ldc=4096 offset=0
+input=e2m1
+tensor_math=0
+path=HMMA-128
+order=cublas,custom
+cuBLAS  2329.329 us 59.004 TFLOPS
+FP16    2378.511 us 57.784 TFLOPS
+ratio   97.932%
+relative L2 0
+cosine 1.000000000000
+max error 0
+END 2026-12-15T17:59:47,269616840+09:00
+===== 1 / e2m1 / default / a256 / 2026-12-15T17:59:47,274290898+09:00 =====
+
+M=4096 N=4096 K=4096
+lda=4096 ldb=4096 ldc=4096 offset=0
+input=e2m1
+tensor_math=0
+GAP mode=a256 slices=1 workspace=0
+path=a256
+order=cublas,custom
+cuBLAS  2319.575 us 59.252 TFLOPS
+FP16    2257.469 us 60.882 TFLOPS
+ratio   102.751%
+relative L2 0
+cosine 1.000000000000
+max error 0
+END 2026-12-15T17:59:49,114710709+09:00
+===== 1 / e2m1 / tensor / base / 2026-12-15T17:59:49,119507438+09:00 =====
+
+M=4096 N=4096 K=4096
+lda=4096 ldb=4096 ldc=4096 offset=0
+input=e2m1
+tensor_math=1
+path=HMMA-128
+order=cublas,custom
+cuBLAS  2330.348 us 58.978 TFLOPS
+FP16    2391.270 us 57.475 TFLOPS
+ratio   97.452%
+relative L2 0
+cosine 1.000000000000
+max error 0
+END 2026-12-15T17:59:51,003478086+09:00
+===== 1 / e2m1 / tensor / a256 / 2026-12-15T17:59:51,008653533+09:00 =====
+
+M=4096 N=4096 K=4096
+lda=4096 ldb=4096 ldc=4096 offset=0
+input=e2m1
+tensor_math=1
+GAP mode=a256 slices=1 workspace=0
+path=a256
+order=cublas,custom
+cuBLAS  2318.899 us 59.269 TFLOPS
+FP16    2258.473 us 60.855 TFLOPS
+ratio   102.676%
+relative L2 0
+cosine 1.000000000000
+max error 0
+END 2026-12-15T17:59:52,860644806+09:00
+===== 2 / e2m1 / tensor / base / 2026-12-15T17:59:52,865550495+09:00 =====
+
+M=4096 N=4096 K=4096
+lda=4096 ldb=4096 ldc=4096 offset=0
+input=e2m1
+tensor_math=1
+path=HMMA-128
+order=custom,cublas
+cuBLAS  2317.614 us 59.302 TFLOPS
+FP16    2341.243 us 58.703 TFLOPS
+ratio   98.991%
+relative L2 0
+cosine 1.000000000000
+max error 0
+END 2026-12-15T17:59:54,710405869+09:00
+===== 2 / e2m1 / tensor / a256 / 2026-12-15T17:59:54,715502668+09:00 =====
+
+M=4096 N=4096 K=4096
+lda=4096 ldb=4096 ldc=4096 offset=0
+input=e2m1
+tensor_math=1
+GAP mode=a256 slices=1 workspace=0
+path=a256
+order=custom,cublas
+cuBLAS  2333.133 us 58.907 TFLOPS
+FP16    2216.146 us 62.017 TFLOPS
+ratio   105.279%
+relative L2 0
+cosine 1.000000000000
+max error 0
+END 2026-12-15T17:59:56,577908526+09:00
+===== 2 / e2m1 / default / base / 2026-12-15T17:59:56,583429776+09:00 =====
+
+M=4096 N=4096 K=4096
+lda=4096 ldb=4096 ldc=4096 offset=0
+input=e2m1
+tensor_math=0
+path=HMMA-128
+order=custom,cublas
+cuBLAS  2334.802 us 58.865 TFLOPS
+FP16    2347.791 us 58.540 TFLOPS
+ratio   99.447%
+relative L2 0
+cosine 1.000000000000
+max error 0
+END 2026-12-15T17:59:58,454394162+09:00
+===== 2 / e2m1 / default / a256 / 2026-12-15T17:59:58,459159163+09:00 =====
+
+M=4096 N=4096 K=4096
+lda=4096 ldb=4096 ldc=4096 offset=0
+input=e2m1
+tensor_math=0
+GAP mode=a256 slices=1 workspace=0
+path=a256
+order=custom,cublas
+cuBLAS  2328.704 us 59.020 TFLOPS
+FP16    2224.220 us 61.792 TFLOPS
+ratio   104.698%
+relative L2 0
+cosine 1.000000000000
+max error 0
+END 2026-12-15T18:00:00,322898142+09:00
+===== 2 / scaled / tensor / base / 2026-12-15T18:00:00,329425631+09:00 =====
+
+M=4096 N=4096 K=4096
+lda=4096 ldb=4096 ldc=4096 offset=0
+input=scaled
+tensor_math=1
+path=HMMA-128
+order=custom,cublas
+cuBLAS  2855.025 us 48.139 TFLOPS
+FP16    2881.628 us 47.695 TFLOPS
+ratio   99.077%
+relative L2 0
+cosine 1.000000000000
+max error 0
+END 2026-12-15T18:00:02,606305744+09:00
+===== 2 / scaled / tensor / a256 / 2026-12-15T18:00:02,611086023+09:00 =====
+
+M=4096 N=4096 K=4096
+lda=4096 ldb=4096 ldc=4096 offset=0
+input=scaled
+tensor_math=1
+GAP mode=a256 slices=1 workspace=0
+path=a256
+order=custom,cublas
+cuBLAS  2897.475 us 47.434 TFLOPS
+FP16    2709.796 us 50.719 TFLOPS
+ratio   106.926%
+relative L2 0
+cosine 1.000000000000
+max error 0
+END 2026-12-15T18:00:04,842217464+09:00
+===== 2 / scaled / default / base / 2026-12-15T18:00:04,847362267+09:00 =====
+
+M=4096 N=4096 K=4096
+lda=4096 ldb=4096 ldc=4096 offset=0
+input=scaled
+tensor_math=0
+path=HMMA-128
+order=custom,cublas
+cuBLAS  2899.538 us 47.400 TFLOPS
+FP16    2871.357 us 47.865 TFLOPS
+ratio   100.981%
+relative L2 0
+cosine 1.000000000000
+max error 0
+END 2026-12-15T18:00:07,084652759+09:00
+===== 2 / scaled / default / a256 / 2026-12-15T18:00:07,089214790+09:00 =====
+
+M=4096 N=4096 K=4096
+lda=4096 ldb=4096 ldc=4096 offset=0
+input=scaled
+tensor_math=0
+GAP mode=a256 slices=1 workspace=0
+path=a256
+order=custom,cublas
+cuBLAS  2889.856 us 47.559 TFLOPS
+FP16    2723.942 us 50.456 TFLOPS
+ratio   106.091%
+relative L2 0
+cosine 1.000000000000
+max error 0
+END 2026-12-15T18:00:09,430644510+09:00
+===== 2 / uniform / tensor / base / 2026-12-15T18:00:09,435945494+09:00 =====
+
+M=4096 N=4096 K=4096
+lda=4096 ldb=4096 ldc=4096 offset=0
+input=uniform
+tensor_math=1
+path=HMMA-128
+order=custom,cublas
+cuBLAS  2927.043 us 46.955 TFLOPS
+FP16    2919.670 us 47.073 TFLOPS
+ratio   100.253%
+relative L2 0
+cosine 1.000000000000
+max error 0
+END 2026-12-15T18:00:11,712353931+09:00
+===== 2 / uniform / tensor / a256 / 2026-12-15T18:00:11,716988915+09:00 =====
+
+M=4096 N=4096 K=4096
+lda=4096 ldb=4096 ldc=4096 offset=0
+input=uniform
+tensor_math=1
+GAP mode=a256 slices=1 workspace=0
+path=a256
+order=custom,cublas
+cuBLAS  2927.288 us 46.951 TFLOPS
+FP16    2767.073 us 49.669 TFLOPS
+ratio   105.790%
+relative L2 0
+cosine 1.000000000000
+max error 0
+END 2026-12-15T18:00:13,989337401+09:00
+===== 2 / uniform / default / base / 2026-12-15T18:00:13,995411441+09:00 =====
+
+M=4096 N=4096 K=4096
+lda=4096 ldb=4096 ldc=4096 offset=0
+input=uniform
+tensor_math=0
+path=HMMA-128
+order=custom,cublas
+cuBLAS  2988.723 us 45.986 TFLOPS
+FP16    2905.083 us 47.310 TFLOPS
+ratio   102.879%
+relative L2 0
+cosine 1.000000000000
+max error 0
+END 2026-12-15T18:00:16,260570370+09:00
+===== 2 / uniform / default / a256 / 2026-12-15T18:00:16,267085711+09:00 =====
+
+M=4096 N=4096 K=4096
+lda=4096 ldb=4096 ldc=4096 offset=0
+input=uniform
+tensor_math=0
+GAP mode=a256 slices=1 workspace=0
+path=a256
+order=custom,cublas
+cuBLAS  2933.427 us 46.853 TFLOPS
+FP16    2748.718 us 50.001 TFLOPS
+ratio   106.720%
+relative L2 0
+cosine 1.000000000000
+max error 0
+END 2026-12-15T18:00:18,528986172+09:00
+===== 3 / uniform / default / base / 2026-12-15T18:00:18,535083672+09:00 =====
+
+M=4096 N=4096 K=4096
+lda=4096 ldb=4096 ldc=4096 offset=0
+input=uniform
+tensor_math=0
+path=HMMA-128
+order=cublas,custom
+cuBLAS  2924.426 us 46.997 TFLOPS
+FP16    3044.961 us 45.137 TFLOPS
+ratio   96.041%
+relative L2 0
+cosine 1.000000000000
+max error 0
+END 2026-12-15T18:00:20,842853805+09:00
+===== 3 / uniform / default / a256 / 2026-12-15T18:00:20,848293914+09:00 =====
+
+M=4096 N=4096 K=4096
+lda=4096 ldb=4096 ldc=4096 offset=0
+input=uniform
+tensor_math=0
+GAP mode=a256 slices=1 workspace=0
+path=a256
+order=cublas,custom
+cuBLAS  2931.784 us 46.879 TFLOPS
+FP16    2884.526 us 47.647 TFLOPS
+ratio   101.638%
+relative L2 0
+cosine 1.000000000000
+max error 0
+END 2026-12-15T18:00:23,114634656+09:00
+===== 3 / uniform / tensor / base / 2026-12-15T18:00:23,119507833+09:00 =====
+
+M=4096 N=4096 K=4096
+lda=4096 ldb=4096 ldc=4096 offset=0
+input=uniform
+tensor_math=1
+path=HMMA-128
+order=cublas,custom
+cuBLAS  2885.335 us 47.634 TFLOPS
+FP16    3058.652 us 44.934 TFLOPS
+ratio   94.334%
+relative L2 0
+cosine 1.000000000000
+max error 0
+END 2026-12-15T18:00:25,382459358+09:00
+===== 3 / uniform / tensor / a256 / 2026-12-15T18:00:25,389260512+09:00 =====
+
+M=4096 N=4096 K=4096
+lda=4096 ldb=4096 ldc=4096 offset=0
+input=uniform
+tensor_math=1
+GAP mode=a256 slices=1 workspace=0
+path=a256
+order=cublas,custom
+cuBLAS  2889.052 us 47.572 TFLOPS
+FP16    2897.480 us 47.434 TFLOPS
+ratio   99.709%
+relative L2 0
+cosine 1.000000000000
+max error 0
+END 2026-12-15T18:00:27,669004008+09:00
+===== 3 / scaled / default / base / 2026-12-15T18:00:27,674378582+09:00 =====
+
+M=4096 N=4096 K=4096
+lda=4096 ldb=4096 ldc=4096 offset=0
+input=scaled
+tensor_math=0
+path=HMMA-128
+order=cublas,custom
+cuBLAS  2869.059 us 47.904 TFLOPS
+FP16    3018.931 us 45.526 TFLOPS
+ratio   95.036%
+relative L2 0
+cosine 1.000000000000
+max error 0
+END 2026-12-15T18:00:29,951985952+09:00
+===== 3 / scaled / default / a256 / 2026-12-15T18:00:29,958195688+09:00 =====
+
+M=4096 N=4096 K=4096
+lda=4096 ldb=4096 ldc=4096 offset=0
+input=scaled
+tensor_math=0
+GAP mode=a256 slices=1 workspace=0
+path=a256
+order=cublas,custom
+cuBLAS  2884.516 us 47.647 TFLOPS
+FP16    2860.723 us 48.043 TFLOPS
+ratio   100.832%
+relative L2 0
+cosine 1.000000000000
+max error 0
+END 2026-12-15T18:00:32,221057587+09:00
+===== 3 / scaled / tensor / base / 2026-12-15T18:00:32,226016052+09:00 =====
+
+M=4096 N=4096 K=4096
+lda=4096 ldb=4096 ldc=4096 offset=0
+input=scaled
+tensor_math=1
+path=HMMA-128
+order=cublas,custom
+cuBLAS  2878.285 us 47.750 TFLOPS
+FP16    3030.067 us 45.358 TFLOPS
+ratio   94.991%
+relative L2 0
+cosine 1.000000000000
+max error 0
+END 2026-12-15T18:00:34,599424013+09:00
+===== 3 / scaled / tensor / a256 / 2026-12-15T18:00:34,604116547+09:00 =====
+
+M=4096 N=4096 K=4096
+lda=4096 ldb=4096 ldc=4096 offset=0
+input=scaled
+tensor_math=1
+GAP mode=a256 slices=1 workspace=0
+path=a256
+order=cublas,custom
+cuBLAS  2905.825 us 47.298 TFLOPS
+FP16    2857.165 us 48.103 TFLOPS
+ratio   101.703%
+relative L2 0
+cosine 1.000000000000
+max error 0
+END 2026-12-15T18:00:36,869369700+09:00
+===== 3 / e2m1 / default / base / 2026-12-15T18:00:36,875560430+09:00 =====
+
+M=4096 N=4096 K=4096
+lda=4096 ldb=4096 ldc=4096 offset=0
+input=e2m1
+tensor_math=0
+path=HMMA-128
+order=cublas,custom
+cuBLAS  2336.195 us 58.830 TFLOPS
+FP16    2412.565 us 56.968 TFLOPS
+ratio   96.834%
+relative L2 0
+cosine 1.000000000000
+max error 0
+END 2026-12-15T18:00:38,781467005+09:00
+===== 3 / e2m1 / default / a256 / 2026-12-15T18:00:38,786669863+09:00 =====
+
+M=4096 N=4096 K=4096
+lda=4096 ldb=4096 ldc=4096 offset=0
+input=e2m1
+tensor_math=0
+GAP mode=a256 slices=1 workspace=0
+path=a256
+order=cublas,custom
+cuBLAS  2349.809 us 58.489 TFLOPS
+FP16    2273.408 us 60.455 TFLOPS
+ratio   103.361%
+relative L2 0
+cosine 1.000000000000
+max error 0
+END 2026-12-15T18:00:40,685169904+09:00
+===== 3 / e2m1 / tensor / base / 2026-12-15T18:00:40,690104544+09:00 =====
+
+M=4096 N=4096 K=4096
+lda=4096 ldb=4096 ldc=4096 offset=0
+input=e2m1
+tensor_math=1
+path=HMMA-128
+order=cublas,custom
+cuBLAS  2345.979 us 58.585 TFLOPS
+FP16    2407.045 us 57.099 TFLOPS
+ratio   97.463%
+relative L2 0
+cosine 1.000000000000
+max error 0
+END 2026-12-15T18:00:42,550187076+09:00
+===== 3 / e2m1 / tensor / a256 / 2026-12-15T18:00:42,555357242+09:00 =====
+
+M=4096 N=4096 K=4096
+lda=4096 ldb=4096 ldc=4096 offset=0
+input=e2m1
+tensor_math=1
+GAP mode=a256 slices=1 workspace=0
+path=a256
+order=cublas,custom
+cuBLAS  2348.949 us 58.511 TFLOPS
+FP16    2281.508 us 60.240 TFLOPS
+ratio   102.956%
+relative L2 0
+cosine 1.000000000000
+max error 0
+END 2026-12-15T18:00:44,455204794+09:00
+===== 4 / e2m1 / tensor / base / 2026-12-15T18:00:44,460071975+09:00 =====
+
+M=4096 N=4096 K=4096
+lda=4096 ldb=4096 ldc=4096 offset=0
+input=e2m1
+tensor_math=1
+path=HMMA-128
+order=custom,cublas
+cuBLAS  2349.348 us 58.501 TFLOPS
+FP16    2367.928 us 58.042 TFLOPS
+ratio   99.215%
+relative L2 0
+cosine 1.000000000000
+max error 0
+END 2026-12-15T18:00:46,297195941+09:00
+===== 4 / e2m1 / tensor / a256 / 2026-12-15T18:00:46,302368076+09:00 =====
+
+M=4096 N=4096 K=4096
+lda=4096 ldb=4096 ldc=4096 offset=0
+input=e2m1
+tensor_math=1
+GAP mode=a256 slices=1 workspace=0
+path=a256
+order=custom,cublas
+cuBLAS  2362.609 us 58.173 TFLOPS
+FP16    2230.871 us 61.608 TFLOPS
+ratio   105.905%
+relative L2 0
+cosine 1.000000000000
+max error 0
+END 2026-12-15T18:00:48,168855674+09:00
+===== 4 / e2m1 / default / base / 2026-12-15T18:00:48,175595013+09:00 =====
+
+M=4096 N=4096 K=4096
+lda=4096 ldb=4096 ldc=4096 offset=0
+input=e2m1
+tensor_math=0
+path=HMMA-128
+order=custom,cublas
+cuBLAS  2366.336 us 58.081 TFLOPS
+FP16    2371.246 us 57.961 TFLOPS
+ratio   99.793%
+relative L2 0
+cosine 1.000000000000
+max error 0
+END 2026-12-15T18:00:50,039757020+09:00
+===== 4 / e2m1 / default / a256 / 2026-12-15T18:00:50,044546916+09:00 =====
+
+M=4096 N=4096 K=4096
+lda=4096 ldb=4096 ldc=4096 offset=0
+input=e2m1
+tensor_math=0
+GAP mode=a256 slices=1 workspace=0
+path=a256
+order=custom,cublas
+cuBLAS  2360.213 us 58.232 TFLOPS
+FP16    2237.179 us 61.434 TFLOPS
+ratio   105.499%
+relative L2 0
+cosine 1.000000000000
+max error 0
+END 2026-12-15T18:00:51,893523039+09:00
+===== 4 / scaled / tensor / base / 2026-12-15T18:00:51,898368068+09:00 =====
+
+M=4096 N=4096 K=4096
+lda=4096 ldb=4096 ldc=4096 offset=0
+input=scaled
+tensor_math=1
+path=HMMA-128
+order=custom,cublas
+cuBLAS  2951.020 us 46.573 TFLOPS
+FP16    2904.033 us 47.327 TFLOPS
+ratio   101.618%
+relative L2 0
+cosine 1.000000000000
+max error 0
+END 2026-12-15T18:00:54,169331773+09:00
+===== 4 / scaled / tensor / a256 / 2026-12-15T18:00:54,174090875+09:00 =====
+
+M=4096 N=4096 K=4096
+lda=4096 ldb=4096 ldc=4096 offset=0
+input=scaled
+tensor_math=1
+GAP mode=a256 slices=1 workspace=0
+path=a256
+order=custom,cublas
+cuBLAS  2922.982 us 47.020 TFLOPS
+FP16    2736.491 us 50.225 TFLOPS
+ratio   106.815%
+relative L2 0
+cosine 1.000000000000
+max error 0
+END 2026-12-15T18:00:56,413565616+09:00
+===== 4 / scaled / default / base / 2026-12-15T18:00:56,419000519+09:00 =====
+
+M=4096 N=4096 K=4096
+lda=4096 ldb=4096 ldc=4096 offset=0
+input=scaled
+tensor_math=0
+path=HMMA-128
+order=custom,cublas
+cuBLAS  2826.266 us 48.629 TFLOPS
+FP16    2909.670 us 47.235 TFLOPS
+ratio   97.134%
+relative L2 0
+cosine 1.000000000000
+max error 0
+END 2026-12-15T18:00:58,686690452+09:00
+===== 4 / scaled / default / a256 / 2026-12-15T18:00:58,692299612+09:00 =====
+
+M=4096 N=4096 K=4096
+lda=4096 ldb=4096 ldc=4096 offset=0
+input=scaled
+tensor_math=0
+GAP mode=a256 slices=1 workspace=0
+path=a256
+order=custom,cublas
+cuBLAS  2855.588 us 48.130 TFLOPS
+FP16    2705.444 us 50.801 TFLOPS
+ratio   105.550%
+relative L2 0
+cosine 1.000000000000
+max error 0
+END 2026-12-15T18:01:00,928054094+09:00
+===== 4 / uniform / tensor / base / 2026-12-15T18:01:00,933295776+09:00 =====
+
+M=4096 N=4096 K=4096
+lda=4096 ldb=4096 ldc=4096 offset=0
+input=uniform
+tensor_math=1
+path=HMMA-128
+order=custom,cublas
+cuBLAS  2898.913 us 47.411 TFLOPS
+FP16    2887.368 us 47.600 TFLOPS
+ratio   100.400%
+relative L2 0
+cosine 1.000000000000
+max error 0
+END 2026-12-15T18:01:03,377691695+09:00
+===== 4 / uniform / tensor / a256 / 2026-12-15T18:01:03,382942369+09:00 =====
+
+M=4096 N=4096 K=4096
+lda=4096 ldb=4096 ldc=4096 offset=0
+input=uniform
+tensor_math=1
+GAP mode=a256 slices=1 workspace=0
+path=a256
+order=custom,cublas
+cuBLAS  2897.674 us 47.431 TFLOPS
+FP16    2735.534 us 50.242 TFLOPS
+ratio   105.927%
+relative L2 0
+cosine 1.000000000000
+max error 0
+END 2026-12-15T18:01:05,721561859+09:00
+===== 4 / uniform / default / base / 2026-12-15T18:01:05,727029273+09:00 =====
+
+M=4096 N=4096 K=4096
+lda=4096 ldb=4096 ldc=4096 offset=0
+input=uniform
+tensor_math=0
+path=HMMA-128
+order=custom,cublas
+cuBLAS  2897.080 us 47.441 TFLOPS
+FP16    2902.144 us 47.358 TFLOPS
+ratio   99.826%
+relative L2 0
+cosine 1.000000000000
+max error 0
+END 2026-12-15T18:01:08,008362799+09:00
+===== 4 / uniform / default / a256 / 2026-12-15T18:01:08,013448465+09:00 =====
+
+M=4096 N=4096 K=4096
+lda=4096 ldb=4096 ldc=4096 offset=0
+input=uniform
+tensor_math=0
+GAP mode=a256 slices=1 workspace=0
+path=a256
+order=custom,cublas
+cuBLAS  2912.000 us 47.197 TFLOPS
+FP16    2720.241 us 50.525 TFLOPS
+ratio   107.049%
+relative L2 0
+cosine 1.000000000000
+max error 0
+END 2026-12-15T18:01:10,233986443+09:00

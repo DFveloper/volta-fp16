@@ -1,0 +1,27 @@
+
+M=128 N=1536 K=6144
+path=HMMA tile=64x64x32 splitK=6 workspace=192
+cuBLAS  94.884 us 25.462 TFLOPS
+FP16    89.661 us 26.945 TFLOPS
+ratio   105.825%
+relative L2 0
+cosine 1.000000000000
+max error 0
+
+M=128 N=1536 K=6144
+path=HMMA tile=64x64x32 splitK=6 workspace=192
+cuBLAS  94.618 us 25.534 TFLOPS
+FP16    89.426 us 27.016 TFLOPS
+ratio   105.806%
+relative L2 0
+cosine 1.000000000000
+max error 0
+
+M=128 N=1536 K=6144
+path=HMMA tile=64x64x32 splitK=6 workspace=192
+cuBLAS  95.181 us 25.382 TFLOPS
+FP16    89.641 us 26.951 TFLOPS
+ratio   106.180%
+relative L2 0
+cosine 1.000000000000
+max error 0

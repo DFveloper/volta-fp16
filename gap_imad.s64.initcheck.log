@@ -1,0 +1,15 @@
+========= COMPUTE-SANITIZER
+
+M=131 N=259 K=257
+lda=260 ldb=263 ldc=268 offset=1
+GAP mode=s64 slices=3 workspace=60
+path=s64
+order=cublas,custom
+cuBLAS  592.896 us 0.029 TFLOPS
+FP16    974.848 us 0.018 TFLOPS
+ratio   60.819%
+validation alpha=0.75 beta=0.25
+relative L2 2.57622242e-07
+cosine 1.000000000000
+max error 7.62939453e-06
+========= ERROR SUMMARY: 0 errors

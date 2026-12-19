@@ -1,0 +1,17 @@
+--- gemm_longk_dispatch.cuh	2026-12-15 12:49:14.444948647 +0900
++++ gemm_split_v2.cuh	2026-12-15 12:54:22.567627948 +0900
+@@ -337,10 +337,12 @@
+         ((m + 63LL) / 64) *
+         ((n + 63LL) / 64);
+ 
+-    if (tiles > 80)
++    if (tiles > 128)
+         return 1;
+ 
+-    int slices = int((288 + tiles - 1) / tiles);
++    int slices = tiles > 80
++        ? 2
++        : int((288 + tiles - 1) / tiles);
+ 
+     if (slices > 6)
+         slices = 6;

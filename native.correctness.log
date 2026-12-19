@@ -1,0 +1,1056 @@
+
+M=256 N=512 K=32
+lda=32 ldb=32 ldc=512 offset=0
+input=uniform
+tensor_math=0
+path=HMMA-64-copy
+order=cublas,custom
+cuBLAS  6.349 us 1.321 TFLOPS
+FP16    5.530 us 1.517 TFLOPS
+ratio   114.815%
+relative L2 0
+cosine 1.000000000000
+max error 0
+
+M=256 N=512 K=32
+lda=32 ldb=32 ldc=512 offset=0
+input=uniform
+tensor_math=0
+path=HMMA-64-general
+order=cublas,custom
+cuBLAS  6.758 us 1.241 TFLOPS
+FP16    6.246 us 1.343 TFLOPS
+ratio   108.197%
+validation alpha=0.75 beta=0.25
+relative L2 6.58683962e-09
+cosine 1.000000000000
+max error 2.38418579e-07
+
+M=256 N=512 K=64
+lda=64 ldb=64 ldc=512 offset=0
+input=uniform
+tensor_math=0
+path=HMMA-64-copy
+order=cublas,custom
+cuBLAS  9.728 us 1.725 TFLOPS
+FP16    6.246 us 2.686 TFLOPS
+ratio   155.738%
+relative L2 0
+cosine 1.000000000000
+max error 0
+
+M=256 N=512 K=64
+lda=64 ldb=64 ldc=512 offset=0
+input=uniform
+tensor_math=0
+path=HMMA-64-general
+order=cublas,custom
+cuBLAS  7.475 us 2.244 TFLOPS
+FP16    6.861 us 2.445 TFLOPS
+ratio   108.955%
+validation alpha=0.75 beta=0.25
+relative L2 0
+cosine 1.000000000000
+max error 0
+
+M=256 N=512 K=96
+lda=96 ldb=96 ldc=512 offset=0
+input=uniform
+tensor_math=0
+path=HMMA-64-copy
+order=cublas,custom
+cuBLAS  7.782 us 3.234 TFLOPS
+FP16    6.758 us 3.724 TFLOPS
+ratio   115.152%
+relative L2 0
+cosine 1.000000000000
+max error 0
+
+M=256 N=512 K=96
+lda=96 ldb=96 ldc=512 offset=0
+input=uniform
+tensor_math=0
+path=HMMA-64-general
+order=cublas,custom
+cuBLAS  8.090 us 3.111 TFLOPS
+FP16    7.270 us 3.461 TFLOPS
+ratio   111.268%
+validation alpha=0.75 beta=0.25
+relative L2 0
+cosine 1.000000000000
+max error 0
+
+M=256 N=512 K=256
+lda=256 ldb=256 ldc=512 offset=0
+input=uniform
+tensor_math=0
+path=HMMA-64-copy
+order=cublas,custom
+cuBLAS  10.445 us 6.425 TFLOPS
+FP16    10.035 us 6.687 TFLOPS
+ratio   104.082%
+relative L2 0
+cosine 1.000000000000
+max error 0
+
+M=256 N=512 K=256
+lda=256 ldb=256 ldc=512 offset=0
+input=uniform
+tensor_math=0
+path=HMMA-64-general
+order=cublas,custom
+cuBLAS  10.445 us 6.425 TFLOPS
+FP16    10.650 us 6.302 TFLOPS
+ratio   98.077%
+validation alpha=0.75 beta=0.25
+relative L2 0
+cosine 1.000000000000
+max error 0
+
+M=256 N=512 K=4096
+lda=4096 ldb=4096 ldc=512 offset=0
+input=uniform
+tensor_math=0
+path=HMMA-64-copy
+order=cublas,custom
+cuBLAS  80.691 us 13.307 TFLOPS
+FP16    106.086 us 10.121 TFLOPS
+ratio   76.062%
+relative L2 1.88405682e-06
+cosine 0.999999999998
+max error 0.000473022461
+
+M=256 N=512 K=4096
+lda=4096 ldb=4096 ldc=512 offset=0
+input=uniform
+tensor_math=0
+path=HMMA-64-general
+order=cublas,custom
+cuBLAS  82.739 us 12.977 TFLOPS
+FP16    107.213 us 10.015 TFLOPS
+ratio   77.173%
+validation alpha=0.75 beta=0.25
+relative L2 1.88476611e-06
+cosine 0.999999999998
+max error 0.000343322754
+========= COMPUTE-SANITIZER
+
+M=256 N=512 K=32
+lda=32 ldb=32 ldc=512 offset=0
+input=uniform
+tensor_math=0
+path=HMMA-64-copy
+order=cublas,custom
+cuBLAS  199.680 us 0.042 TFLOPS
+FP16    147.456 us 0.057 TFLOPS
+ratio   135.417%
+relative L2 0
+cosine 1.000000000000
+max error 0
+========= ERROR SUMMARY: 0 errors
+========= COMPUTE-SANITIZER
+
+M=256 N=512 K=96
+lda=96 ldb=96 ldc=512 offset=0
+input=uniform
+tensor_math=0
+path=HMMA-64-copy
+order=cublas,custom
+cuBLAS  211.968 us 0.119 TFLOPS
+FP16    226.304 us 0.111 TFLOPS
+ratio   93.665%
+relative L2 0
+cosine 1.000000000000
+max error 0
+========= ERROR SUMMARY: 0 errors
+========= COMPUTE-SANITIZER
+
+M=256 N=512 K=32
+lda=32 ldb=32 ldc=512 offset=0
+input=uniform
+tensor_math=0
+path=HMMA-64-copy
+order=cublas,custom
+cuBLAS  27356.129 us 0.000 TFLOPS
+FP16    28850.176 us 0.000 TFLOPS
+ratio   94.821%
+relative L2 0
+cosine 1.000000000000
+max error 0
+========= RACECHECK SUMMARY: 0 hazards displayed (0 errors, 0 warnings)
+========= COMPUTE-SANITIZER
+
+M=256 N=512 K=96
+lda=96 ldb=96 ldc=512 offset=0
+input=uniform
+tensor_math=0
+path=HMMA-64-copy
+order=cublas,custom
+cuBLAS  55507.969 us 0.000 TFLOPS
+FP16    33150.974 us 0.001 TFLOPS
+ratio   167.440%
+relative L2 0
+cosine 1.000000000000
+max error 0
+========= RACECHECK SUMMARY: 0 hazards displayed (0 errors, 0 warnings)
+========= COMPUTE-SANITIZER
+
+M=256 N=512 K=32
+lda=32 ldb=32 ldc=512 offset=0
+input=uniform
+tensor_math=0
+path=HMMA-64-copy
+order=cublas,custom
+cuBLAS  181.248 us 0.046 TFLOPS
+FP16    125.952 us 0.067 TFLOPS
+ratio   143.902%
+relative L2 0
+cosine 1.000000000000
+max error 0
+========= ERROR SUMMARY: 0 errors
+========= COMPUTE-SANITIZER
+
+M=256 N=512 K=96
+lda=96 ldb=96 ldc=512 offset=0
+input=uniform
+tensor_math=0
+path=HMMA-64-copy
+order=cublas,custom
+cuBLAS  167.936 us 0.150 TFLOPS
+FP16    168.960 us 0.149 TFLOPS
+ratio   99.394%
+relative L2 0
+cosine 1.000000000000
+max error 0
+========= ERROR SUMMARY: 0 errors
+========= COMPUTE-SANITIZER
+
+M=256 N=512 K=32
+lda=32 ldb=32 ldc=512 offset=0
+input=uniform
+tensor_math=0
+path=HMMA-64-copy
+order=cublas,custom
+cuBLAS  100.352 us 0.084 TFLOPS
+FP16    65.536 us 0.128 TFLOPS
+ratio   153.125%
+relative L2 0
+cosine 1.000000000000
+max error 0
+========= ERROR SUMMARY: 0 errors
+========= COMPUTE-SANITIZER
+
+M=256 N=512 K=96
+lda=96 ldb=96 ldc=512 offset=0
+input=uniform
+tensor_math=0
+path=HMMA-64-copy
+order=cublas,custom
+cuBLAS  101.376 us 0.248 TFLOPS
+FP16    92.160 us 0.273 TFLOPS
+ratio   110.000%
+relative L2 0
+cosine 1.000000000000
+max error 0
+========= ERROR SUMMARY: 0 errors
+
+M=256 N=512 K=32
+lda=32 ldb=32 ldc=512 offset=0
+input=uniform
+tensor_math=0
+GAP mode=a256 slices=1 workspace=0
+path=a256
+order=cublas,custom
+cuBLAS  8.909 us 0.942 TFLOPS
+FP16    17.408 us 0.482 TFLOPS
+ratio   51.176%
+relative L2 0
+cosine 1.000000000000
+max error 0
+
+M=256 N=512 K=32
+lda=32 ldb=32 ldc=512 offset=0
+input=uniform
+tensor_math=0
+GAP mode=a256 slices=1 workspace=0
+path=a256
+order=cublas,custom
+cuBLAS  11.469 us 0.731 TFLOPS
+FP16    18.944 us 0.443 TFLOPS
+ratio   60.541%
+validation alpha=0.75 beta=0.25
+relative L2 6.58683962e-09
+cosine 1.000000000000
+max error 2.38418579e-07
+
+M=256 N=512 K=64
+lda=64 ldb=64 ldc=512 offset=0
+input=uniform
+tensor_math=0
+GAP mode=a256 slices=1 workspace=0
+path=a256
+order=cublas,custom
+cuBLAS  7.270 us 2.308 TFLOPS
+FP16    19.558 us 0.858 TFLOPS
+ratio   37.173%
+relative L2 0
+cosine 1.000000000000
+max error 0
+
+M=256 N=512 K=64
+lda=64 ldb=64 ldc=512 offset=0
+input=uniform
+tensor_math=0
+GAP mode=a256 slices=1 workspace=0
+path=a256
+order=cublas,custom
+cuBLAS  7.475 us 2.244 TFLOPS
+FP16    21.094 us 0.795 TFLOPS
+ratio   35.437%
+validation alpha=0.75 beta=0.25
+relative L2 0
+cosine 1.000000000000
+max error 0
+
+M=256 N=512 K=96
+lda=96 ldb=96 ldc=512 offset=0
+input=uniform
+tensor_math=0
+GAP mode=a256 slices=1 workspace=0
+path=a256
+order=cublas,custom
+cuBLAS  10.752 us 2.341 TFLOPS
+FP16    21.606 us 1.165 TFLOPS
+ratio   49.763%
+relative L2 0
+cosine 1.000000000000
+max error 0
+
+M=256 N=512 K=96
+lda=96 ldb=96 ldc=512 offset=0
+input=uniform
+tensor_math=0
+GAP mode=a256 slices=1 workspace=0
+path=a256
+order=cublas,custom
+cuBLAS  7.987 us 3.151 TFLOPS
+FP16    23.142 us 1.087 TFLOPS
+ratio   34.513%
+validation alpha=0.75 beta=0.25
+relative L2 0
+cosine 1.000000000000
+max error 0
+
+M=256 N=512 K=256
+lda=256 ldb=256 ldc=512 offset=0
+input=uniform
+tensor_math=0
+GAP mode=a256 slices=1 workspace=0
+path=a256
+order=cublas,custom
+cuBLAS  10.342 us 6.489 TFLOPS
+FP16    32.563 us 2.061 TFLOPS
+ratio   31.761%
+relative L2 0
+cosine 1.000000000000
+max error 0
+
+M=256 N=512 K=256
+lda=256 ldb=256 ldc=512 offset=0
+input=uniform
+tensor_math=0
+GAP mode=a256 slices=1 workspace=0
+path=a256
+order=cublas,custom
+cuBLAS  10.445 us 6.425 TFLOPS
+FP16    34.202 us 1.962 TFLOPS
+ratio   30.539%
+validation alpha=0.75 beta=0.25
+relative L2 0
+cosine 1.000000000000
+max error 0
+
+M=256 N=512 K=4096
+lda=4096 ldb=4096 ldc=512 offset=0
+input=uniform
+tensor_math=0
+GAP mode=a256 slices=1 workspace=0
+path=a256
+order=cublas,custom
+cuBLAS  81.101 us 13.240 TFLOPS
+FP16    300.032 us 3.579 TFLOPS
+ratio   27.031%
+relative L2 1.88405682e-06
+cosine 0.999999999998
+max error 0.000473022461
+
+M=256 N=512 K=4096
+lda=4096 ldb=4096 ldc=512 offset=0
+input=uniform
+tensor_math=0
+GAP mode=a256 slices=1 workspace=0
+path=a256
+order=cublas,custom
+cuBLAS  82.842 us 12.961 TFLOPS
+FP16    301.773 us 3.558 TFLOPS
+ratio   27.452%
+validation alpha=0.75 beta=0.25
+relative L2 1.88476611e-06
+cosine 0.999999999998
+max error 0.000343322754
+========= COMPUTE-SANITIZER
+
+M=256 N=512 K=32
+lda=32 ldb=32 ldc=512 offset=0
+input=uniform
+tensor_math=0
+GAP mode=a256 slices=1 workspace=0
+path=a256
+order=cublas,custom
+cuBLAS  201.728 us 0.042 TFLOPS
+FP16    506.880 us 0.017 TFLOPS
+ratio   39.798%
+relative L2 0
+cosine 1.000000000000
+max error 0
+========= ERROR SUMMARY: 0 errors
+========= COMPUTE-SANITIZER
+
+M=256 N=512 K=96
+lda=96 ldb=96 ldc=512 offset=0
+input=uniform
+tensor_math=0
+GAP mode=a256 slices=1 workspace=0
+path=a256
+order=cublas,custom
+cuBLAS  209.920 us 0.120 TFLOPS
+FP16    697.344 us 0.036 TFLOPS
+ratio   30.103%
+relative L2 0
+cosine 1.000000000000
+max error 0
+========= ERROR SUMMARY: 0 errors
+========= COMPUTE-SANITIZER
+
+M=256 N=512 K=32
+lda=32 ldb=32 ldc=512 offset=0
+input=uniform
+tensor_math=0
+GAP mode=a256 slices=1 workspace=0
+path=a256
+order=cublas,custom
+cuBLAS  29340.672 us 0.000 TFLOPS
+FP16    98536.446 us 0.000 TFLOPS
+ratio   29.776%
+relative L2 0
+cosine 1.000000000000
+max error 0
+========= RACECHECK SUMMARY: 0 hazards displayed (0 errors, 0 warnings)
+========= COMPUTE-SANITIZER
+
+M=256 N=512 K=96
+lda=96 ldb=96 ldc=512 offset=0
+input=uniform
+tensor_math=0
+GAP mode=a256 slices=1 workspace=0
+path=a256
+order=cublas,custom
+cuBLAS  55829.536 us 0.000 TFLOPS
+FP16    120886.269 us 0.000 TFLOPS
+ratio   46.184%
+relative L2 0
+cosine 1.000000000000
+max error 0
+========= RACECHECK SUMMARY: 0 hazards displayed (0 errors, 0 warnings)
+========= COMPUTE-SANITIZER
+
+M=256 N=512 K=32
+lda=32 ldb=32 ldc=512 offset=0
+input=uniform
+tensor_math=0
+GAP mode=a256 slices=1 workspace=0
+path=a256
+order=cublas,custom
+cuBLAS  183.296 us 0.046 TFLOPS
+FP16    214.016 us 0.039 TFLOPS
+ratio   85.646%
+relative L2 0
+cosine 1.000000000000
+max error 0
+========= ERROR SUMMARY: 0 errors
+========= COMPUTE-SANITIZER
+
+M=256 N=512 K=96
+lda=96 ldb=96 ldc=512 offset=0
+input=uniform
+tensor_math=0
+GAP mode=a256 slices=1 workspace=0
+path=a256
+order=cublas,custom
+cuBLAS  174.080 us 0.145 TFLOPS
+FP16    259.072 us 0.097 TFLOPS
+ratio   67.194%
+relative L2 0
+cosine 1.000000000000
+max error 0
+========= ERROR SUMMARY: 0 errors
+========= COMPUTE-SANITIZER
+
+M=256 N=512 K=32
+lda=32 ldb=32 ldc=512 offset=0
+input=uniform
+tensor_math=0
+GAP mode=a256 slices=1 workspace=0
+path=a256
+order=cublas,custom
+cuBLAS  110.592 us 0.076 TFLOPS
+FP16    188.416 us 0.045 TFLOPS
+ratio   58.696%
+relative L2 0
+cosine 1.000000000000
+max error 0
+========= ERROR SUMMARY: 0 errors
+========= COMPUTE-SANITIZER
+
+M=256 N=512 K=96
+lda=96 ldb=96 ldc=512 offset=0
+input=uniform
+tensor_math=0
+GAP mode=a256 slices=1 workspace=0
+path=a256
+order=cublas,custom
+cuBLAS  101.376 us 0.248 TFLOPS
+FP16    239.616 us 0.105 TFLOPS
+ratio   42.308%
+relative L2 0
+cosine 1.000000000000
+max error 0
+========= ERROR SUMMARY: 0 errors
+
+M=256 N=512 K=32
+lda=32 ldb=32 ldc=512 offset=0
+input=uniform
+tensor_math=0
+path=HMMA-64-copy
+order=cublas,custom
+cuBLAS  6.246 us 1.343 TFLOPS
+FP16    5.632 us 1.489 TFLOPS
+ratio   110.909%
+relative L2 0
+cosine 1.000000000000
+max error 0
+
+M=256 N=512 K=32
+lda=32 ldb=32 ldc=512 offset=0
+input=uniform
+tensor_math=0
+path=HMMA-64-general
+order=cublas,custom
+cuBLAS  6.758 us 1.241 TFLOPS
+FP16    6.144 us 1.365 TFLOPS
+ratio   110.000%
+validation alpha=0.75 beta=0.25
+relative L2 6.58683962e-09
+cosine 1.000000000000
+max error 2.38418579e-07
+
+M=256 N=512 K=64
+lda=64 ldb=64 ldc=512 offset=0
+input=uniform
+tensor_math=0
+path=HMMA-64-copy
+order=cublas,custom
+cuBLAS  7.475 us 2.244 TFLOPS
+FP16    6.246 us 2.686 TFLOPS
+ratio   119.672%
+relative L2 0
+cosine 1.000000000000
+max error 0
+
+M=256 N=512 K=64
+lda=64 ldb=64 ldc=512 offset=0
+input=uniform
+tensor_math=0
+path=HMMA-64-general
+order=cublas,custom
+cuBLAS  7.270 us 2.308 TFLOPS
+FP16    6.861 us 2.445 TFLOPS
+ratio   105.970%
+validation alpha=0.75 beta=0.25
+relative L2 0
+cosine 1.000000000000
+max error 0
+
+M=256 N=512 K=96
+lda=96 ldb=96 ldc=512 offset=0
+input=uniform
+tensor_math=0
+path=HMMA-64-copy
+order=cublas,custom
+cuBLAS  8.602 us 2.926 TFLOPS
+FP16    6.656 us 3.781 TFLOPS
+ratio   129.231%
+relative L2 0
+cosine 1.000000000000
+max error 0
+
+M=256 N=512 K=96
+lda=96 ldb=96 ldc=512 offset=0
+input=uniform
+tensor_math=0
+path=HMMA-64-general
+order=cublas,custom
+cuBLAS  10.240 us 2.458 TFLOPS
+FP16    7.270 us 3.461 TFLOPS
+ratio   140.845%
+validation alpha=0.75 beta=0.25
+relative L2 0
+cosine 1.000000000000
+max error 0
+
+M=256 N=512 K=256
+lda=256 ldb=256 ldc=512 offset=0
+input=uniform
+tensor_math=0
+path=HMMA-64-copy
+order=cublas,custom
+cuBLAS  10.342 us 6.489 TFLOPS
+FP16    10.035 us 6.687 TFLOPS
+ratio   103.061%
+relative L2 0
+cosine 1.000000000000
+max error 0
+
+M=256 N=512 K=256
+lda=256 ldb=256 ldc=512 offset=0
+input=uniform
+tensor_math=0
+path=HMMA-64-general
+order=cublas,custom
+cuBLAS  10.547 us 6.363 TFLOPS
+FP16    10.650 us 6.302 TFLOPS
+ratio   99.038%
+validation alpha=0.75 beta=0.25
+relative L2 0
+cosine 1.000000000000
+max error 0
+
+M=256 N=512 K=4096
+lda=4096 ldb=4096 ldc=512 offset=0
+input=uniform
+tensor_math=0
+path=HMMA-64-copy
+order=cublas,custom
+cuBLAS  80.794 us 13.290 TFLOPS
+FP16    106.291 us 10.102 TFLOPS
+ratio   76.012%
+relative L2 1.88405682e-06
+cosine 0.999999999998
+max error 0.000473022461
+
+M=256 N=512 K=4096
+lda=4096 ldb=4096 ldc=512 offset=0
+input=uniform
+tensor_math=0
+path=HMMA-64-general
+order=cublas,custom
+cuBLAS  82.739 us 12.977 TFLOPS
+FP16    106.906 us 10.044 TFLOPS
+ratio   77.395%
+validation alpha=0.75 beta=0.25
+relative L2 1.88476611e-06
+cosine 0.999999999998
+max error 0.000343322754
+========= COMPUTE-SANITIZER
+
+M=256 N=512 K=32
+lda=32 ldb=32 ldc=512 offset=0
+input=uniform
+tensor_math=0
+path=HMMA-64-copy
+order=cublas,custom
+cuBLAS  200.704 us 0.042 TFLOPS
+FP16    156.672 us 0.054 TFLOPS
+ratio   128.105%
+relative L2 0
+cosine 1.000000000000
+max error 0
+========= ERROR SUMMARY: 0 errors
+========= COMPUTE-SANITIZER
+
+M=256 N=512 K=96
+lda=96 ldb=96 ldc=512 offset=0
+input=uniform
+tensor_math=0
+path=HMMA-64-copy
+order=cublas,custom
+cuBLAS  212.000 us 0.119 TFLOPS
+FP16    222.208 us 0.113 TFLOPS
+ratio   95.406%
+relative L2 0
+cosine 1.000000000000
+max error 0
+========= ERROR SUMMARY: 0 errors
+========= COMPUTE-SANITIZER
+
+M=256 N=512 K=32
+lda=32 ldb=32 ldc=512 offset=0
+input=uniform
+tensor_math=0
+path=HMMA-64-copy
+order=cublas,custom
+cuBLAS  27038.719 us 0.000 TFLOPS
+FP16    26737.663 us 0.000 TFLOPS
+ratio   101.126%
+relative L2 0
+cosine 1.000000000000
+max error 0
+========= RACECHECK SUMMARY: 0 hazards displayed (0 errors, 0 warnings)
+========= COMPUTE-SANITIZER
+
+M=256 N=512 K=96
+lda=96 ldb=96 ldc=512 offset=0
+input=uniform
+tensor_math=0
+path=HMMA-64-copy
+order=cublas,custom
+cuBLAS  54601.727 us 0.000 TFLOPS
+FP16    32521.217 us 0.001 TFLOPS
+ratio   167.896%
+relative L2 0
+cosine 1.000000000000
+max error 0
+========= RACECHECK SUMMARY: 0 hazards displayed (0 errors, 0 warnings)
+========= COMPUTE-SANITIZER
+
+M=256 N=512 K=32
+lda=32 ldb=32 ldc=512 offset=0
+input=uniform
+tensor_math=0
+path=HMMA-64-copy
+order=cublas,custom
+cuBLAS  184.320 us 0.046 TFLOPS
+FP16    128.000 us 0.066 TFLOPS
+ratio   144.000%
+relative L2 0
+cosine 1.000000000000
+max error 0
+========= ERROR SUMMARY: 0 errors
+========= COMPUTE-SANITIZER
+
+M=256 N=512 K=96
+lda=96 ldb=96 ldc=512 offset=0
+input=uniform
+tensor_math=0
+path=HMMA-64-copy
+order=cublas,custom
+cuBLAS  175.104 us 0.144 TFLOPS
+FP16    165.888 us 0.152 TFLOPS
+ratio   105.556%
+relative L2 0
+cosine 1.000000000000
+max error 0
+========= ERROR SUMMARY: 0 errors
+========= COMPUTE-SANITIZER
+
+M=256 N=512 K=32
+lda=32 ldb=32 ldc=512 offset=0
+input=uniform
+tensor_math=0
+path=HMMA-64-copy
+order=cublas,custom
+cuBLAS  102.432 us 0.082 TFLOPS
+FP16    64.512 us 0.130 TFLOPS
+ratio   158.780%
+relative L2 0
+cosine 1.000000000000
+max error 0
+========= ERROR SUMMARY: 0 errors
+========= COMPUTE-SANITIZER
+
+M=256 N=512 K=96
+lda=96 ldb=96 ldc=512 offset=0
+input=uniform
+tensor_math=0
+path=HMMA-64-copy
+order=cublas,custom
+cuBLAS  100.352 us 0.251 TFLOPS
+FP16    93.184 us 0.270 TFLOPS
+ratio   107.692%
+relative L2 0
+cosine 1.000000000000
+max error 0
+========= ERROR SUMMARY: 0 errors
+
+M=256 N=512 K=32
+lda=32 ldb=32 ldc=512 offset=0
+input=uniform
+tensor_math=0
+GAP mode=a256 slices=1 workspace=0
+path=a256
+order=cublas,custom
+cuBLAS  6.554 us 1.280 TFLOPS
+FP16    17.101 us 0.491 TFLOPS
+ratio   38.323%
+relative L2 0
+cosine 1.000000000000
+max error 0
+
+M=256 N=512 K=32
+lda=32 ldb=32 ldc=512 offset=0
+input=uniform
+tensor_math=0
+GAP mode=a256 slices=1 workspace=0
+path=a256
+order=cublas,custom
+cuBLAS  10.342 us 0.811 TFLOPS
+FP16    18.842 us 0.445 TFLOPS
+ratio   54.891%
+validation alpha=0.75 beta=0.25
+relative L2 6.58683962e-09
+cosine 1.000000000000
+max error 2.38418579e-07
+
+M=256 N=512 K=64
+lda=64 ldb=64 ldc=512 offset=0
+input=uniform
+tensor_math=0
+GAP mode=a256 slices=1 workspace=0
+path=a256
+order=cublas,custom
+cuBLAS  7.680 us 2.185 TFLOPS
+FP16    19.354 us 0.867 TFLOPS
+ratio   39.683%
+relative L2 0
+cosine 1.000000000000
+max error 0
+
+M=256 N=512 K=64
+lda=64 ldb=64 ldc=512 offset=0
+input=uniform
+tensor_math=0
+GAP mode=a256 slices=1 workspace=0
+path=a256
+order=cublas,custom
+cuBLAS  10.854 us 1.546 TFLOPS
+FP16    20.890 us 0.803 TFLOPS
+ratio   51.961%
+validation alpha=0.75 beta=0.25
+relative L2 0
+cosine 1.000000000000
+max error 0
+
+M=256 N=512 K=96
+lda=96 ldb=96 ldc=512 offset=0
+input=uniform
+tensor_math=0
+GAP mode=a256 slices=1 workspace=0
+path=a256
+order=cublas,custom
+cuBLAS  7.782 us 3.234 TFLOPS
+FP16    21.402 us 1.176 TFLOPS
+ratio   36.364%
+relative L2 0
+cosine 1.000000000000
+max error 0
+
+M=256 N=512 K=96
+lda=96 ldb=96 ldc=512 offset=0
+input=uniform
+tensor_math=0
+GAP mode=a256 slices=1 workspace=0
+path=a256
+order=cublas,custom
+cuBLAS  7.786 us 3.232 TFLOPS
+FP16    22.938 us 1.097 TFLOPS
+ratio   33.943%
+validation alpha=0.75 beta=0.25
+relative L2 0
+cosine 1.000000000000
+max error 0
+
+M=256 N=512 K=256
+lda=256 ldb=256 ldc=512 offset=0
+input=uniform
+tensor_math=0
+GAP mode=a256 slices=1 workspace=0
+path=a256
+order=cublas,custom
+cuBLAS  10.339 us 6.491 TFLOPS
+FP16    32.256 us 2.081 TFLOPS
+ratio   32.054%
+relative L2 0
+cosine 1.000000000000
+max error 0
+
+M=256 N=512 K=256
+lda=256 ldb=256 ldc=512 offset=0
+input=uniform
+tensor_math=0
+GAP mode=a256 slices=1 workspace=0
+path=a256
+order=cublas,custom
+cuBLAS  10.547 us 6.363 TFLOPS
+FP16    33.792 us 1.986 TFLOPS
+ratio   31.212%
+validation alpha=0.75 beta=0.25
+relative L2 0
+cosine 1.000000000000
+max error 0
+
+M=256 N=512 K=4096
+lda=4096 ldb=4096 ldc=512 offset=0
+input=uniform
+tensor_math=0
+GAP mode=a256 slices=1 workspace=0
+path=a256
+order=cublas,custom
+cuBLAS  80.691 us 13.307 TFLOPS
+FP16    300.032 us 3.579 TFLOPS
+ratio   26.894%
+relative L2 1.88405682e-06
+cosine 0.999999999998
+max error 0.000473022461
+
+M=256 N=512 K=4096
+lda=4096 ldb=4096 ldc=512 offset=0
+input=uniform
+tensor_math=0
+GAP mode=a256 slices=1 workspace=0
+path=a256
+order=cublas,custom
+cuBLAS  83.046 us 12.929 TFLOPS
+FP16    301.670 us 3.559 TFLOPS
+ratio   27.529%
+validation alpha=0.75 beta=0.25
+relative L2 1.88476611e-06
+cosine 0.999999999998
+max error 0.000343322754
+========= COMPUTE-SANITIZER
+
+M=256 N=512 K=32
+lda=32 ldb=32 ldc=512 offset=0
+input=uniform
+tensor_math=0
+GAP mode=a256 slices=1 workspace=0
+path=a256
+order=cublas,custom
+cuBLAS  203.776 us 0.041 TFLOPS
+FP16    508.928 us 0.016 TFLOPS
+ratio   40.040%
+relative L2 0
+cosine 1.000000000000
+max error 0
+========= ERROR SUMMARY: 0 errors
+========= COMPUTE-SANITIZER
+
+M=256 N=512 K=96
+lda=96 ldb=96 ldc=512 offset=0
+input=uniform
+tensor_math=0
+GAP mode=a256 slices=1 workspace=0
+path=a256
+order=cublas,custom
+cuBLAS  215.040 us 0.117 TFLOPS
+FP16    698.368 us 0.036 TFLOPS
+ratio   30.792%
+relative L2 0
+cosine 1.000000000000
+max error 0
+========= ERROR SUMMARY: 0 errors
+========= COMPUTE-SANITIZER
+
+M=256 N=512 K=32
+lda=32 ldb=32 ldc=512 offset=0
+input=uniform
+tensor_math=0
+GAP mode=a256 slices=1 workspace=0
+path=a256
+order=cublas,custom
+cuBLAS  32184.319 us 0.000 TFLOPS
+FP16    97815.552 us 0.000 TFLOPS
+ratio   32.903%
+relative L2 0
+cosine 1.000000000000
+max error 0
+========= RACECHECK SUMMARY: 0 hazards displayed (0 errors, 0 warnings)
+========= COMPUTE-SANITIZER
+
+M=256 N=512 K=96
+lda=96 ldb=96 ldc=512 offset=0
+input=uniform
+tensor_math=0
+GAP mode=a256 slices=1 workspace=0
+path=a256
+order=cublas,custom
+cuBLAS  57154.560 us 0.000 TFLOPS
+FP16    127413.246 us 0.000 TFLOPS
+ratio   44.858%
+relative L2 0
+cosine 1.000000000000
+max error 0
+========= RACECHECK SUMMARY: 0 hazards displayed (0 errors, 0 warnings)
+========= COMPUTE-SANITIZER
+
+M=256 N=512 K=32
+lda=32 ldb=32 ldc=512 offset=0
+input=uniform
+tensor_math=0
+GAP mode=a256 slices=1 workspace=0
+path=a256
+order=cublas,custom
+cuBLAS  187.424 us 0.045 TFLOPS
+FP16    216.064 us 0.039 TFLOPS
+ratio   86.745%
+relative L2 0
+cosine 1.000000000000
+max error 0
+========= ERROR SUMMARY: 0 errors
+========= COMPUTE-SANITIZER
+
+M=256 N=512 K=96
+lda=96 ldb=96 ldc=512 offset=0
+input=uniform
+tensor_math=0
+GAP mode=a256 slices=1 workspace=0
+path=a256
+order=cublas,custom
+cuBLAS  167.936 us 0.150 TFLOPS
+FP16    258.048 us 0.098 TFLOPS
+ratio   65.079%
+relative L2 0
+cosine 1.000000000000
+max error 0
+========= ERROR SUMMARY: 0 errors
+========= COMPUTE-SANITIZER
+
+M=256 N=512 K=32
+lda=32 ldb=32 ldc=512 offset=0
+input=uniform
+tensor_math=0
+GAP mode=a256 slices=1 workspace=0
+path=a256
+order=cublas,custom
+cuBLAS  107.520 us 0.078 TFLOPS
+FP16    189.440 us 0.044 TFLOPS
+ratio   56.757%
+relative L2 0
+cosine 1.000000000000
+max error 0
+========= ERROR SUMMARY: 0 errors
+========= COMPUTE-SANITIZER
+
+M=256 N=512 K=96
+lda=96 ldb=96 ldc=512 offset=0
+input=uniform
+tensor_math=0
+GAP mode=a256 slices=1 workspace=0
+path=a256
+order=cublas,custom
+cuBLAS  102.400 us 0.246 TFLOPS
+FP16    251.904 us 0.100 TFLOPS
+ratio   40.650%
+relative L2 0
+cosine 1.000000000000
+max error 0
+========= ERROR SUMMARY: 0 errors

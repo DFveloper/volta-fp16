@@ -1,0 +1,69 @@
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function '_Z12fused_kernelILi4EEvPKjPK5uint4P6float2' for 'sm_70'
+ptxas info    : Function properties for _Z12fused_kernelILi4EEvPKjPK5uint4P6float2
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers, 376 bytes cmem[0]
+ptxas info    : Compiling entry function '_Z13unpack_kernelILi4EEvPKjPK5uint4PS2_' for 'sm_70'
+ptxas info    : Function properties for _Z13unpack_kernelILi4EEvPKjPK5uint4PS2_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers, 376 bytes cmem[0]
+ptxas info    : Compiling entry function '_Z13verify_kernelILi4EEvPKjPK5uint4PS2_i' for 'sm_70'
+ptxas info    : Function properties for _Z13verify_kernelILi4EEvPKjPK5uint4PS2_i
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 14 registers, 380 bytes cmem[0]
+ptxas info    : Compiling entry function '_Z12fused_kernelILi3EEvPKjPK5uint4P6float2' for 'sm_70'
+ptxas info    : Function properties for _Z12fused_kernelILi3EEvPKjPK5uint4P6float2
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers, 376 bytes cmem[0]
+ptxas info    : Compiling entry function '_Z13unpack_kernelILi3EEvPKjPK5uint4PS2_' for 'sm_70'
+ptxas info    : Function properties for _Z13unpack_kernelILi3EEvPKjPK5uint4PS2_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 27 registers, 376 bytes cmem[0]
+ptxas info    : Compiling entry function '_Z13verify_kernelILi3EEvPKjPK5uint4PS2_i' for 'sm_70'
+ptxas info    : Function properties for _Z13verify_kernelILi3EEvPKjPK5uint4PS2_i
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 14 registers, 380 bytes cmem[0]
+ptxas info    : Compiling entry function '_Z12fused_kernelILi2EEvPKjPK5uint4P6float2' for 'sm_70'
+ptxas info    : Function properties for _Z12fused_kernelILi2EEvPKjPK5uint4P6float2
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers, 376 bytes cmem[0]
+ptxas info    : Compiling entry function '_Z13unpack_kernelILi2EEvPKjPK5uint4PS2_' for 'sm_70'
+ptxas info    : Function properties for _Z13unpack_kernelILi2EEvPKjPK5uint4PS2_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 27 registers, 376 bytes cmem[0]
+ptxas info    : Compiling entry function '_Z13verify_kernelILi2EEvPKjPK5uint4PS2_i' for 'sm_70'
+ptxas info    : Function properties for _Z13verify_kernelILi2EEvPKjPK5uint4PS2_i
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 14 registers, 380 bytes cmem[0]
+ptxas info    : Compiling entry function '_Z12fused_kernelILi1EEvPKjPK5uint4P6float2' for 'sm_70'
+ptxas info    : Function properties for _Z12fused_kernelILi1EEvPKjPK5uint4P6float2
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers, 376 bytes cmem[0]
+ptxas info    : Compiling entry function '_Z13unpack_kernelILi1EEvPKjPK5uint4PS2_' for 'sm_70'
+ptxas info    : Function properties for _Z13unpack_kernelILi1EEvPKjPK5uint4PS2_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 27 registers, 376 bytes cmem[0]
+ptxas info    : Compiling entry function '_Z13verify_kernelILi1EEvPKjPK5uint4PS2_i' for 'sm_70'
+ptxas info    : Function properties for _Z13verify_kernelILi1EEvPKjPK5uint4PS2_i
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 14 registers, 380 bytes cmem[0]
+ptxas info    : Compiling entry function '_Z12fused_kernelILi0EEvPKjPK5uint4P6float2' for 'sm_70'
+ptxas info    : Function properties for _Z12fused_kernelILi0EEvPKjPK5uint4P6float2
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 31 registers, 376 bytes cmem[0]
+ptxas info    : Compiling entry function '_Z13unpack_kernelILi0EEvPKjPK5uint4PS2_' for 'sm_70'
+ptxas info    : Function properties for _Z13unpack_kernelILi0EEvPKjPK5uint4PS2_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 31 registers, 376 bytes cmem[0]
+ptxas info    : Compiling entry function '_Z13verify_kernelILi0EEvPKjPK5uint4PS2_i' for 'sm_70'
+ptxas info    : Function properties for _Z13verify_kernelILi0EEvPKjPK5uint4PS2_i
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 16 registers, 380 bytes cmem[0]
+ptxas info    : Compiling entry function '_Z12smoke_kernelILb1EEvjPf' for 'sm_70'
+ptxas info    : Function properties for _Z12smoke_kernelILb1EEvjPf
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers, 368 bytes cmem[0]
+ptxas info    : Compiling entry function '_Z12smoke_kernelILb0EEvjPf' for 'sm_70'
+ptxas info    : Function properties for _Z12smoke_kernelILb0EEvjPf
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers, 368 bytes cmem[0]

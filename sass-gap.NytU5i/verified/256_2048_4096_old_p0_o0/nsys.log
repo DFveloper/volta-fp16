@@ -1,0 +1,20 @@
+WARNING: CPU context switch tracing not supported, disabling.
+Try the 'nsys status --environment' command to learn more.
+
+
+M=256 N=2048 K=4096
+lda=4096 ldb=4096 ldc=2048 offset=0
+splitK=2 workspace=512
+path=HMMA-64-split-reuse
+order=cublas,custom
+cuBLAS  119.347 us 35.987 TFLOPS
+FP16    136.848 us 31.385 TFLOPS
+ratio   87.212%
+relative L2 1.14478694e-06
+cosine 0.999999999999
+max error 0.000289916992
+Generating '/tmp/nsys-report-5ec4.qdstrm'
+[1/1] [0%                          ] profile.nsys-rep[1/1] [0%                          ] profile.nsys-rep[1/1] [=========43%                ] profile.nsys-rep[1/1] [================70%         ] profile.nsys-rep[1/1] [=======================96%  ] profile.nsys-rep[1/1] [========================97% ] profile.nsys-rep[1/1] [========================100%] profile.nsys-rep[1/1] [========================100%] profile.nsys-rep
+Generated:
+    /tmp/nsys-report-5ec4.qdstrm
+    /home/user/volta-fp16/sass-gap.NytU5i/256_2048_4096_old_p0_o0/profile.nsys-rep

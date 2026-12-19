@@ -1,0 +1,304 @@
+===== 1 / old / 2026-12-15T17:45:00,486619006+09:00 =====
+GPU: Tesla V100-SXM2-16GB
+NVFP4 fused CUTLASS / FP32 accumulation
+Global input: 18874368 bytes
+M=4096 N=4096 K=4096
+CTA=128x128x32 Warp=64x64x32
+CUTLASS : 2.023916 ms | 67.907 TFLOPS
+cuBLAS  : 2.326620 ms | 59.072 TFLOPS
+CUTLASS/cuBLAS: 1.1496x
+Max abs error: 0
+Normalized error: 0
+Correctness: PASS
+===== 1 / base / 2026-12-15T17:45:01,920099863+09:00 =====
+
+M=4096 N=4096 K=4096
+lda=4096 ldb=4096 ldc=4096 offset=0
+GAP mode=a256 slices=1 workspace=0
+path=a256
+order=cublas,custom
+cuBLAS  2877.998 us 47.755 TFLOPS
+FP16    2837.955 us 48.429 TFLOPS
+ratio   101.411%
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== 1 / ref68 / 2026-12-15T17:45:04,273599384+09:00 =====
+
+M=4096 N=4096 K=4096
+lda=4096 ldb=4096 ldc=4096 offset=0
+GAP mode=a256 slices=1 workspace=0
+path=a256
+order=cublas,custom
+cuBLAS  2890.020 us 47.556 TFLOPS
+FP16    2837.468 us 48.437 TFLOPS
+ratio   101.852%
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== 2 / ref68 / 2026-12-15T17:45:06,509079902+09:00 =====
+
+M=4096 N=4096 K=4096
+lda=4096 ldb=4096 ldc=4096 offset=0
+GAP mode=a256 slices=1 workspace=0
+path=a256
+order=custom,cublas
+cuBLAS  2908.816 us 47.249 TFLOPS
+FP16    2731.797 us 50.311 TFLOPS
+ratio   106.480%
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== 2 / base / 2026-12-15T17:45:08,704742639+09:00 =====
+
+M=4096 N=4096 K=4096
+lda=4096 ldb=4096 ldc=4096 offset=0
+GAP mode=a256 slices=1 workspace=0
+path=a256
+order=custom,cublas
+cuBLAS  2919.593 us 47.075 TFLOPS
+FP16    2745.938 us 50.052 TFLOPS
+ratio   106.324%
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== 2 / old / 2026-12-15T17:45:10,916196985+09:00 =====
+GPU: Tesla V100-SXM2-16GB
+NVFP4 fused CUTLASS / FP32 accumulation
+Global input: 18874368 bytes
+M=4096 N=4096 K=4096
+CTA=128x128x32 Warp=64x64x32
+CUTLASS : 2.028027 ms | 67.770 TFLOPS
+cuBLAS  : 2.349036 ms | 58.509 TFLOPS
+CUTLASS/cuBLAS: 1.1583x
+Max abs error: 0
+Normalized error: 0
+Correctness: PASS
+===== 3 / old / 2026-12-15T17:45:12,302592025+09:00 =====
+GPU: Tesla V100-SXM2-16GB
+NVFP4 fused CUTLASS / FP32 accumulation
+Global input: 18874368 bytes
+M=4096 N=4096 K=4096
+CTA=128x128x32 Warp=64x64x32
+CUTLASS : 2.011464 ms | 68.328 TFLOPS
+cuBLAS  : 2.343035 ms | 58.659 TFLOPS
+CUTLASS/cuBLAS: 1.1648x
+Max abs error: 0
+Normalized error: 0
+Correctness: PASS
+===== 3 / base / 2026-12-15T17:45:13,677500774+09:00 =====
+
+M=4096 N=4096 K=4096
+lda=4096 ldb=4096 ldc=4096 offset=0
+GAP mode=a256 slices=1 workspace=0
+path=a256
+order=cublas,custom
+cuBLAS  2916.209 us 47.129 TFLOPS
+FP16    2883.041 us 47.672 TFLOPS
+ratio   101.150%
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== 3 / ref68 / 2026-12-15T17:45:15,915515389+09:00 =====
+
+M=4096 N=4096 K=4096
+lda=4096 ldb=4096 ldc=4096 offset=0
+GAP mode=a256 slices=1 workspace=0
+path=a256
+order=cublas,custom
+cuBLAS  2884.644 us 47.645 TFLOPS
+FP16    2882.970 us 47.673 TFLOPS
+ratio   100.058%
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== 4 / ref68 / 2026-12-15T17:45:18,113787213+09:00 =====
+
+M=4096 N=4096 K=4096
+lda=4096 ldb=4096 ldc=4096 offset=0
+GAP mode=a256 slices=1 workspace=0
+path=a256
+order=custom,cublas
+cuBLAS  2935.009 us 46.827 TFLOPS
+FP16    2731.382 us 50.318 TFLOPS
+ratio   107.455%
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== 4 / base / 2026-12-15T17:45:20,403549325+09:00 =====
+
+M=4096 N=4096 K=4096
+lda=4096 ldb=4096 ldc=4096 offset=0
+GAP mode=a256 slices=1 workspace=0
+path=a256
+order=custom,cublas
+cuBLAS  2916.245 us 47.129 TFLOPS
+FP16    2759.270 us 49.810 TFLOPS
+ratio   105.689%
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== 4 / old / 2026-12-15T17:45:22,573378013+09:00 =====
+GPU: Tesla V100-SXM2-16GB
+NVFP4 fused CUTLASS / FP32 accumulation
+Global input: 18874368 bytes
+M=4096 N=4096 K=4096
+CTA=128x128x32 Warp=64x64x32
+CUTLASS : 2.017157 ms | 68.135 TFLOPS
+cuBLAS  : 2.359629 ms | 58.246 TFLOPS
+CUTLASS/cuBLAS: 1.1698x
+Max abs error: 0
+Normalized error: 0
+Correctness: PASS
+===== 5 / old / 2026-12-15T17:45:23,961473974+09:00 =====
+GPU: Tesla V100-SXM2-16GB
+NVFP4 fused CUTLASS / FP32 accumulation
+Global input: 18874368 bytes
+M=4096 N=4096 K=4096
+CTA=128x128x32 Warp=64x64x32
+CUTLASS : 2.007009 ms | 68.479 TFLOPS
+cuBLAS  : 2.360310 ms | 58.229 TFLOPS
+CUTLASS/cuBLAS: 1.1760x
+Max abs error: 0
+Normalized error: 0
+Correctness: PASS
+===== 5 / base / 2026-12-15T17:45:25,353985317+09:00 =====
+
+M=4096 N=4096 K=4096
+lda=4096 ldb=4096 ldc=4096 offset=0
+GAP mode=a256 slices=1 workspace=0
+path=a256
+order=cublas,custom
+cuBLAS  2899.477 us 47.401 TFLOPS
+FP16    2886.861 us 47.608 TFLOPS
+ratio   100.437%
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== 5 / ref68 / 2026-12-15T17:45:27,555847086+09:00 =====
+
+M=4096 N=4096 K=4096
+lda=4096 ldb=4096 ldc=4096 offset=0
+GAP mode=a256 slices=1 workspace=0
+path=a256
+order=cublas,custom
+cuBLAS  2904.863 us 47.313 TFLOPS
+FP16    2898.672 us 47.414 TFLOPS
+ratio   100.214%
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== 6 / ref68 / 2026-12-15T17:45:29,796498151+09:00 =====
+
+M=4096 N=4096 K=4096
+lda=4096 ldb=4096 ldc=4096 offset=0
+GAP mode=a256 slices=1 workspace=0
+path=a256
+order=custom,cublas
+cuBLAS  2935.388 us 46.821 TFLOPS
+FP16    2742.927 us 50.107 TFLOPS
+ratio   107.017%
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== 6 / base / 2026-12-15T17:45:32,006773175+09:00 =====
+
+M=4096 N=4096 K=4096
+lda=4096 ldb=4096 ldc=4096 offset=0
+GAP mode=a256 slices=1 workspace=0
+path=a256
+order=custom,cublas
+cuBLAS  2924.508 us 46.996 TFLOPS
+FP16    2763.940 us 49.726 TFLOPS
+ratio   105.809%
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== 6 / old / 2026-12-15T17:45:34,217750614+09:00 =====
+GPU: Tesla V100-SXM2-16GB
+NVFP4 fused CUTLASS / FP32 accumulation
+Global input: 18874368 bytes
+M=4096 N=4096 K=4096
+CTA=128x128x32 Warp=64x64x32
+CUTLASS : 2.005929 ms | 68.516 TFLOPS
+cuBLAS  : 2.364733 ms | 58.120 TFLOPS
+CUTLASS/cuBLAS: 1.1789x
+Max abs error: 0
+Normalized error: 0
+Correctness: PASS
+===== 7 / old / 2026-12-15T17:45:35,603578152+09:00 =====
+GPU: Tesla V100-SXM2-16GB
+NVFP4 fused CUTLASS / FP32 accumulation
+Global input: 18874368 bytes
+M=4096 N=4096 K=4096
+CTA=128x128x32 Warp=64x64x32
+CUTLASS : 2.030208 ms | 67.697 TFLOPS
+cuBLAS  : 2.365793 ms | 58.094 TFLOPS
+CUTLASS/cuBLAS: 1.1653x
+Max abs error: 0
+Normalized error: 0
+Correctness: PASS
+===== 7 / base / 2026-12-15T17:45:37,002423014+09:00 =====
+
+M=4096 N=4096 K=4096
+lda=4096 ldb=4096 ldc=4096 offset=0
+GAP mode=a256 slices=1 workspace=0
+path=a256
+order=cublas,custom
+cuBLAS  2887.173 us 47.603 TFLOPS
+FP16    2883.477 us 47.664 TFLOPS
+ratio   100.128%
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== 7 / ref68 / 2026-12-15T17:45:39,350885390+09:00 =====
+
+M=4096 N=4096 K=4096
+lda=4096 ldb=4096 ldc=4096 offset=0
+GAP mode=a256 slices=1 workspace=0
+path=a256
+order=cublas,custom
+cuBLAS  2898.949 us 47.410 TFLOPS
+FP16    2891.965 us 47.524 TFLOPS
+ratio   100.241%
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== 8 / ref68 / 2026-12-15T17:45:41,598572862+09:00 =====
+
+M=4096 N=4096 K=4096
+lda=4096 ldb=4096 ldc=4096 offset=0
+GAP mode=a256 slices=1 workspace=0
+path=a256
+order=custom,cublas
+cuBLAS  2927.800 us 46.943 TFLOPS
+FP16    2758.953 us 49.816 TFLOPS
+ratio   106.120%
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== 8 / base / 2026-12-15T17:45:43,798513501+09:00 =====
+
+M=4096 N=4096 K=4096
+lda=4096 ldb=4096 ldc=4096 offset=0
+GAP mode=a256 slices=1 workspace=0
+path=a256
+order=custom,cublas
+cuBLAS  2924.631 us 46.994 TFLOPS
+FP16    2766.157 us 49.686 TFLOPS
+ratio   105.729%
+relative L2 0
+cosine 1.000000000000
+max error 0
+===== 8 / old / 2026-12-15T17:45:46,024594859+09:00 =====
+GPU: Tesla V100-SXM2-16GB
+NVFP4 fused CUTLASS / FP32 accumulation
+Global input: 18874368 bytes
+M=4096 N=4096 K=4096
+CTA=128x128x32 Warp=64x64x32
+CUTLASS : 2.013752 ms | 68.250 TFLOPS
+cuBLAS  : 2.357775 ms | 58.292 TFLOPS
+CUTLASS/cuBLAS: 1.1708x
+Max abs error: 0
+Normalized error: 0
+Correctness: PASS

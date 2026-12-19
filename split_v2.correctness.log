@@ -1,0 +1,48 @@
+
+M=128 N=4096 K=4096
+splitK=2 workspace=512
+path=HMMA-64-split-reuse
+order=cublas,custom
+cuBLAS  142.336 us 30.175 TFLOPS
+FP16    138.035 us 31.115 TFLOPS
+ratio   103.116%
+validation alpha=1 beta=0
+relative L2 0
+cosine 1.000000000000
+max error 0
+
+M=128 N=4096 K=4096
+splitK=2 workspace=512
+path=HMMA-64-split-reuse
+order=cublas,custom
+cuBLAS  144.077 us 29.810 TFLOPS
+FP16    138.650 us 30.977 TFLOPS
+ratio   103.914%
+validation alpha=0.75 beta=0.25
+relative L2 0
+cosine 1.000000000000
+max error 0
+
+M=128 N=4096 K=4096
+splitK=2 workspace=512
+path=HMMA-64-split-reuse
+order=cublas,custom
+cuBLAS  144.077 us 29.810 TFLOPS
+FP16    138.650 us 30.977 TFLOPS
+ratio   103.914%
+validation alpha=1 beta=1
+relative L2 0
+cosine 1.000000000000
+max error 0
+
+M=128 N=4096 K=4096
+splitK=2 workspace=512
+path=HMMA-64-split-reuse
+order=cublas,custom
+cuBLAS  144.077 us 29.810 TFLOPS
+FP16    138.650 us 30.977 TFLOPS
+ratio   103.914%
+validation alpha=-0.5 beta=-0.25
+relative L2 0
+cosine 1.000000000000
+max error 0

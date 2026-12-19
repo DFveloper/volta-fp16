@@ -1,0 +1,11 @@
+CUSTOM | 61.541 us | grid=16x8x1 | block=128x1x1 | regs=80 | smem=8192 | calls=15
+void volta_fp16::wmma_unaligned_v2<(int)32>(const __half *, const __half *, float *, int, int, int, int, int, int, float, float)
+_ZN10volta_fp1617wmma_unaligned_v2ILi32EEEvPK6__halfS3_Pfiiiiiiff
+
+EXTERNAL | 27.722 us | grid=32x1x5 | block=128x1x1 | regs=96 | smem=16384 | calls=15
+void cutlass::Kernel2<cutlass_70_tensorop_s884gemm_f16_64x64_tn_align1>(T1::Params)
+_ZN7cutlass7Kernel2I48cutlass_70_tensorop_s884gemm_f16_64x64_tn_align1EEvNT_6ParamsE
+
+EXTERNAL | 5.493 us | grid=16x16x1 | block=32x16x1 | regs=32 | smem=0 | calls=15
+void cublasLt::splitKreduce_kernel<(int)32, (int)16, int, float, float, float, float, (bool)1, (bool)0, (bool)0>(cublasLt::cublasSplitKParams<T6>, const T4 *, const T5 *, T5 *, const T6 *, const T6 *, const T7 *, const T4 *, T7 *, void *, long, T6 *, int *)
+_ZN8cublasLt19splitKreduce_kernelILi32ELi16EiffffLb1ELb0ELb0EEEvNS_18cublasSplitKParamsIT4_EEPKT2_PKT3_PS7_PKS2_SC_PKT5_S6_PSD_PvlPS2_Pi

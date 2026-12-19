@@ -1,0 +1,8 @@
+early_stage
+64-bit words: 4784
+SHA256: 5c6784096f449076c4a16d472f479a6943323b46d2bcb0c50d3a6e64b8c96f1f
+prefetch_split
+64-bit words: 4784
+SHA256: fae40ca960ab5c357475d640f2949d54f6c241638dede00bbb23cd71eb3226d3
+SASS CHANGED
+Same word positions: 4563

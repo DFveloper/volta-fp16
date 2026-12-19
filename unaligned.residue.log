@@ -1,0 +1,132 @@
+
+M=67 N=71 K=1
+lda=1 ldb=1 ldc=71 offset=0
+path=scalar
+order=cublas,custom
+cuBLAS  7.475 us 0.001 TFLOPS
+FP16    3.277 us 0.003 TFLOPS
+ratio   228.125%
+relative L2 0
+cosine 1.000000000000
+max error 0
+
+M=67 N=71 K=7
+lda=7 ldb=7 ldc=71 offset=0
+path=scalar
+order=cublas,custom
+cuBLAS  6.656 us 0.010 TFLOPS
+FP16    3.686 us 0.018 TFLOPS
+ratio   180.556%
+relative L2 0
+cosine 1.000000000000
+max error 0
+
+M=67 N=71 K=15
+lda=15 ldb=15 ldc=71 offset=0
+path=scalar
+order=cublas,custom
+cuBLAS  7.270 us 0.020 TFLOPS
+FP16    5.530 us 0.026 TFLOPS
+ratio   131.481%
+relative L2 0
+cosine 1.000000000000
+max error 0
+
+M=67 N=71 K=16
+lda=16 ldb=16 ldc=71 offset=0
+path=WMMA-unaligned
+order=cublas,custom
+cuBLAS  6.963 us 0.022 TFLOPS
+FP16    5.328 us 0.029 TFLOPS
+ratio   130.691%
+relative L2 1.09154008e-07
+cosine 1.000000000000
+max error 9.53674316e-07
+
+M=67 N=71 K=17
+lda=17 ldb=17 ldc=71 offset=0
+path=WMMA-unaligned
+order=cublas,custom
+cuBLAS  7.680 us 0.021 TFLOPS
+FP16    5.325 us 0.030 TFLOPS
+ratio   144.231%
+relative L2 1.15184015e-07
+cosine 1.000000000000
+max error 1.43051147e-06
+
+M=67 N=71 K=31
+lda=31 ldb=31 ldc=71 offset=0
+path=WMMA-unaligned
+order=cublas,custom
+cuBLAS  8.192 us 0.036 TFLOPS
+FP16    5.427 us 0.054 TFLOPS
+ratio   150.943%
+relative L2 1.63466544e-07
+cosine 1.000000000000
+max error 2.86102295e-06
+
+M=67 N=71 K=32
+lda=32 ldb=32 ldc=71 offset=0
+path=WMMA-unaligned
+order=cublas,custom
+cuBLAS  8.090 us 0.038 TFLOPS
+FP16    5.427 us 0.056 TFLOPS
+ratio   149.057%
+relative L2 1.6175369e-07
+cosine 1.000000000000
+max error 2.38418579e-06
+
+M=67 N=71 K=33
+lda=33 ldb=33 ldc=71 offset=0
+path=WMMA-unaligned
+order=cublas,custom
+cuBLAS  8.806 us 0.036 TFLOPS
+FP16    7.066 us 0.044 TFLOPS
+ratio   124.638%
+relative L2 1.65189742e-07
+cosine 1.000000000000
+max error 3.81469727e-06
+
+M=67 N=71 K=39
+lda=39 ldb=39 ldc=71 offset=0
+path=WMMA-unaligned
+order=cublas,custom
+cuBLAS  8.909 us 0.042 TFLOPS
+FP16    6.963 us 0.053 TFLOPS
+ratio   127.941%
+relative L2 1.74652852e-07
+cosine 1.000000000000
+max error 2.38418579e-06
+
+M=67 N=71 K=63
+lda=63 ldb=63 ldc=71 offset=0
+path=WMMA-unaligned
+order=cublas,custom
+cuBLAS  8.499 us 0.071 TFLOPS
+FP16    7.475 us 0.080 TFLOPS
+ratio   113.699%
+relative L2 0
+cosine 1.000000000000
+max error 0
+
+M=67 N=71 K=65
+lda=65 ldb=65 ldc=71 offset=0
+path=WMMA-unaligned
+order=cublas,custom
+cuBLAS  7.885 us 0.078 TFLOPS
+FP16    9.011 us 0.069 TFLOPS
+ratio   87.500%
+relative L2 8.90615764e-08
+cosine 1.000000000000
+max error 1.43051147e-06
+
+M=67 N=71 K=129
+lda=129 ldb=129 ldc=71 offset=0
+path=WMMA-unaligned
+order=cublas,custom
+cuBLAS  8.499 us 0.144 TFLOPS
+FP16    13.110 us 0.094 TFLOPS
+ratio   64.828%
+relative L2 1.10657628e-07
+cosine 1.000000000000
+max error 2.86102295e-06

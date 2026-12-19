@@ -1,0 +1,4 @@
+custom_00 _ZN7cutlass6KernelINS_4gemm6kernel4GemmINS1_11threadblock12MmaPipelinedINS1_9GemmShapeILi128ELi128ELi32EEENS_9transform11threadblock22PredicatedTileIteratorINS_11MatrixShapeILi128E
+  candidates: [(512, '0x14a0', '0x3ce0')]
+
+DONE: /home/user/volta-fp16/analysis/diff

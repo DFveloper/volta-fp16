@@ -1,0 +1,6 @@
+
+# Archives
+*.tar.gz
+
+# Build artifacts
+build*/
